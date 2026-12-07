@@ -1,6 +1,6 @@
 ---
 slug: examen-prosthodontique
-title: Examen prosthodontique
+title: 'Service d''examen pour couronnes et prothèses'
 shortDescription: 'L''évaluation des couronnes, ponts et prothèses, ou des dents à remplacer.'
 surtitre: '[ Examens et consultations ]'
 intro: >-

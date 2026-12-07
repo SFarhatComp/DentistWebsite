@@ -1,6 +1,6 @@
 ---
 slug: blanchiment
-title: Whitening
+title: 'Whitening service'
 shortDescription: 'Lightening the shade of the teeth, in a supervised way.'
 surtitre: '[ Aesthetics ]'
 intro: >-

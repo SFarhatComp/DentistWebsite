@@ -3,6 +3,7 @@ import { i18n } from "@/lib/i18n-config"
 import { getTranslations } from "@/lib/i18n"
 import type { Metadata } from "next"
 import type { Locale } from "@/types"
+import { Mesure } from "@/components/mesure"
 
 /* --------------------------------------------------------------------------
  * Gabarit de langue.
@@ -45,5 +46,11 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
 export default async function LangLayout(props: { children: React.ReactNode; params: Promise<{ lang: string }> }) {
   const params = await props.params
   if (!i18n.locales.includes(params.lang as Locale)) notFound()
-  return props.children
+  return (
+    <>
+      {props.children}
+      {/* Mesure d'audience : rien ne se charge ni ne s'affiche sans NEXT_PUBLIC_GA_ID et sans accord. */}
+      <Mesure lang={params.lang as Locale} />
+    </>
+  )
 }

@@ -1,6 +1,6 @@
 ---
 slug: traitement-des-gencives
-title: Traitement des gencives
+title: 'Service de traitement des gencives'
 shortDescription: Détartrage en profondeur et surfaçage pour contrôler une maladie des gencives.
 whenToConsult:
   - Si vos gencives saignent au brossage

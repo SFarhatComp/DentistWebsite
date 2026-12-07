@@ -1,6 +1,6 @@
 ---
 slug: protheses-completes-partielles
-title: Prothèses amovibles complètes et partielles
+title: 'Service de prothèses amovibles complètes et partielles'
 shortDescription: Remplacer des dents avec un appareil amovible.
 surtitre: '[ Couronnes, ponts et prothèses ]'
 intro: >-

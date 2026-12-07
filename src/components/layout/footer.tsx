@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { getTranslations } from "@/lib/i18n"
+import { LienTemoins } from "@/components/mesure"
 import type { Locale } from "@/types"
 
 /**
@@ -87,17 +88,18 @@ export function Footer({ lang }: { lang: Locale }) {
                   {t("contact.courriel")}
                 </a>
               </p>
+              <p className="mt-1">
+                <a href={t("liensExternes.instagram")} target="_blank" rel="noopener noreferrer" className="text-white">
+                  {t("footer.instagram")}
+                </a>
+              </p>
               <p className="mt-[26px] text-[13px] font-medium uppercase tracking-[0.16em] text-lavender">
                 {t("footer.heures")}
               </p>
               <p className="mt-3">
-                {t("contact.heuresLundi")}
+                {t("contact.heuresSemaine")}
                 <br />
-                {t("contact.heuresMardi")}
-                <br />
-                {t("contact.heuresMercredi")}
-                <br />
-                {t("contact.heuresJeudiVendredi")}
+                {t("contact.heuresSamedi")}
               </p>
             </div>
 
@@ -111,6 +113,9 @@ export function Footer({ lang }: { lang: Locale }) {
                     {l.label}
                   </Link>
                 ))}
+                <span className="text-white/90 hover:text-primary-pale">
+                  <LienTemoins libelle={t("mesure.gerer")} />
+                </span>
                 <Link
                   href={`/${autreLangue}`}
                   hrefLang={autreLangue}

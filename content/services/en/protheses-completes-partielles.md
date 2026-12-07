@@ -1,6 +1,6 @@
 ---
 slug: protheses-completes-partielles
-title: Complete and partial removable dentures
+title: 'Complete and partial removable denture service'
 shortDescription: Replacing teeth with a removable appliance.
 surtitre: '[ Crowns, bridges and dentures ]'
 intro: >-

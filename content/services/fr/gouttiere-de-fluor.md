@@ -1,6 +1,6 @@
 ---
 slug: gouttiere-de-fluor
-title: Gouttière de fluor
+title: 'Service de gouttière de fluor'
 shortDescription: >-
   Appliquer le fluor à la maison pour renforcer l'émail, si votre risque de
   carie le justifie. Fabriquée à l'atelier.

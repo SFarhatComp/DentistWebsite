@@ -1,6 +1,6 @@
 ---
 slug: obturations
-title: Obturations
+title: 'Service d''obturations'
 shortDescription: Contrôler les caries actives avant d'aller plus loin.
 whenToConsult:
   - En cas de carie ou de fracture mineure

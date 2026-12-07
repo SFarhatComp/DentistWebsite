@@ -1,6 +1,6 @@
 ---
 slug: aligneurs-transparents
-title: Aligneurs transparents
+title: 'Service d''aligneurs transparents'
 shortDescription: 'Redresser les dents avec des gouttières, pour les cas mineurs.'
 whenToConsult:
   - Pour corriger un chevauchement léger ou modéré

@@ -1,6 +1,6 @@
 ---
 slug: examen-orthodontique
-title: Examen orthodontique
+title: 'Service d''évaluation pour aligneurs'
 shortDescription: L'évaluation de la position des dents et de l'occlusion.
 surtitre: '[ Examens et consultations ]'
 intro: >-

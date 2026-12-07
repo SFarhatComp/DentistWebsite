@@ -1,6 +1,6 @@
 ---
 slug: incrustation-couronne-pont
-title: 'Dental crowns and bridges in Ahuntsic, with a workshop on site'
+title: 'Crown and bridge service in Ahuntsic, with a workshop on site'
 shortDescription: Made in the workshop to protect a fragile tooth or replace a missing one.
 surtitre: '[ Stage 2 · Crowns and bridges ]'
 intro: >-

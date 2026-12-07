@@ -1,6 +1,6 @@
 ---
 slug: facettes
-title: Veneers and other aesthetic treatments
+title: 'Veneer and aesthetic treatment service'
 shortDescription: Changing the shape or the shade of the front teeth.
 whenToConsult:
   - To improve the shape or color of your teeth

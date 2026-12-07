@@ -1,6 +1,6 @@
 ---
 slug: protecteur-buccal
-title: Protecteur buccal sur mesure
+title: 'Service de protecteur buccal sur mesure'
 shortDescription: 'Selon votre sport, votre métier ou votre hobby. Fait sur mesure à l''atelier.'
 surtitre: '[ Prévention et suivi ]'
 intro: >-

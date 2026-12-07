@@ -1,6 +1,6 @@
 ---
 slug: protecteur-buccal
-title: Custom mouthguard
+title: 'Custom mouthguard service'
 shortDescription: >-
   According to your sport, your trade or your hobby. Custom-made in the
   workshop.

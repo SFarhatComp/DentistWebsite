@@ -104,11 +104,10 @@ const jsonLd = {
   ],
   medicalSpecialty: "Dentistry",
   founder: { "@type": "Person", name: "Dr Bader Ramdani", jobTitle: "Dentiste généraliste" },
-  // Lundi et mardi 10 h – 18 h, mercredi 15 h – 20 h (maquette v2).
-  // Jeudi et vendredi ne sont pas déclarés : « bientôt disponible ».
+  // Du lundi au jeudi 12 h – 20 h, samedi 10 h – 14 h (horaire du 6 décembre 2026).
   openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday"], opens: "10:00", closes: "18:00" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Wednesday"], opens: "15:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "12:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday"], opens: "10:00", closes: "14:00" },
   ],
   availableService: [
     { "@type": "MedicalProcedure", name: "Examen dentaire complet" },

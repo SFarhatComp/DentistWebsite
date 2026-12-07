@@ -1,6 +1,6 @@
 ---
 slug: aligneurs-transparents
-title: Clear aligners
+title: 'Clear aligner service'
 shortDescription: 'Straightening teeth with trays, for minor cases.'
 whenToConsult:
   - To correct mild or moderate crowding

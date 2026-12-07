@@ -1,6 +1,6 @@
 ---
 slug: traitement-de-canal
-title: Traitement de canal
+title: 'Service de traitement de canal'
 shortDescription: Soigner une dent infectée pour la conserver.
 whenToConsult:
   - Douleur dentaire spontanée ou nocturne

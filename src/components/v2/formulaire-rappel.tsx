@@ -153,6 +153,17 @@ export function FormulaireRappel({ lang }: { lang: Locale }) {
         .
       </p>
 
+      <label className="flex flex-[1_1_100%] cursor-pointer items-start gap-3 text-base leading-[1.4]">
+        <input
+          type="checkbox"
+          name="consentement"
+          value="oui"
+          required
+          className="mt-1 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
+        />
+        <span>{t("rdv.consentement")}</span>
+      </label>
+
       {erreur && (
         <p className="m-0 flex-[1_1_100%] text-[15px] text-red-700" role="alert">
           {t("rdv.erreur")}

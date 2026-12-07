@@ -1,6 +1,6 @@
 ---
 slug: gouttiere-de-fluor
-title: Fluoride tray
+title: 'Fluoride tray service'
 shortDescription: >-
   Applying fluoride at home to strengthen enamel, if your decay risk warrants
   it. Made in the workshop.

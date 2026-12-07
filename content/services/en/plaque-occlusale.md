@@ -1,6 +1,6 @@
 ---
 slug: plaque-occlusale
-title: Occlusal splint
+title: 'Occlusal splint service'
 shortDescription: Protecting the teeth if you grind or clench. Made in the workshop.
 surtitre: '[ Prevention and follow-up ]'
 intro: >-

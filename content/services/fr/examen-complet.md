@@ -1,6 +1,6 @@
 ---
 slug: examen-complet
-title: Examen complet
+title: 'Service d''examen complet'
 shortDescription: Un bilan d'environ une heure et un rapport bucco-dentaire écrit.
 whenToConsult:
   - Vous êtes nouveau patient

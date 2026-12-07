@@ -1,6 +1,6 @@
 ---
 slug: blanchiment
-title: Blanchiment
+title: 'Service de blanchiment'
 shortDescription: 'Éclaircir la teinte des dents, de façon encadrée.'
 surtitre: '[ Esthétique ]'
 intro: >-

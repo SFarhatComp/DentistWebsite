@@ -1,6 +1,6 @@
 ---
 slug: examen-complet
-title: Complete examination
+title: 'Complete examination service'
 shortDescription: An assessment of about an hour and a written oral health report.
 whenToConsult:
   - You are a new patient

@@ -1,6 +1,6 @@
 ---
 slug: traitement-de-canal
-title: Root canal treatment
+title: 'Root canal treatment service'
 shortDescription: Treating an infected tooth in order to keep it.
 whenToConsult:
   - Spontaneous or nighttime dental pain

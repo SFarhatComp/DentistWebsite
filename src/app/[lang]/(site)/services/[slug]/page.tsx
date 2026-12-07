@@ -240,13 +240,9 @@ export default async function FicheServicePage(props: {
                 {t("contact.adresseComplete")}
               </p>
               <p className="mt-3 text-[15px] text-white/80">
-                {t("contact.heuresLundi")}
+                {t("contact.heuresSemaine")}
                 <br />
-                {t("contact.heuresMardi")}
-                <br />
-                {t("contact.heuresMercredi")}
-                <br />
-                {t("contact.heuresJeudiVendredi")}
+                {t("contact.heuresSamedi")}
               </p>
             </div>
           </aside>

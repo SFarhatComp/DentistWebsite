@@ -1,6 +1,6 @@
 ---
 slug: facettes
-title: Facettes et autres traitements esthétiques
+title: 'Service de facettes et autres traitements esthétiques'
 shortDescription: Changer la forme ou la teinte des dents avant.
 whenToConsult:
   - Pour améliorer la forme ou la couleur de vos dents

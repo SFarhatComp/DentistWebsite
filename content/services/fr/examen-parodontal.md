@@ -1,6 +1,6 @@
 ---
 slug: examen-parodontal
-title: Examen parodontal
+title: 'Service d''examen des gencives'
 shortDescription: L'évaluation détaillée des gencives et de l'os qui supporte les dents.
 surtitre: '[ Examens et consultations ]'
 intro: >-

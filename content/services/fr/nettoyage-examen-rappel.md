@@ -1,6 +1,6 @@
 ---
 slug: nettoyage-examen-rappel
-title: Nettoyage et examen de rappel
+title: 'Service de nettoyage et examen de rappel'
 shortDescription: 'Détartrage, polissage et examen, à un intervalle adapté à votre risque.'
 whenToConsult:
   - Pour vos visites de rappel régulières

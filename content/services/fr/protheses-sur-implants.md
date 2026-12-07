@@ -1,6 +1,6 @@
 ---
 slug: protheses-sur-implants
-title: Prothèses sur implants
+title: 'Service de prothèses sur implants'
 shortDescription: Stabiliser un dentier ou remplacer des dents sur implants.
 surtitre: '[ Couronnes, ponts et prothèses ]'
 intro: >-

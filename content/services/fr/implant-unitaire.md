@@ -1,6 +1,6 @@
 ---
 slug: implant-unitaire
-title: Implant unitaire
+title: 'Service d''implant unitaire'
 shortDescription: >-
   Remplacer une dent. Un collègue fait la pose chirurgicale ; nous faisons la
   couronne et le suivi.
@@ -12,7 +12,7 @@ whenToConsult:
 treatmentSteps:
   - Consultation et évaluation (radiographie 3D au besoin)
   - Planification numérique du positionnement implantaire
-  - Chirurgie de pose (par nous ou un spécialiste référé)
+  - Chirurgie de pose, par un collègue à qui nous vous référons
   - Période de cicatrisation (3 à 6 mois)
   - 'Restauration finale (couronne, pont ou prothèse)'
 options:

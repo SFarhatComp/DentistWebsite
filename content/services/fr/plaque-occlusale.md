@@ -1,6 +1,6 @@
 ---
 slug: plaque-occlusale
-title: Plaque occlusale
+title: 'Service de plaque occlusale'
 shortDescription: Protéger les dents si vous grincez ou serrez les dents. Fabriquée à l'atelier.
 surtitre: '[ Prévention et suivi ]'
 intro: >-

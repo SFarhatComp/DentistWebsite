@@ -1,6 +1,6 @@
 ---
 slug: protheses-sur-implants
-title: Implant-supported dentures
+title: 'Implant-supported denture service'
 shortDescription: Stabilising a denture or replacing teeth on implants.
 surtitre: '[ Crowns, bridges and dentures ]'
 intro: >-

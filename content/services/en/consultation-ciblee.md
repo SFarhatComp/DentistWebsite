@@ -1,9 +1,7 @@
 ---
 slug: consultation-ciblee
-title: Targeted consultation
-shortDescription: >-
-  30 minutes for one specific question: a denture, aesthetics or a second
-  opinion.
+title: 'Targeted consultation service'
+shortDescription: '30 minutes for a specific concern. Free for dentures, clear aligners or aesthetics; one X-ray included if useful.'
 surtitre: '[ Examinations and consultations ]'
 intro: >-
   A 30-minute appointment for one specific question: a denture, an aesthetic

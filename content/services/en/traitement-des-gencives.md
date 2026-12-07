@@ -1,6 +1,6 @@
 ---
 slug: traitement-des-gencives
-title: Gum treatment
+title: 'Gum treatment service'
 shortDescription: Deep scaling and root planing to bring gum disease under control.
 whenToConsult:
   - If your gums bleed when brushing

@@ -1,6 +1,6 @@
 ---
 slug: examen-parodontal
-title: Periodontal examination
+title: 'Gum examination service'
 shortDescription: A detailed assessment of the gums and of the bone that supports the teeth.
 surtitre: '[ Examinations and consultations ]'
 intro: >-

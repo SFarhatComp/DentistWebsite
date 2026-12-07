@@ -1,6 +1,6 @@
 ---
 slug: incrustation-couronne-pont
-title: 'Couronne et pont dentaire à Ahuntsic, avec atelier sur place'
+title: 'Service de couronnes et de ponts à Ahuntsic, avec atelier sur place'
 shortDescription: >-
   Fabriquée à l'atelier pour protéger une dent fragile ou remplacer une dent
   absente.
