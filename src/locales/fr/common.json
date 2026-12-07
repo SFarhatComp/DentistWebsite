@@ -18,7 +18,7 @@
     "appeler": "Appeler",
     "parcours": "Le parcours [de facto]",
     "assurances": "Assurances",
-    "atelier": "Atelier",
+    "atelier": "Laboratoire dentaire intégré",
     "aPropos": "À propos",
     "faq": "FAQ",
     "urgence": "Urgence",
@@ -623,7 +623,7 @@
         },
         {
           "num": "III",
-          "nom": "L'atelier"
+          "nom": "Le laboratoire dentaire intégré"
         }
       ]
     },
@@ -677,9 +677,9 @@
         },
         {
           "num": "III.",
-          "nom": "L'atelier.",
-          "texte": "La salle de conception numérique et l'atelier, où l'on fabrique couronnes, prothèses et gouttières.",
-          "alt": "Le poste de travail de l'atelier, avec articulateur"
+          "nom": "Le laboratoire dentaire intégré.",
+          "texte": "La salle de conception numérique et le laboratoire dentaire intégré, où l'on fabrique couronnes, prothèses et gouttières.",
+          "alt": "Le poste de travail du laboratoire dentaire intégré, avec articulateur"
         }
       ]
     },
@@ -1313,13 +1313,13 @@
       {
         "num": "03",
         "titre": "Couronnes, ponts et prothèses",
-        "intro": "Protéger une dent fragile ou remplacer des dents, avec des pièces fabriquées à notre atelier.",
+        "intro": "Protéger une dent fragile ou remplacer des dents, avec des pièces fabriquées à notre laboratoire dentaire intégré.",
         "image": "/v2/atelier.webp",
-        "alt": "Le poste de travail de l'atelier",
+        "alt": "Le poste de travail du laboratoire dentaire intégré",
         "soins": [
           {
             "nom": "Service de restauration indirecte : incrustation, couronne, pont",
-            "desc": "Fabriquée à l'atelier pour protéger une dent fragile ou remplacer une dent absente.",
+            "desc": "Fabriquée au laboratoire dentaire intégré pour protéger une dent fragile ou remplacer une dent absente.",
             "slug": "incrustation-couronne-pont"
           },
           {
@@ -1359,17 +1359,17 @@
           },
           {
             "nom": "Service de gouttière de fluor",
-            "desc": "Appliquer le fluor à la maison pour renforcer l'émail, si votre risque de carie le justifie. Fabriquée à l'atelier.",
+            "desc": "Appliquer le fluor à la maison pour renforcer l'émail, si votre risque de carie le justifie. Fabriquée au laboratoire dentaire intégré.",
             "slug": "gouttiere-de-fluor"
           },
           {
             "nom": "Service de protecteur buccal sur mesure",
-            "desc": "Selon votre sport, votre métier ou votre hobby. Fait sur mesure à l'atelier.",
+            "desc": "Selon votre sport, votre métier ou votre hobby. Fait sur mesure au laboratoire dentaire intégré.",
             "slug": "protecteur-buccal"
           },
           {
             "nom": "Service de plaque occlusale",
-            "desc": "Protéger les dents si vous grincez ou serrez les dents. Fabriquée à l'atelier.",
+            "desc": "Protéger les dents si vous grincez ou serrez les dents. Fabriquée au laboratoire dentaire intégré.",
             "slug": "plaque-occlusale"
           }
         ]
@@ -1412,7 +1412,7 @@
     "apres": "Après le traitement",
     "faq": "Questions fréquentes",
     "servicesLies": "Services liés",
-    "lienAtelier": "L'atelier →",
+    "lienAtelier": "Le laboratoire dentaire intégré →",
     "avis": "L'information de cette page est générale. Seul un examen permet de savoir ce qui convient à votre situation.",
     "encadreSurtitre": "[ Studio Dentaire [de facto] ]",
     "encadreTitre": "Un examen d'abord",
@@ -1420,10 +1420,10 @@
   },
   "apropos": {
     "metaTitre": "À propos — Studio Dentaire [de facto]",
-    "metaDescription": "Studio dentaire indépendant sur la rue Fleury Est, dans Ahuntsic. Dr Bader Ramdani, dentiste généraliste, et un atelier de prothèses sur place.",
+    "metaDescription": "Studio dentaire indépendant sur la rue Fleury Est, dans Ahuntsic. Dr Bader Ramdani, dentiste généraliste, et un laboratoire dentaire intégré.",
     "surtitre": "[ À propos ]",
     "titre": "À propos du Studio Dentaire [de facto]",
-    "intro": "Le Studio Dentaire [de facto] est un studio indépendant, sur la rue Fleury Est, dans Ahuntsic. Nous avons conçu le lieu pour prendre le temps : un bureau pour parler, des salles lumineuses pour soigner, un atelier pour fabriquer.",
+    "intro": "Le Studio Dentaire [de facto] est un studio indépendant, sur la rue Fleury Est, dans Ahuntsic. Nous avons conçu le lieu pour prendre le temps : un bureau pour parler, des salles lumineuses pour soigner, un laboratoire dentaire intégré pour fabriquer.",
     "altHero": "La façade du studio au 728, rue Fleury Est",
     "pieces": {
       "titre": "Le studio, pièce par pièce",
@@ -1472,16 +1472,16 @@
         },
         {
           "num": "08",
-          "nom": "L'atelier.",
+          "nom": "Le laboratoire dentaire intégré.",
           "texte": "Où on les fabrique.",
-          "alt": "Le poste de travail de l'atelier, avec articulateur"
+          "alt": "Le poste de travail du laboratoire dentaire intégré, avec articulateur"
         }
       ]
     },
     "blocs": [
       {
         "titre": "Le dentiste",
-        "texte": "Dr Bader Ramdani, dentiste généraliste, né à Montréal. Diplômé en médecine dentaire de l'Université Laval, à Québec, en 2021, il est membre de l'Ordre des dentistes du Québec. Il fonde le Studio [de facto] à Ahuntsic, avec un atelier de prothèses sur place, pour se donner le temps d'examiner, d'expliquer et de soigner. Il reçoit ses patients en français, en anglais et en arabe."
+        "texte": "Dr Bader Ramdani, dentiste généraliste, né à Montréal. Diplômé en médecine dentaire de l'Université Laval, à Québec, en 2021, il est membre de l'Ordre des dentistes du Québec. Il fonde le Studio [de facto] à Ahuntsic, avec un laboratoire dentaire intégré, pour se donner le temps d'examiner, d'expliquer et de soigner. Il reçoit ses patients en français, en anglais et en arabe."
       },
       {
         "titre": "L'équipe du studio",
@@ -1586,9 +1586,9 @@
     "ctaTitre": "Commencez par le stade 0."
   },
   "atelier": {
-    "metaTitre": "Atelier — une technologue dentaire au sein même du studio",
+    "metaTitre": "Laboratoire dentaire intégré — une technologue dentaire au sein même du studio",
     "metaDescription": "Couronnes, prothèses et gouttières conçues et fabriquées sur place, à Ahuntsic. Essais et ajustements au studio.",
-    "surtitre": "[ Atelier ]",
+    "surtitre": "[ Laboratoire dentaire intégré ]",
     "titre": "Une technologue dentaire au sein même du studio",
     "intro": "Couronnes, prothèses et gouttières, conçues et fabriquées sur place. Essais et ajustements au studio, sans passer par un laboratoire extérieur.",
     "legendeHero": "La salle de conception numérique (CAD-CAM)",
@@ -1699,8 +1699,8 @@
       }
     ],
     "equipementNote": "À l'externe : numérisation des empreintes conventionnelles et squelettes de métal.",
-    "equipeTitre": "L'équipe de l'atelier",
-    "equipeTexte": "L'atelier se compose du Dr Ramdani, dentiste généraliste et fondateur du studio [de facto], et d'une technologue dentaire, Amira Thameur, diplômée depuis 2022 et membre de l'Ordre des technologues en prothèses et appareils dentaires du Québec. Le Dr Ramdani planifie et supervise chaque pièce ; Amira Thameur la fabrique et la finit à la main. La finition à la main est ce qui distingue une pièce correcte d'une pièce qu'on oublie de remarquer : c'est le dernier dixième de millimètre, et aucune machine ne le fait à votre place.",
+    "equipeTitre": "L'équipe du laboratoire dentaire intégré",
+    "equipeTexte": "Le laboratoire dentaire intégré se compose du Dr Ramdani, dentiste généraliste et fondateur du studio [de facto], et d'une technologue dentaire, Amira Thameur, diplômée depuis 2022 et membre de l'Ordre des technologues en prothèses et appareils dentaires du Québec. Le Dr Ramdani planifie et supervise chaque pièce ; Amira Thameur la fabrique et la finit à la main. La finition à la main est ce qui distingue une pièce correcte d'une pièce qu'on oublie de remarquer : c'est le dernier dixième de millimètre, et aucune machine ne le fait à votre place.",
     "photos": [
       {
         "num": "01",
@@ -1718,7 +1718,7 @@
     "ctaTitre": "Une couronne ou une prothèse à faire ? Commencez par un examen.",
     "changeIntro": "Dans la plupart des cabinets, l'empreinte part chez un laboratoire qui ne verra jamais votre bouche. Ici, la personne qui fabrique votre pièce travaille à quelques mètres de la salle de soins.",
     "fabriqueIntro": "La liste est volontairement précise : vous pouvez ainsi savoir, avant de commencer, ce qui se fait ici et ce qui part à l'externe.",
-    "photosIntro": "L'atelier occupe trois postes, à la suite les uns des autres."
+    "photosIntro": "Le laboratoire dentaire intégré occupe trois postes, à la suite les uns des autres."
   },
   "contactPage": {
     "metaTitre": "Contact — nous joindre et venir au studio",
@@ -2055,7 +2055,7 @@
     "atouts": [
       "Visite d'environ 1 h 30",
       "Rapport écrit et illustré",
-      "Atelier dans le studio"
+      "Laboratoire dentaire intégré"
     ],
     "ctaPrincipal": "Voir les plages libres",
     "offreTitre": "La première visite complète, au prix de la maison",
@@ -2277,7 +2277,7 @@
     ],
     "labTitre": "Pourquoi un laboratoire au studio",
     "labTexte": "Le dentiste voit la pièce se faire et l'ajuste lui-même. Quand une retouche est nécessaire, elle se fait sur place.",
-    "labLien": "Visiter l'atelier →",
+    "labLien": "Visiter le laboratoire dentaire intégré →",
     "offresTitre": "Pour commencer",
     "couvertureTitre": "Couverture",
     "couvertureTexte": "RCSD, RAMQ et assurances privées acceptés. Avant tout traitement, vous recevez une estimation écrite des coûts.",

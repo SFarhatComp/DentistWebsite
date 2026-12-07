@@ -3,10 +3,10 @@ slug: gouttiere-de-fluor
 title: 'Fluoride tray service'
 shortDescription: >-
   Applying fluoride at home to strengthen enamel, if your decay risk warrants
-  it. Made in the workshop.
+  it. Made in the integrated dental laboratory.
 surtitre: '[ Prevention and follow-up ]'
 intro: >-
-  A tray custom-made in the workshop, to apply fluoride at home when the risk of
+  A tray custom-made in the integrated dental laboratory, to apply fluoride at home when the risk of
   decay warrants it.
 whenToConsult:
   - You have had several cavities in a short time.
@@ -19,7 +19,7 @@ bonASavoir: >-
 treatmentSteps:
   - Assessment of your decay risk at the examination.
   - Digital impression of the arches.
-  - Fabrication of the tray in the workshop.
+  - Fabrication of the tray in the integrated dental laboratory.
   - >-
     Try-in, and an explanation of the product, the duration and the frequency of
     application.

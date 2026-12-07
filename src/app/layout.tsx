@@ -30,7 +30,7 @@ const leagueSpartan = League_Spartan({
 export const metadata: Metadata = {
   title: { default: "Studio Dentaire [de facto]", template: "%s | Studio Dentaire [de facto]" },
   description:
-    "Studio dentaire indépendant à Ahuntsic, Montréal. Dr Bader Ramdani, dentiste généraliste. Atelier de prothèses sur place.",
+    "Studio dentaire indépendant à Ahuntsic, Montréal. Dr Bader Ramdani, dentiste généraliste. Laboratoire dentaire intégré.",
   metadataBase: new URL("https://studiodefacto.ca"),
   alternates: {
     // « x-default » dit a Google quelle version servir a qui n'est ni
@@ -78,7 +78,7 @@ const jsonLd = {
   name: "Studio Dentaire De Facto",
   alternateName: "Studio Dentaire [de facto]",
   description:
-    "Studio dentaire independant a Ahuntsic, Montreal. Dr Bader Ramdani, dentiste generaliste. Examen complet, urgence le jour meme, atelier de protheses sur place.",
+    "Studio dentaire independant a Ahuntsic, Montreal. Dr Bader Ramdani, dentiste generaliste. Examen complet, urgence le jour meme, laboratoire dentaire integre.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "728 rue Fleury Est",

@@ -1,4 +1,5 @@
 import { HeroPage } from "@/components/v2/hero-page"
+import { avecLogo } from "@/components/v2/logo"
 import { getTranslations, getTranslationObjectList } from "@/lib/i18n"
 import type { Metadata } from "next"
 import { metaPage } from "@/lib/metadonnees"
@@ -47,7 +48,7 @@ export default async function ConfidentialitePage(props: { params: Promise<{ lan
                     </span>
                     <h2 className="m-0 font-display text-[27px] font-semibold leading-[1.2]">{s.title}</h2>
                   </div>
-                  <p className="mt-3 text-foreground/85">{s.body}</p>
+                  <p className="mt-3 text-foreground/85">{avecLogo(s.body)}</p>
                 </div>
               ))}
             </div>

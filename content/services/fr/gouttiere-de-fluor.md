@@ -3,10 +3,10 @@ slug: gouttiere-de-fluor
 title: 'Service de gouttière de fluor'
 shortDescription: >-
   Appliquer le fluor à la maison pour renforcer l'émail, si votre risque de
-  carie le justifie. Fabriquée à l'atelier.
+  carie le justifie. Fabriquée au laboratoire dentaire intégré.
 surtitre: '[ Prévention et suivi ]'
 intro: >-
-  Une gouttière faite sur mesure à l'atelier, pour appliquer le fluor à la
+  Une gouttière faite sur mesure au laboratoire dentaire intégré, pour appliquer le fluor à la
   maison quand le risque de carie le justifie.
 whenToConsult:
   - Vous avez eu plusieurs caries en peu de temps.
@@ -19,7 +19,7 @@ bonASavoir: >-
 treatmentSteps:
   - Évaluation de votre risque carieux à l'examen.
   - Empreinte numérique des arcades.
-  - Fabrication de la gouttière à l'atelier.
+  - Fabrication de la gouttière au laboratoire dentaire intégré.
   - >-
     Essayage, et explication du produit, de la durée et de la fréquence
     d'application.

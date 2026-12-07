@@ -1,12 +1,12 @@
 ---
 slug: incrustation-couronne-pont
-title: 'Crown and bridge service in Ahuntsic, with a workshop on site'
-shortDescription: Made in the workshop to protect a fragile tooth or replace a missing one.
+title: 'Crown and bridge service in Ahuntsic, with an integrated dental laboratory'
+shortDescription: Made in the integrated dental laboratory to protect a fragile tooth or replace a missing one.
 surtitre: '[ Stage 2 · Crowns and bridges ]'
 intro: >-
   A crown covers a fragile tooth to protect it. A bridge replaces a missing
   tooth by resting on the neighbouring ones. At Studio De Facto, these pieces
-  are designed digitally and made in our workshop, in zirconia, ceramic or resin
+  are designed digitally and made in our integrated dental laboratory, in zirconia, ceramic or resin
   depending on the case.
 variantes:
   - nom: Inlay
@@ -39,7 +39,7 @@ treatmentSteps:
     A printed temporary restoration, to protect the tooth and validate the shape
     and the bite.
   - >-
-    Computer design and fabrication in the workshop: zirconia, pressed ceramic
+    Computer design and fabrication in the integrated dental laboratory: zirconia, pressed ceramic
     or hand-layered porcelain.
   - >-
     Try-in: contacts with the neighbouring teeth, fit, bite and shade. Bonding

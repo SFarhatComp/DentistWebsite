@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { HeroPage } from "@/components/v2/hero-page"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
@@ -100,7 +101,7 @@ export default async function FaqPage(props: { params: Promise<{ lang: string }>
             />
             <div className="relative">
               <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-lavender">
-                {t("faqPage.carte.surtitre")}
+                {avecLogo(t("faqPage.carte.surtitre"))}
               </p>
               <p className="mt-4 font-display text-[27px] font-semibold leading-[1.2]">{t("faqPage.carte.titre")}</p>
               <p className="mt-3 text-base text-white/85">{t("faqPage.carte.texte")}</p>

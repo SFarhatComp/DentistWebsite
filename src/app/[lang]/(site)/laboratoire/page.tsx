@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import { GrilleFilets, CaseFilets } from "@/components/v2/grille-filets"
 import { BandeCta } from "@/components/v2/bande-cta"
 import * as Ic from "@/components/v2/icones"
@@ -36,7 +37,7 @@ const PHOTOS = ["/v2/conception.webp", "/v2/impression-3d.webp", "/v2/atelier.we
 export async function generateMetadata(props: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const params = await props.params
   const t = getTranslations(params.lang as Locale)
-  return metaPage(params.lang as Locale, "/atelier", { titre: t("atelier.metaTitre"), description: t("atelier.metaDescription") })
+  return metaPage(params.lang as Locale, "/laboratoire", { titre: t("atelier.metaTitre"), description: t("atelier.metaDescription") })
 }
 
 export default async function AtelierPage(props: { params: Promise<{ lang: string }> }) {
@@ -177,7 +178,7 @@ export default async function AtelierPage(props: { params: Promise<{ lang: strin
 
             <div className="mt-10 border-t border-foreground/15 pt-6">
               <h2 className="m-0 font-display text-[27px] font-semibold leading-[1.2]">{t("atelier.equipeTitre")}</h2>
-              <p className="mt-3 text-foreground/85">{t("atelier.equipeTexte")}</p>
+              <p className="mt-3 text-foreground/85">{avecLogo(t("atelier.equipeTexte"))}</p>
             </div>
           </div>
 

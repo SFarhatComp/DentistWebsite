@@ -6,7 +6,7 @@ surtitre: '[ Couronnes, ponts et prothèses ]'
 intro: >-
   Stabiliser une prothèse ou remplacer des dents en prenant appui sur des
   implants. La pose chirurgicale est faite par un collègue ; la prothèse est
-  conçue et fabriquée à notre atelier.
+  conçue et fabriquée à notre laboratoire dentaire intégré.
 whenToConsult:
   - 'Votre prothèse du bas ne tient pas, malgré les ajustements.'
   - Vous voulez stabiliser un appareil existant.
@@ -22,7 +22,7 @@ treatmentSteps:
     Planification de la position des implants et de la prothèse qu'ils
     porteront.
   - 'Pose chirurgicale par un collègue, puis période de cicatrisation.'
-  - Empreintes et fabrication de la prothèse à l'atelier.
+  - Empreintes et fabrication de la prothèse au laboratoire dentaire intégré.
   - 'Mise en place, réglage de la morsure, puis entretien et contrôles réguliers.'
 faq:
   - question: Qui fait la chirurgie ?

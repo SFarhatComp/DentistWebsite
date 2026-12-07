@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { avecLogo } from "@/components/v2/logo"
 import { getTranslations } from "@/lib/i18n"
 import { LienTemoins } from "@/components/mesure"
 import type { Locale } from "@/types"
@@ -131,7 +132,7 @@ export function Footer({ lang }: { lang: Locale }) {
           <div className="my-7 h-px bg-white/30" />
 
           <div className="flex flex-col gap-2 text-[15px] text-white/80">
-            <p className="m-0">{t("footer.raisonSociale")}</p>
+            <p className="m-0">{avecLogo(t("footer.raisonSociale"))}</p>
             <p className="m-0">{t("footer.responsableLoi25")}</p>
             <p className="m-0">{t("footer.avisClinique")}</p>
           </div>

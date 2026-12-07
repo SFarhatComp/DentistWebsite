@@ -5,7 +5,7 @@ shortDescription: Replacing teeth with a removable appliance.
 surtitre: '[ Crowns, bridges and dentures ]'
 intro: >-
   Replacing teeth with a removable appliance, complete or partial, designed and
-  made in our workshop.
+  made in our integrated dental laboratory.
 whenToConsult:
   - Several teeth are missing and chewing is affected.
   - 'Your denture hurts, no longer holds, or has fractured.'
@@ -24,7 +24,7 @@ treatmentSteps:
   - >-
     A wax try-in: we validate the shape, the shade and the appearance together
     before final fabrication.
-  - 'Fabrication in the workshop, then delivery and adjustment.'
+  - 'Fabrication in the integrated dental laboratory, then delivery and adjustment.'
   - 'Close follow-up adjustments, then upkeep at the regular visits.'
 faq:
   - question: How many appointments does it take?

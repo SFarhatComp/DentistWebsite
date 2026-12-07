@@ -1,10 +1,10 @@
 ---
 slug: plaque-occlusale
 title: 'Service de plaque occlusale'
-shortDescription: Protéger les dents si vous grincez ou serrez les dents. Fabriquée à l'atelier.
+shortDescription: Protéger les dents si vous grincez ou serrez les dents. Fabriquée au laboratoire dentaire intégré.
 surtitre: '[ Prévention et suivi ]'
 intro: >-
-  Une plaque faite sur mesure à l'atelier, pour protéger les dents quand on
+  Une plaque faite sur mesure au laboratoire dentaire intégré, pour protéger les dents quand on
   serre ou qu'on grince, le jour ou la nuit.
 whenToConsult:
   - Vous vous réveillez avec la mâchoire tendue ou douloureuse.
@@ -17,7 +17,7 @@ bonASavoir: >-
 treatmentSteps:
   - 'Examen de l''usure, de la morsure et des articulations de la mâchoire.'
   - Empreinte numérique et enregistrement de la morsure.
-  - Fabrication de la plaque à l'atelier.
+  - Fabrication de la plaque au laboratoire dentaire intégré.
   - 'Essayage et réglage des contacts, pour que la morsure soit équilibrée.'
   - 'Contrôle après quelques semaines, puis au suivi régulier.'
 faq:

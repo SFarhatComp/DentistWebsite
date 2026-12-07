@@ -18,7 +18,7 @@
     "appeler": "Call",
     "parcours": "The [de facto] pathway",
     "assurances": "Insurance",
-    "atelier": "Workshop",
+    "atelier": "Integrated dental laboratory",
     "aPropos": "About",
     "faq": "FAQ",
     "urgence": "Emergency",
@@ -623,7 +623,7 @@
         },
         {
           "num": "III",
-          "nom": "The workshop"
+          "nom": "The integrated dental laboratory"
         }
       ]
     },
@@ -677,9 +677,9 @@
         },
         {
           "num": "III.",
-          "nom": "The workshop.",
-          "texte": "The digital design room and the workshop, where crowns, dentures and guards are made.",
-          "alt": "The workshop bench, with its articulator"
+          "nom": "The integrated dental laboratory.",
+          "texte": "The digital design room and the integrated dental laboratory, where crowns, dentures and guards are made.",
+          "alt": "The bench of the integrated dental laboratory, with its articulator"
         }
       ]
     },
@@ -1313,13 +1313,13 @@
       {
         "num": "03",
         "titre": "Crowns, bridges and dentures",
-        "intro": "Protecting a fragile tooth or replacing teeth, with pieces made in our workshop.",
+        "intro": "Protecting a fragile tooth or replacing teeth, with pieces made in our integrated dental laboratory.",
         "image": "/v2/atelier.webp",
-        "alt": "The workshop bench",
+        "alt": "The bench of the integrated dental laboratory",
         "soins": [
           {
             "nom": "Indirect restoration service: inlay, crown, bridge",
-            "desc": "Made in the workshop to protect a fragile tooth or replace a missing one.",
+            "desc": "Made in the integrated dental laboratory to protect a fragile tooth or replace a missing one.",
             "slug": "incrustation-couronne-pont"
           },
           {
@@ -1359,17 +1359,17 @@
           },
           {
             "nom": "Fluoride tray service",
-            "desc": "Applying fluoride at home to strengthen enamel, if your decay risk warrants it. Made in the workshop.",
+            "desc": "Applying fluoride at home to strengthen enamel, if your decay risk warrants it. Made in the integrated dental laboratory.",
             "slug": "gouttiere-de-fluor"
           },
           {
             "nom": "Custom mouthguard service",
-            "desc": "According to your sport, your trade or your hobby. Custom-made in the workshop.",
+            "desc": "According to your sport, your trade or your hobby. Custom-made in the integrated dental laboratory.",
             "slug": "protecteur-buccal"
           },
           {
             "nom": "Occlusal splint service",
-            "desc": "Protecting the teeth if you grind or clench. Made in the workshop.",
+            "desc": "Protecting the teeth if you grind or clench. Made in the integrated dental laboratory.",
             "slug": "plaque-occlusale"
           }
         ]
@@ -1412,7 +1412,7 @@
     "apres": "After treatment",
     "faq": "Frequently asked questions",
     "servicesLies": "Related services",
-    "lienAtelier": "The workshop →",
+    "lienAtelier": "The integrated dental laboratory →",
     "avis": "The information on this page is general. Only an examination can tell what suits your situation.",
     "encadreSurtitre": "[ Studio Dentaire [de facto] ]",
     "encadreTitre": "An examination first",
@@ -1420,10 +1420,10 @@
   },
   "apropos": {
     "metaTitre": "About — Studio Dentaire [de facto]",
-    "metaDescription": "An independent dental studio on Fleury Street East, in Ahuntsic. Dr Bader Ramdani, general dentist, with a denture workshop on site.",
+    "metaDescription": "An independent dental studio on Fleury Street East, in Ahuntsic. Dr Bader Ramdani, general dentist, with an integrated dental laboratory.",
     "surtitre": "[ About ]",
     "titre": "About Studio Dentaire [de facto]",
-    "intro": "Studio Dentaire [de facto] is an independent studio on Fleury Street East, in Ahuntsic. We designed the place to take the time: an office to talk, bright rooms to treat, a workshop to build.",
+    "intro": "Studio Dentaire [de facto] is an independent studio on Fleury Street East, in Ahuntsic. We designed the place to take the time: an office to talk, bright rooms to treat, an integrated dental laboratory to build.",
     "altHero": "The studio's facade at 728 Fleury Street East",
     "pieces": {
       "titre": "The studio, room by room",
@@ -1472,16 +1472,16 @@
         },
         {
           "num": "08",
-          "nom": "The workshop.",
+          "nom": "The integrated dental laboratory.",
           "texte": "Where they are made.",
-          "alt": "The workshop bench, with articulator"
+          "alt": "The bench of the integrated dental laboratory, with articulator"
         }
       ]
     },
     "blocs": [
       {
         "titre": "The dentist",
-        "texte": "Dr Bader Ramdani, general dentist, born in Montreal. A 2021 doctor of dental medicine from Université Laval in Quebec City, he is a member of the Ordre des dentistes du Québec. He founded Studio [de facto] in Ahuntsic, with a denture workshop on site, to give himself the time to examine, to explain and to treat. He sees patients in French, English and Arabic."
+        "texte": "Dr Bader Ramdani, general dentist, born in Montreal. A 2021 doctor of dental medicine from Université Laval in Quebec City, he is a member of the Ordre des dentistes du Québec. He founded Studio [de facto] in Ahuntsic, with an integrated dental laboratory, to give himself the time to examine, to explain and to treat. He sees patients in French, English and Arabic."
       },
       {
         "titre": "The studio team",
@@ -1586,9 +1586,9 @@
     "ctaTitre": "Start with stage 0."
   },
   "atelier": {
-    "metaTitre": "Workshop — a dental technologist within the studio itself",
+    "metaTitre": "Integrated dental laboratory — a dental technologist within the studio itself",
     "metaDescription": "Crowns, dentures and guards designed and made on site, in Ahuntsic. Try-ins and adjustments at the studio.",
-    "surtitre": "[ Workshop ]",
+    "surtitre": "[ Integrated dental laboratory ]",
     "titre": "A dental technologist within the studio itself",
     "intro": "Crowns, dentures and guards, designed and made on site. Try-ins and adjustments at the studio, without going through an outside laboratory.",
     "legendeHero": "The digital design room (CAD-CAM)",
@@ -1699,8 +1699,8 @@
       }
     ],
     "equipementNote": "Externally: digitizing of conventional impressions and metal frameworks.",
-    "equipeTitre": "The workshop team",
-    "equipeTexte": "The workshop is made up of Dr Ramdani, general dentist and founder of studio [de facto], and a dental technologist, Amira Thameur, who graduated in 2022 and is a member of the Ordre des technologues en prothèses et appareils dentaires du Québec. Dr Ramdani plans and supervises every piece; Amira Thameur makes it and finishes it by hand. Hand finishing is what separates a correct piece from one you never notice: it is the last tenth of a millimetre, and no machine does it for you.",
+    "equipeTitre": "The integrated dental laboratory team",
+    "equipeTexte": "The integrated dental laboratory is made up of Dr Ramdani, general dentist and founder of studio [de facto], and a dental technologist, Amira Thameur, who graduated in 2022 and is a member of the Ordre des technologues en prothèses et appareils dentaires du Québec. Dr Ramdani plans and supervises every piece; Amira Thameur makes it and finishes it by hand. Hand finishing is what separates a correct piece from one you never notice: it is the last tenth of a millimetre, and no machine does it for you.",
     "photos": [
       {
         "num": "01",
@@ -1718,7 +1718,7 @@
     "ctaTitre": "A crown or a denture to make? Start with an examination.",
     "changeIntro": "In most practices, the impression goes to a laboratory that will never see your mouth. Here, the person who makes your piece works a few metres from the treatment room.",
     "fabriqueIntro": "The list is deliberately precise: you can know, before starting, what is made here and what goes outside.",
-    "photosIntro": "The workshop occupies three benches, one after the other."
+    "photosIntro": "The integrated dental laboratory occupies three benches, one after the other."
   },
   "contactPage": {
     "metaTitre": "Contact — reaching us and coming to the studio",
@@ -2055,7 +2055,7 @@
     "atouts": [
       "Visit of about 1 h 30",
       "Written, illustrated report",
-      "Workshop in the studio"
+      "Integrated dental laboratory"
     ],
     "ctaPrincipal": "See the free slots",
     "offreTitre": "The complete first visit, at the house price",
@@ -2277,7 +2277,7 @@
     ],
     "labTitre": "Why a laboratory at the studio",
     "labTexte": "The dentist sees the piece being made and adjusts it himself. When a touch-up is needed, it is done on site.",
-    "labLien": "Visit the workshop →",
+    "labLien": "Visit the integrated dental laboratory →",
     "offresTitre": "To get started",
     "couvertureTitre": "Coverage",
     "couvertureTexte": "CDCP, RAMQ and private insurance accepted. Before any treatment, you receive a written estimate of the costs.",

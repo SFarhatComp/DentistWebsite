@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Section, TitreSection } from "@/components/v2/section"
@@ -196,7 +197,7 @@ export default async function FicheServicePage(props: {
             <div className="mt-14 border-t border-border pt-6">
               <h2 className="m-0 font-display text-[22px]">{t("fiche.servicesLies")}</h2>
               <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-                <Link href={`/${lang}/atelier`} className="font-medium underline-offset-4 hover:text-primary">
+                <Link href={`/${lang}/laboratoire`} className="font-medium underline-offset-4 hover:text-primary">
                   {t("fiche.lienAtelier")}
                 </Link>
                 {liees.map((r) => (
@@ -218,7 +219,7 @@ export default async function FicheServicePage(props: {
           <aside className="lg:sticky lg:top-28 lg:self-start">
             <div className="rounded-sm bg-plum-deep p-8 text-white">
               <p className="m-0 text-[13px] font-medium uppercase tracking-[0.16em] text-lavender">
-                {t("fiche.encadreSurtitre")}
+                {avecLogo(t("fiche.encadreSurtitre"))}
               </p>
               <p className="mt-4 font-display text-[27px] leading-[1.2]">{t("fiche.encadreTitre")}</p>
               <p className="mt-3 leading-relaxed text-white/80">{t("fiche.encadreTexte")}</p>

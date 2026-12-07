@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { getTranslationList, getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
@@ -317,7 +318,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
             onChange={(e) => setConsentement(e.target.checked)}
             className="mt-1 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
           />
-          <span>{t("rdv.consentement")}</span>
+          <span>{avecLogo(t("rdv.consentement"))}</span>
         </label>
 
         <button

@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { GrilleFilets, CaseFilets } from "@/components/v2/grille-filets"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
@@ -211,7 +212,7 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
               {t("nouveauPatient.piedAccessibilite")}
             </Link>
           </div>
-          <p className="mt-6 text-[15px]">{t("nouveauPatient.piedMentions")}</p>
+          <p className="mt-6 text-[15px]">{avecLogo(t("nouveauPatient.piedMentions"))}</p>
           <p className="mt-2 text-sm text-white/70">{t("nouveauPatient.piedResponsable")}</p>
           <p className="mt-2 text-sm text-white/70">{t("nouveauPatient.piedAvis")}</p>
         </div>

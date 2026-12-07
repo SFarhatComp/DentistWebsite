@@ -1,14 +1,14 @@
 ---
 slug: incrustation-couronne-pont
-title: 'Service de couronnes et de ponts à Ahuntsic, avec atelier sur place'
+title: 'Service de couronnes et de ponts à Ahuntsic, avec laboratoire dentaire intégré'
 shortDescription: >-
-  Fabriquée à l'atelier pour protéger une dent fragile ou remplacer une dent
+  Fabriquée au laboratoire dentaire intégré pour protéger une dent fragile ou remplacer une dent
   absente.
 surtitre: '[ Stade 2 · Couronnes et ponts ]'
 intro: >-
   Une couronne recouvre une dent fragile pour la protéger. Un pont remplace une
   dent absente en s'appuyant sur les dents voisines. Au Studio De Facto, ces
-  pièces sont conçues numériquement et fabriquées à notre atelier, en zircone,
+  pièces sont conçues numériquement et fabriquées à notre laboratoire dentaire intégré, en zircone,
   en céramique ou en résine selon le cas.
 variantes:
   - nom: Incrustation
@@ -39,7 +39,7 @@ treatmentSteps:
     Restauration temporaire imprimée, pour protéger la dent et valider la forme
     et la morsure.
   - >-
-    Conception à l'ordinateur et fabrication à l'atelier : zircone, céramique
+    Conception à l'ordinateur et fabrication au laboratoire dentaire intégré : zircone, céramique
     pressée ou porcelaine stratifiée à la main.
   - >-
     Essai en bouche : contacts avec les dents voisines, ajustement, morsure et

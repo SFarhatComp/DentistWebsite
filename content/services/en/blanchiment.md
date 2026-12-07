@@ -20,7 +20,7 @@ treatmentSteps:
     A prior examination: decay, gums and sensitivity are checked before anything
     is undertaken.
   - Recording of the starting shade and photographs.
-  - Digital impression and fabrication of the trays in the workshop.
+  - Digital impression and fabrication of the trays in the integrated dental laboratory.
   - >-
     Explanation of the product, the duration and the frequency, then supervised
     application.

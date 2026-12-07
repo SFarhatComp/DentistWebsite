@@ -84,7 +84,7 @@ const config: Config = {
        * donc pas : ce sont les grilles et les images qui occupent la place. */
       maxWidth: { page: "clamp(1240px, 86vw, 1600px)" },
       // La maquette replie la navigation en bouton « Menu » sous 1200 px.
-      screens: { nav: "1200px" },
+      screens: { nav: "1440px" },
       backgroundImage: { hero: "var(--hero)" },
     },
   },

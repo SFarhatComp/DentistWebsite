@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/couronnes-protheses",
     "/services",
     "/parcours",
-    "/atelier",
+    "/laboratoire",
     "/a-propos",
     "/faq",
     "/contact",

@@ -82,7 +82,7 @@ export default async function CouronnesProthesesPage(props: { params: Promise<{ 
             <p className="mt-5 text-[19px] leading-[1.6] text-white/85">{t("couronnes.labTexte")}</p>
           </div>
           <Link
-            href={`/${lang}/atelier`}
+            href={`/${lang}/laboratoire`}
             className="inline-flex min-h-12 items-center text-base font-medium text-primary-pale underline-offset-4 hover:underline"
           >
             {t("couronnes.labLien")}
