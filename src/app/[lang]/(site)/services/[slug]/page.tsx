@@ -61,7 +61,12 @@ export default async function FicheServicePage(props: {
     <>
       {/* En-tête sombre : l'en-tête du site flotte par-dessus. */}
       <section className="relative flex min-h-[680px] flex-col overflow-hidden bg-hero text-white">
-        <div className="mx-auto mb-0 mt-auto w-full max-w-page px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px]">
+        <div
+          className={`mx-auto mb-0 mt-auto grid w-full max-w-page items-end gap-x-16 gap-y-10 px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px] ${
+            s.variantes && s.variantes.length > 0 ? "lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]" : ""
+          }`}
+        >
+          <div className="min-w-0">
           <nav aria-label={t("fiche.filAriane")} className="flex flex-wrap gap-2 text-[13px] text-white/70">
             <Link href={`/${lang}`} className="text-white/70 no-underline hover:text-white">
               {t("fiche.accueil")}
@@ -80,21 +85,24 @@ export default async function FicheServicePage(props: {
             {s.title}
           </h1>
           <p className="mt-6 max-w-[64ch] text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-white/[0.88]">
-            {s.intro ?? s.shortDescription}
+            {avecLogo(s.intro ?? s.shortDescription)}
           </p>
+          </div>
 
           {s.variantes && s.variantes.length > 0 && (
-            <div className="mt-10 grid w-full max-w-[480px] grid-cols-3 gap-px overflow-hidden rounded-sm bg-white/[0.18]">
+            <div className="grid w-full grid-cols-1 gap-px overflow-hidden rounded-sm bg-white/[0.18] sm:grid-cols-3 lg:grid-cols-1">
               {s.variantes.map((v, i) => {
                 const Icone = ICONES_VARIANTES[i]
                 return (
                   <div
                     key={v.nom}
-                    className="flex flex-col items-center gap-3 bg-plum-dark px-4 py-6 text-center"
+                    className="flex flex-col items-center gap-3 bg-plum-dark px-5 py-6 text-center lg:flex-row lg:items-center lg:gap-5 lg:text-left"
                   >
                     {Icone && <Icone taille={28} className="shrink-0 text-primary-pale" />}
-                    <span className="font-display text-[24px] leading-[1.1]">{v.nom}</span>
-                    <span className="text-[15px] text-white/75">{v.desc}</span>
+                    <span className="flex flex-col gap-1">
+                      <span className="font-display text-[24px] leading-[1.1]">{v.nom}</span>
+                      <span className="text-[15px] text-white/75">{v.desc}</span>
+                    </span>
                   </div>
                 )
               })}

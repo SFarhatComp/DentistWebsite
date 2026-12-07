@@ -27,7 +27,7 @@ export function Logo({ className = "", titre = "Studio Dentaire [de facto]" }: {
   )
 }
 
-const NOM = /(Studio Dentaire \[de facto\]|[Ss]tudio \[de facto\])/
+const NOM = /(Studio Dentaire \[de facto\]|[Ss]tudio \[de facto\]|Studio (?:Dentaire )?De Facto)/
 
 /** Logo à la hauteur du texte courant ; un peu plus grand dans un titre. */
 export function avecLogo(texte: string, taille: "texte" | "titre" = "texte"): ReactNode {

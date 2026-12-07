@@ -34,14 +34,14 @@ export default async function ConfidentialitePage(props: { params: Promise<{ lan
 
       <section className="bg-background">
         <div className="mx-auto max-w-page px-[clamp(16px,5vw,56px)] py-24">
-          <div className="max-w-[72ch]">
-            <p className="m-0 border-l-2 border-primary bg-surface py-5 pl-6 pr-5 text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-foreground/85">
+          <div>
+            <p className="m-0 max-w-[90ch] border-l-2 border-primary bg-surface py-5 pl-6 pr-5 text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-foreground/85">
               {t("confidentialite.intro")}
             </p>
 
-            <div className="mt-12">
+            <div className="mt-12 grid gap-x-16 gap-y-10 md:grid-cols-2">
               {sections.map((s, i) => (
-                <div key={s.title} className="border-t border-foreground/15 pt-8 first:border-t-0 first:pt-0 [&+&]:mt-10">
+                <div key={s.title} className="border-t border-foreground/15 pt-8">
                   <div className="flex items-baseline gap-3">
                     <span className="font-display text-[22px] leading-none text-muted-foreground tabular-nums">
                       {String(i + 1).padStart(2, "0")}

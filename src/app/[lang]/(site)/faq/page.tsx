@@ -51,21 +51,13 @@ export default async function FaqPage(props: { params: Promise<{ lang: string }>
 
   return (
     <>
-      <HeroPage lang={lang} surtitre={t("faqPage.surtitre")} titre={t("faqPage.titre")} hauteur={460} />
+      <HeroPage lang={lang} surtitre={t("faqPage.surtitre")} titre={t("faqPage.titre")} intro={`${t("faqPage.introAvant")}514 863-7805${t("faqPage.introApres")}`} image="/v2/salle-attente.webp" alt="" hauteur={560} />
 
       <section className="bg-background">
         <div className="mx-auto flex max-w-page flex-wrap items-start gap-[72px] px-[clamp(16px,5vw,56px)] py-24">
           {/* La colonne des questions prend toute la place disponible : le
               facteur 999 la fait passer avant la carte au moment du repli. */}
           <div className="flex min-w-0 flex-[999_1_560px] flex-col gap-14">
-            <p className="m-0 max-w-[68ch] text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-foreground/85">
-              {t("faqPage.introAvant")}
-              <a href="tel:+15148637805" className="text-primary no-underline hover:underline">
-                514 863-7805
-              </a>
-              {t("faqPage.introApres")}
-            </p>
-
             {groupes.map((g) => (
               <div key={g.titre}>
                 <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">

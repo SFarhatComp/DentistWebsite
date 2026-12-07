@@ -56,8 +56,8 @@ export default async function AtelierPage(props: { params: Promise<{ lang: strin
       {/* Héros propre à cette page : il porte la grille des sept pièces et une
           photo légendée, que le héros commun ne sait pas rendre. */}
       <section className="relative flex min-h-[680px] flex-col overflow-hidden bg-hero text-white">
-        <div className="relative mx-auto mb-0 mt-auto flex w-full max-w-page flex-wrap items-end justify-between gap-12 px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px]">
-          <div className="min-w-0 flex-[1_1_520px]">
+        <div className="relative mx-auto mb-0 mt-auto grid w-full max-w-page items-center gap-x-16 gap-y-12 px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px] lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+          <div className="min-w-0">
             <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-surface-alt">
               {t("atelier.surtitre")}
             </p>
@@ -83,7 +83,7 @@ export default async function AtelierPage(props: { params: Promise<{ lang: strin
             </ul>
           </div>
 
-          <figure className="relative m-0 mb-4 mr-4 w-full max-w-[400px] flex-[0_1_400px]">
+          <figure className="relative m-0 mb-4 mr-4 w-[calc(100%-1rem)] max-w-[520px] justify-self-start lg:justify-self-end">
             <span
               aria-hidden="true"
               className="absolute inset-0 translate-x-4 translate-y-4 rounded-[2px] border border-primary"
@@ -120,29 +120,33 @@ export default async function AtelierPage(props: { params: Promise<{ lang: strin
         </div>
       </section>
 
+      {/* Ce qu'on fabrique : titre et intro à gauche, les familles en colonnes
+          à droite, pour occuper toute la largeur au lieu d'une seule colonne. */}
       <section className="bg-background">
-        <div className="mx-auto max-w-page px-[clamp(16px,5vw,56px)] py-24">
-          <div className="max-w-[72ch]">
+        <div className="mx-auto grid max-w-page gap-x-16 gap-y-10 px-[clamp(16px,5vw,56px)] py-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
+          <div>
             <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
               {t("atelier.fabriqueTitre")}
             </h2>
             <p className="mt-4 text-foreground/85">{t("atelier.fabriqueIntro")}</p>
+          </div>
 
+          <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
             {fabrique.map((f) => (
-              <div key={f.famille} className="mt-7">
+              <div key={f.famille} className="border-t border-foreground/15 pt-5">
                 <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
                   {f.famille}
                 </p>
                 <ul className="m-0 mt-3 flex list-none flex-col gap-2.5 p-0">
                   {f.items.map((it) => (
                     <li key={it.texte} className="flex gap-3">
-                      <span aria-hidden="true" className="font-display text-muted-foreground">
-                        [ ]
+                      <span aria-hidden="true" className="font-display text-primary">
+                        —
                       </span>
                       <span>
                         {it.texte}
                         {it.sous && (
-                          <ul className="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 pl-[18px]">
+                          <ul className="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 pl-[18px] text-foreground/80">
                             {it.sous.map((s) => (
                               <li key={s}>{s}</li>
                             ))}
@@ -154,34 +158,43 @@ export default async function AtelierPage(props: { params: Promise<{ lang: strin
                 </ul>
               </div>
             ))}
-
-            <div className="mt-10 border-t border-foreground/15 pt-6">
-              <h2 className="m-0 font-display text-[27px] font-semibold leading-[1.2]">
-                {t("atelier.equipementTitre")}
-              </h2>
-              <div className="mt-5 grid grid-cols-[repeat(auto-fill,minmax(190px,1fr))] gap-px overflow-hidden rounded-sm bg-foreground/15">
-                {equipement.map((e, i) => {
-                  const Icone = EQUIP[i]
-                  return (
-                    <div key={e.nom} className="flex items-center gap-3.5 bg-background p-4">
-                      <span className="flex shrink-0 text-foreground">{Icone ? <Icone /> : null}</span>
-                      <span className="flex min-w-0 flex-col gap-0.5">
-                        <span className="text-xs uppercase tracking-[0.12em] text-muted-foreground">{e.role}</span>
-                        <span className="font-display text-[22px] leading-[1.1]">{e.nom}</span>
-                      </span>
-                    </div>
-                  )
-                })}
-              </div>
-              <p className="mt-4 text-sm text-muted-foreground">{t("atelier.equipementNote")}</p>
-            </div>
-
-            <div className="mt-10 border-t border-foreground/15 pt-6">
-              <h2 className="m-0 font-display text-[27px] font-semibold leading-[1.2]">{t("atelier.equipeTitre")}</h2>
-              <p className="mt-3 text-foreground/85">{avecLogo(t("atelier.equipeTexte"))}</p>
-            </div>
           </div>
+        </div>
+      </section>
 
+      {/* L'équipement sur toute la largeur : une case par appareil, sans case
+          vide en fin de rangée. */}
+      <section className="bg-surface">
+        <div className="mx-auto max-w-page px-[clamp(16px,5vw,56px)] py-20">
+          <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
+            {t("atelier.equipementTitre")}
+          </h2>
+          <ul className="m-0 mt-10 grid list-none grid-cols-2 gap-3 p-0 sm:gap-4 md:grid-cols-3 lg:grid-cols-5">
+            {equipement.map((e, i) => {
+              const Icone = EQUIP[i]
+              return (
+                <li key={e.nom} className="flex flex-col gap-4 rounded-sm border border-foreground/15 bg-background p-6">
+                  <span className="flex text-primary">{Icone ? <Icone /> : null}</span>
+                  <span className="flex min-w-0 flex-col gap-1">
+                    <span className="text-xs uppercase tracking-[0.12em] text-muted-foreground">{e.role}</span>
+                    <span className="font-display text-[24px] leading-[1.1]">{e.nom}</span>
+                  </span>
+                </li>
+              )
+            })}
+          </ul>
+          <p className="mt-5 text-sm text-muted-foreground">{t("atelier.equipementNote")}</p>
+        </div>
+      </section>
+
+      <section className="bg-background">
+        <div className="mx-auto grid max-w-page gap-x-16 gap-y-4 px-[clamp(16px,5vw,56px)] py-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
+          <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
+            {t("atelier.equipeTitre")}
+          </h2>
+          <p className="m-0 text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-foreground/85">
+            {avecLogo(t("atelier.equipeTexte"))}
+          </p>
         </div>
       </section>
 

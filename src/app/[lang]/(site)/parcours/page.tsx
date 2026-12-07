@@ -38,6 +38,8 @@ export default async function ParcoursPage(props: { params: Promise<{ lang: stri
         surtitre={t("parcours.surtitre")}
         titre={t("parcours.titre")}
         intro={t("parcours.intro")}
+        image="/v2/bureau.webp"
+        alt=""
         hauteur={680}
       />
 
