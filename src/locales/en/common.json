@@ -996,7 +996,7 @@
   },
   "visite": {
     "metaTitre": "First dental visit in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $310 for the complete examination, cleaning and an illustrated report, or a free 30-minute consultation. What to bring, coverage and payment.",
+    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $301 for the complete examination, cleaning and an illustrated report, or a free 30-minute consultation. What to bring, coverage and payment.",
     "surtitre": "[ First visit ]",
     "titre": "Your first visit to the dentist, in Ahuntsic",
     "intro": "A complete oral health assessment. We listen, we examine, we explain. You leave with a written summary and advice suited to you, with no obligation to proceed.",
@@ -1059,7 +1059,7 @@
         ]
       },
       {
-        "num": "About 1 h 30 · $310",
+        "num": "About 1 h 30 · $301",
         "titre": "Complete examination and cleaning.",
         "intro": "The complete examination, followed by the cleaning.",
         "points": [
@@ -2049,7 +2049,7 @@
   },
   "nouveauPatient": {
     "metaTitre": "Dentist in Ahuntsic accepting new patients",
-    "metaDescription": "Complete first visit for $310: examination, cleaning, 30 minutes at the office and an illustrated written report. Studio Dentaire [de facto], in Ahuntsic, accepts new patients.",
+    "metaDescription": "Complete first visit for $301: examination, cleaning, 30 minutes at the office and an illustrated written report. Studio Dentaire [de facto], in Ahuntsic, accepts new patients.",
     "titre": "Dentist in Ahuntsic accepting new patients",
     "intro": "A complete first visit of about an hour and a half: examination, cleaning, then 30 minutes at the office to look at everything together. You decide what comes next.",
     "atouts": [
@@ -2060,7 +2060,7 @@
     "ctaPrincipal": "See the free slots",
     "offreTitre": "The complete first visit, at the house price",
     "prixRegulierEtiquette": "Complete first visit",
-    "prixRegulier": "$310",
+    "prixRegulier": "$301",
     "prixOuvertureEtiquette": "With panoramic X-ray",
     "prixOuverture": "$395",
     "offreCondition": "For new patients. The panoramic X-ray is added only if it is indicated.",
@@ -2103,7 +2103,7 @@
   },
   "offres": {
     "surtitre": "[ House price ]",
-    "titre": "The complete first visit: $310",
+    "titre": "The complete first visit: $301",
     "intro": "About 1 h 30, for new patients. We examine, we clean, then we sit down at the office to look at everything together.",
     "comprendTitre": "Includes",
     "comprend": [
