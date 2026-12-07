@@ -182,12 +182,12 @@
     "courriel": "info@studiodefacto.ca",
     "heures": "Hours",
     "horaireLabel": "Hours",
-    "horaireDays": "Monday to Wednesday",
-    "horaireHours": "10 a.m. to 6 p.m.",
+    "horaireDays": "Monday to Thursday · Saturday and Sunday",
+    "horaireHours": "noon to 8 p.m. · 10 a.m. to 2 p.m.",
     "phonePlaceholder": "514 863 7805",
     "phoneTel": "+15148637805",
     "emailPlaceholder": "contact@studiodefacto.ca",
-    "hoursPlaceholder": "Mon. – Wed. · 10 a.m. to 6 p.m.",
+    "hoursPlaceholder": "Mon. – Thu. · noon to 8 p.m. · Sat. – Sun. · 10 a.m. to 2 p.m.",
     "coordonneesHeading": "Contact information",
     "nousEcrireHeading": "Write to us",
     "demanderRdv": "Book an appointment",
@@ -209,13 +209,13 @@
       "formulaire": "Emergency form"
     },
     "mapTitle": "Map — [de facto] Dental Studio",
-    "metaDescription": "[de facto] Dental Studio — 728 rue Fleury Est, Ahuntsic, Montreal. Phone: 514 863 7805. Monday to Wednesday, 10 a.m. to 6 p.m.",
+    "metaDescription": "Studio Dentaire [de facto] — 728 Fleury Street East, Ahuntsic, Montréal. Phone: 514 863-7805. Monday to Thursday, noon to 8 p.m.; Saturday and Sunday, 10 a.m. to 2 p.m.",
     "phoneDisplay": "514 863-7805",
     "adresseComplete": "728 rue Fleury Est, Montreal",
-    "heuresLundi": "Monday 10 a.m. to 6 p.m.",
-    "heuresMardi": "Tuesday 10 a.m. to 6 p.m.",
-    "heuresMercredi": "Wednesday 3 p.m. to 8 p.m.",
-    "heuresJeudiVendredi": "Thursday and Friday: coming soon"
+    "heuresLundi": "Monday to Thursday: noon to 8 p.m.",
+    "heuresMardi": "Saturday and Sunday: 10 a.m. to 2 p.m.",
+    "heuresMercredi": "Friday: closed",
+    "heuresJeudiVendredi": "Closed on statutory holidays"
   },
   "consentGroup": {
     "block1Title": "Required consents",
@@ -590,7 +590,7 @@
     "laboratoire": "Laboratory",
     "rendezVous": "Book an appointment",
     "horaires": "Hours",
-    "horairesPlaceholder": "Mon. – Wed. · 10 a.m. to 6 p.m.",
+    "horairesPlaceholder": "Mon. – Thu. · noon to 8 p.m. · Sat. – Sun. · 10 a.m. to 2 p.m.",
     "mention": "Information on this site does not replace a clinical evaluation by a dentist.",
     "signature1": "Nothing more.",
     "signature2": "Nothing less.",
@@ -632,9 +632,9 @@
       "note": "Choose an available time, tell us what you need, then enter your contact details. Every appointment booked online must be confirmed by the studio within 24 hours.",
       "motifs": [
         "Complete examination (new patient)",
-        "Complete examination and cleaning",
+        "House offer: examination, cleaning and panoramic X-ray",
         "Dental emergency",
-        "Targeted consultation",
+        "Free consultation: denture, aligners or aesthetics",
         "Cleaning",
         "Denture",
         "Repair a tooth",
@@ -644,13 +644,16 @@
         "No preference",
         "Monday",
         "Tuesday",
-        "Wednesday"
+        "Wednesday",
+        "Thursday",
+        "Saturday",
+        "Sunday"
       ],
       "moments": [
         "No preference",
-        "Morning",
+        "Morning (weekends)",
         "Afternoon",
-        "Evening (Wednesday only)"
+        "Evening (Monday to Thursday)"
       ]
     },
     "espaces": {
@@ -842,7 +845,7 @@
       "A crown, filling or denture broken or come loose",
       "Bleeding after an extraction"
     ],
-    "appelerHeures": "Hours to reach the studio: Monday and Tuesday, 10 a.m. to 6 p.m.; Wednesday, 3 p.m. to 8 p.m.",
+    "appelerHeures": "Hours to reach the studio: Monday to Thursday, noon to 8 p.m.; Saturday and Sunday, 10 a.m. to 2 p.m.",
     "horsHeuresTitre": "Outside our hours",
     "horsHeuresTexte": "If you have signs of an infection spreading through the body (fever, chills, swelling of the face that is increasing, difficulty swallowing or breathing, extreme fatigue), go without delay to a hospital emergency department or call 911. For a health question, Info-Santé answers at 811.",
     "formTitre": "Emergency request",
@@ -1008,16 +1011,15 @@
     "commencerIntro": "Choose the appointment that matches what you need.",
     "commencer": [
       {
-        "num": "30 minutes",
-        "titre": "Targeted consultation.",
-        "intro": "For one specific question:",
+        "num": "30 minutes · free",
+        "titre": "Free consultation.",
+        "intro": "To talk about one specific project:",
         "points": [
           "Denture",
-          "Aesthetics",
-          "Second opinion",
-          "Emergency"
+          "Clear aligners",
+          "Smile aesthetics"
         ],
-        "note": "No commitment. We answer your questions and point you to the right resources if needed."
+        "note": "No X-rays, no treatment and no commitment. Offered until March 7, 2027. Emergencies are billed at the regular rate."
       },
       {
         "num": "About 1 hour",
@@ -1030,9 +1032,9 @@
         ]
       },
       {
-        "num": "About 1 h 30",
-        "titre": "Complete examination and cleaning.",
-        "intro": "The complete examination, followed by the cleaning.",
+        "num": "About 1 h 30 · $395",
+        "titre": "The house offer: complete examination, cleaning and panoramic X-ray.",
+        "intro": "The complete examination with its X-rays, the panoramic X-ray, then the cleaning.",
         "points": [
           "Advice and a review of hygiene and prevention",
           "Referral to a specialist, if warranted",
@@ -1231,8 +1233,8 @@
             "slug": "examen-complet"
           },
           {
-            "nom": "Targeted consultation",
-            "desc": "30 minutes for one specific question: a denture, aesthetics or a second opinion.",
+            "nom": "Free consultation",
+            "desc": "30 minutes, at no cost, about a denture, aligners or the look of your smile. No X-rays, no treatment.",
             "slug": "consultation-ciblee"
           },
           {
@@ -1714,19 +1716,19 @@
     "heuresTitre": "Hours",
     "heures": [
       {
-        "jour": "Monday",
-        "valeur": "10 a.m. to 6 p.m."
+        "jour": "Monday to Thursday",
+        "valeur": "noon to 8 p.m."
       },
       {
-        "jour": "Tuesday",
-        "valeur": "10 a.m. to 6 p.m."
+        "jour": "Friday",
+        "valeur": "Closed"
       },
       {
-        "jour": "Wednesday",
-        "valeur": "3 p.m. to 8 p.m."
+        "jour": "Saturday and Sunday",
+        "valeur": "10 a.m. to 2 p.m."
       },
       {
-        "jour": "Thursday to Sunday",
+        "jour": "Statutory holidays",
         "valeur": "Closed"
       }
     ],
@@ -1810,11 +1812,11 @@
           },
           {
             "q": "How long does the first appointment take?",
-            "r": "A focused consultation takes 30 minutes, a complete examination about an hour, and a complete examination with cleaning about an hour and a half. For a complex case, a second appointment at the consultation desk is used to go over the treatment plan."
+            "r": "A free consultation takes 30 minutes, a complete examination about an hour, and the house offer (complete examination, cleaning and panoramic X-ray) about 1 h 30. For a complex case, a second appointment in the consultation office is used to go over the treatment plan."
           },
           {
             "q": "Are you open evenings or weekends?",
-            "r": "For now, Wednesday until 8 p.m.; the studio is closed Thursday through Sunday. Dr Ramdani plans to open the studio full time: new hours are coming."
+            "r": "Yes: Monday to Thursday until 8 p.m., and Saturday and Sunday from 10 a.m. to 2 p.m. The studio is closed on Fridays and statutory holidays."
           },
           {
             "q": "How do I cancel or move an appointment?",
@@ -1825,6 +1827,10 @@
       {
         "titre": "Coverage and costs",
         "questions": [
+          {
+            "q": "How much does a first visit cost?",
+            "r": "The house offer — complete examination, cleaning and panoramic X-ray — is $395 until March 7, 2027. Consultations about a denture, aligners or aesthetics are free, with no X-rays and no treatment. Emergencies are billed at the regular rate."
+          },
           {
             "q": "Do you accept the Canadian Dental Care Plan (CDCP)?",
             "r": "Yes. Bring your card to the first visit."
@@ -1896,10 +1902,9 @@
       "texte": "Every treatment begins with an examination and a clear explanation. You decide afterwards.",
       "adresse": "728 Fleury Street East, Montreal",
       "heures": [
-        "Monday 10 a.m. to 6 p.m.",
-        "Tuesday 10 a.m. to 6 p.m.",
-        "Wednesday 3 p.m. to 8 p.m.",
-        "Thursday and Friday: coming soon"
+        "Monday to Thursday: noon to 8 p.m.",
+        "Saturday and Sunday: 10 a.m. to 2 p.m.",
+        "Friday: closed"
       ]
     }
   },
@@ -1933,9 +1938,9 @@
     ],
     "motifs": [
       "Complete examination (new patient)",
-      "Complete examination and cleaning",
+      "House offer: examination, cleaning and panoramic X-ray",
       "Dental emergency",
-      "Focused consultation",
+      "Free consultation: denture, aligners or aesthetics",
       "Cleaning",
       "Denture",
       "Repair a tooth",
@@ -1945,13 +1950,16 @@
       "No preference",
       "Monday",
       "Tuesday",
-      "Wednesday"
+      "Wednesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
     ],
     "moments": [
       "No preference",
-      "Morning",
+      "Morning (weekends)",
       "Afternoon",
-      "Evening (Wednesday only)"
+      "Evening (Monday to Thursday)"
     ],
     "noteFormulaire": "Do not describe your health condition here; we will discuss it on the call. The information you send is used only to handle your request.",
     "noteFormulaireLien": "Privacy policy",
@@ -1973,7 +1981,7 @@
         "enLigne": "Yes"
       },
       {
-        "motif": "Complete examination and cleaning (new patient)",
+        "motif": "House offer: complete examination, cleaning and panoramic X-ray (new patient)",
         "duree": "90 min",
         "enLigne": "Yes"
       },
@@ -1983,7 +1991,7 @@
         "enLigne": "Yes"
       },
       {
-        "motif": "Focused consultation (denture, aesthetics, second opinion)",
+        "motif": "Free consultation (denture, aligners, aesthetics)",
         "duree": "30 min",
         "enLigne": "Yes"
       },
@@ -2002,10 +2010,9 @@
     "dureesNoteApres": ".",
     "adresse": "728 Fleury Street East, Montreal · 2nd floor",
     "heures": [
-      "Monday 10 a.m. to 6 p.m.",
-      "Tuesday 10 a.m. to 6 p.m.",
-      "Wednesday 3 p.m. to 8 p.m.",
-      "Thursday and Friday: coming soon"
+      "Monday to Thursday: noon to 8 p.m.",
+      "Saturday and Sunday: 10 a.m. to 2 p.m.",
+      "Friday: closed"
     ],
     "avisTitre": "A request, not yet an appointment",
     "avisTexte": "The slot you choose is sent to the studio, which calls you back to confirm. That call is when we confirm the reason, the duration and your coverage.",
@@ -2027,40 +2034,38 @@
   },
   "nouveauPatient": {
     "metaTitre": "Dentist in Ahuntsic accepting new patients",
-    "metaDescription": "A complete examination of about an hour, a written report and a clear explanation of your options. Opening offer for new adult patients.",
+    "metaDescription": "New patients welcome in Ahuntsic: $395 house offer (complete examination, cleaning and panoramic X-ray) and free consultations for dentures, aligners or aesthetics.",
     "titre": "Dentist in Ahuntsic accepting new patients",
-    "intro": "A complete examination of about an hour, a written report and a clear explanation of your options. You decide what comes next.",
+    "intro": "Start with the house offer — complete examination, cleaning and panoramic X-ray, about 90 minutes, with an illustrated report — or with a free consultation. You decide what comes next.",
     "atouts": [
-      "Examination of about an hour",
-      "Written report given to you",
-      "Workshop inside the studio"
+      "Examination and cleaning in about 90 minutes",
+      "Illustrated report provided",
+      "Service in French, English and Arabic"
     ],
     "ctaPrincipal": "See the free slots",
-    "offreTitre": "Opening offer for new adult patients",
-    "prixRegulierEtiquette": "Regular price",
-    "prixRegulier": "$513",
-    "prixOuvertureEtiquette": "Opening price",
-    "prixOuverture": "$289",
-    "offreCondition": "For the first 100 adults, until January 1, 2027.",
-    "comprendTitre": "Includes",
+    "offreTitre": "Two ways to start",
+    "prixRegulierEtiquette": "House offer",
+    "prixRegulier": "$395",
+    "prixOuvertureEtiquette": "Denture, aligner or aesthetic consultation",
+    "prixOuverture": "Free",
+    "offreCondition": "Prices valid from December 7, 2026 to March 7, 2027. Emergencies are billed at the regular rate.",
+    "comprendTitre": "The house offer includes",
     "comprend": [
-      "Complete examination ($197)",
-      "Panoramic radiograph ($110)",
-      "Polishing ($81)",
-      "30 minutes of scaling ($125)",
-      "Written report"
+      "Complete examination, with the intraoral X-rays it requires",
+      "Panoramic X-ray",
+      "Cleaning (scaling, 2 units)",
+      "Explanation of your results and an illustrated report"
     ],
-    "comprendNote": "Over two visits. Intraoral radiographs are included in the price of the complete examination.",
-    "comprendPlus": "Also offered: the complete examination of the gums and, if needed, of crowns, bridges or dentures (regular price $148 each).",
+    "comprendNote": "About 90 minutes.",
+    "comprendPlus": "Free consultation: 30 minutes to talk about a denture, clear aligners or the look of your smile, with no X-rays and no treatment.",
     "comprendPasTitre": "Does not include",
-    "comprendPas": "Scaling beyond 30 minutes and the treatments recommended after the assessment.",
+    "comprendPas": "Fluoride, scaling beyond 2 units and the treatments recommended after the examination.",
     "pratiqueTitre": "Practical information",
     "adresse": "728 Fleury Street East, Montreal",
     "heures": [
-      "Monday 10 a.m. to 6 p.m.",
-      "Tuesday 10 a.m. to 6 p.m.",
-      "Wednesday 3 p.m. to 8 p.m.",
-      "Thursday and Friday: coming soon"
+      "Monday to Thursday: noon to 8 p.m.",
+      "Saturday and Sunday: 10 a.m. to 2 p.m.",
+      "Friday: closed"
     ],
     "couvertures": "CDCP, RAMQ and private insurance accepted",
     "faqTitre": "Frequently asked questions",
@@ -2071,7 +2076,7 @@
       },
       {
         "q": "How long does the first appointment take?",
-        "r": "A focused consultation takes 30 minutes, a complete examination about an hour, and a complete examination with cleaning about an hour and a half. For a complex case, a second appointment at the consultation desk is used to go over the treatment plan."
+        "r": "A free consultation takes 30 minutes, a complete examination about an hour, and the house offer (complete examination, cleaning and panoramic X-ray) about 1 h 30. For a complex case, a second appointment in the consultation office is used to go over the treatment plan."
       }
     ],
     "faqLien": "Learn more →",

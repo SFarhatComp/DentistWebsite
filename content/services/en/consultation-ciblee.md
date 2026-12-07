@@ -19,7 +19,10 @@ whenToConsult:
     You have a localised discomfort and want to know whether it needs prompt
     attention.
 bonASavoir: >-
-  A targeted consultation answers one question; it does not give a picture of
+  Until March 7, 2027, the consultation is free for a denture, clear aligners
+  or the look of your smile: it is then done without X-rays or treatment. A
+  second opinion and a localized discomfort are billed at the regular rate. A
+  targeted consultation answers one question; it does not give a picture of
   the whole mouth. For that, a complete examination is needed.
 treatmentSteps:
   - A conversation about the specific reason for your visit.

@@ -182,12 +182,12 @@
     "courriel": "info@studiodefacto.ca",
     "heures": "Heures d'ouverture",
     "horaireLabel": "Horaire",
-    "horaireDays": "Lundi au mercredi",
-    "horaireHours": "10 h à 18 h",
+    "horaireDays": "Lundi au jeudi · samedi et dimanche",
+    "horaireHours": "12 h à 20 h · 10 h à 14 h",
     "phonePlaceholder": "514 863 7805",
     "phoneTel": "+15148637805",
     "emailPlaceholder": "contact@studiodefacto.ca",
-    "hoursPlaceholder": "Lun. – mer. · 10 h à 18 h",
+    "hoursPlaceholder": "Lun. – jeu. · 12 h à 20 h · sam. – dim. · 10 h à 14 h",
     "coordonneesHeading": "Coordonnées",
     "nousEcrireHeading": "Nous écrire",
     "demanderRdv": "Demander un rendez-vous",
@@ -209,13 +209,13 @@
       "formulaire": "Formulaire d'urgence"
     },
     "mapTitle": "Carte — Studio Dentaire [de facto]",
-    "metaDescription": "Studio Dentaire [de facto] — 728 rue Fleury Est, Ahuntsic, Montréal. Téléphone : 514 863 7805. Lundi au mercredi, 10 h à 18 h.",
+    "metaDescription": "Studio Dentaire [de facto] — 728, rue Fleury Est, Ahuntsic, Montréal. Téléphone : 514 863-7805. Du lundi au jeudi de 12 h à 20 h, le samedi et le dimanche de 10 h à 14 h.",
     "phoneDisplay": "514 863-7805",
     "adresseComplete": "728, rue Fleury Est, Montréal",
-    "heuresLundi": "Lundi 10 h à 18 h",
-    "heuresMardi": "Mardi 10 h à 18 h",
-    "heuresMercredi": "Mercredi 15 h à 20 h",
-    "heuresJeudiVendredi": "Jeudi et vendredi : bientôt disponible"
+    "heuresLundi": "Lundi au jeudi : 12 h à 20 h",
+    "heuresMardi": "Samedi et dimanche : 10 h à 14 h",
+    "heuresMercredi": "Vendredi : fermé",
+    "heuresJeudiVendredi": "Fermé les jours fériés"
   },
   "consentGroup": {
     "block1Title": "Consentements obligatoires",
@@ -590,7 +590,7 @@
     "laboratoire": "Laboratoire",
     "rendezVous": "Prendre rendez-vous",
     "horaires": "Heures d'ouverture",
-    "horairesPlaceholder": "Lun. – mer. · 10 h à 18 h",
+    "horairesPlaceholder": "Lun. – jeu. · 12 h à 20 h · sam. – dim. · 10 h à 14 h",
     "mention": "Les informations du site ne remplacent pas une évaluation clinique par un dentiste.",
     "signature1": "Ni plus.",
     "signature2": "Ni moins.",
@@ -632,9 +632,9 @@
       "note": "Choisissez une plage libre, précisez votre demande, puis entrez vos coordonnées. Tout rendez-vous pris en ligne doit être confirmé par le studio dans les 24 heures.",
       "motifs": [
         "Examen complet (nouveau patient)",
-        "Examen complet et nettoyage",
+        "Offre de la maison : examen, nettoyage et panoramique",
         "Urgence dentaire",
-        "Consultation ciblée",
+        "Consultation gratuite : prothèse, aligneurs ou esthétique",
         "Nettoyage",
         "Prothèse",
         "Réparer une dent",
@@ -644,13 +644,16 @@
         "Peu importe",
         "Lundi",
         "Mardi",
-        "Mercredi"
+        "Mercredi",
+        "Jeudi",
+        "Samedi",
+        "Dimanche"
       ],
       "moments": [
         "Peu importe",
-        "Matin",
+        "Matin (fin de semaine)",
         "Après-midi",
-        "Soir (mercredi seulement)"
+        "Soir (lundi au jeudi)"
       ]
     },
     "espaces": {
@@ -842,7 +845,7 @@
       "Couronne, obturation ou prothèse cassée ou décollée",
       "Saignement après une extraction"
     ],
-    "appelerHeures": "Heures pour joindre le studio : lundi et mardi, 10 h à 18 h ; mercredi, 15 h à 20 h.",
+    "appelerHeures": "Heures pour joindre le studio : du lundi au jeudi, de 12 h à 20 h ; le samedi et le dimanche, de 10 h à 14 h.",
     "horsHeuresTitre": "Hors de nos heures",
     "horsHeuresTexte": "Si vous avez des signes d'une infection qui se répand dans le corps (fièvre, frissons, enflure du visage qui augmente, difficulté à avaler ou à respirer, grande fatigue), rendez-vous sans attendre à l'urgence d'un hôpital ou composez le 911. Pour une question de santé, Info-Santé répond au 811.",
     "formTitre": "Demande d'urgence",
@@ -1008,16 +1011,15 @@
     "commencerIntro": "Choisissez le rendez-vous qui correspond à votre besoin.",
     "commencer": [
       {
-        "num": "30 minutes",
-        "titre": "Consultation ciblée.",
-        "intro": "Pour un aspect spécifique :",
+        "num": "30 minutes · gratuite",
+        "titre": "Consultation gratuite.",
+        "intro": "Pour parler d'un projet précis :",
         "points": [
           "Prothèse",
-          "Esthétique",
-          "Deuxième avis",
-          "Urgence"
+          "Aligneurs transparents",
+          "Esthétique du sourire"
         ],
-        "note": "Sans engagement. On répond à vos questions et on vous dirige vers les bonnes ressources au besoin."
+        "note": "Sans radiographie, sans traitement et sans engagement. Offerte jusqu'au 7 mars 2027. Une urgence se traite au tarif régulier."
       },
       {
         "num": "Environ 1 heure",
@@ -1030,9 +1032,9 @@
         ]
       },
       {
-        "num": "Environ 1 h 30",
-        "titre": "Examen complet et nettoyage.",
-        "intro": "L'examen complet, suivi du nettoyage.",
+        "num": "Environ 1 h 30 · 395 $",
+        "titre": "L'offre de la maison : examen complet, nettoyage et panoramique.",
+        "intro": "L'examen complet avec ses radiographies, la radiographie panoramique, puis le nettoyage.",
         "points": [
           "Conseils et revue d'hygiène et de prévention",
           "Référence au spécialiste, si justifié",
@@ -1231,8 +1233,8 @@
             "slug": "examen-complet"
           },
           {
-            "nom": "Consultation ciblée",
-            "desc": "30 minutes pour un aspect spécifique : prothèse, esthétique ou deuxième avis.",
+            "nom": "Consultation gratuite",
+            "desc": "30 minutes, sans frais, pour une prothèse, des aligneurs ou l'esthétique de votre sourire. Sans radiographie ni traitement.",
             "slug": "consultation-ciblee"
           },
           {
@@ -1714,19 +1716,19 @@
     "heuresTitre": "Heures",
     "heures": [
       {
-        "jour": "Lundi",
-        "valeur": "10 h à 18 h"
+        "jour": "Lundi au jeudi",
+        "valeur": "12 h à 20 h"
       },
       {
-        "jour": "Mardi",
-        "valeur": "10 h à 18 h"
+        "jour": "Vendredi",
+        "valeur": "Fermé"
       },
       {
-        "jour": "Mercredi",
-        "valeur": "15 h à 20 h"
+        "jour": "Samedi et dimanche",
+        "valeur": "10 h à 14 h"
       },
       {
-        "jour": "Jeudi au dimanche",
+        "jour": "Jours fériés",
         "valeur": "Fermé"
       }
     ],
@@ -1810,11 +1812,11 @@
           },
           {
             "q": "Combien de temps dure le premier rendez-vous ?",
-            "r": "Une consultation ciblée dure 30 minutes, un examen complet environ une heure, et un examen complet avec nettoyage environ 1 h 30. Pour un cas complexe, un 2e rendez-vous au bureau de consultation sert à revoir le plan de traitement."
+            "r": "Une consultation gratuite dure 30 minutes, un examen complet environ une heure, et l'offre de la maison (examen complet, nettoyage et panoramique) environ 1 h 30. Pour un cas complexe, un 2e rendez-vous au bureau de consultation sert à revoir le plan de traitement."
           },
           {
             "q": "Êtes-vous ouverts le soir ou la fin de semaine ?",
-            "r": "Pour l'instant, le mercredi jusqu'à 20 h ; le studio est fermé du jeudi au dimanche. Le Dr Ramdani prévoit d'ouvrir le studio à temps plein : de nouvelles plages horaires sont à venir."
+            "r": "Oui : du lundi au jeudi jusqu'à 20 h, et le samedi et le dimanche de 10 h à 14 h. Le studio est fermé le vendredi et les jours fériés."
           },
           {
             "q": "Comment annuler ou déplacer un rendez-vous ?",
@@ -1825,6 +1827,10 @@
       {
         "titre": "Couverture et coûts",
         "questions": [
+          {
+            "q": "Combien coûte une première visite ?",
+            "r": "L'offre de la maison — examen complet, nettoyage et radiographie panoramique — est à 395 $ jusqu'au 7 mars 2027. Les consultations pour une prothèse, des aligneurs ou l'esthétique sont gratuites, sans radiographie ni traitement. Les urgences sont au tarif régulier."
+          },
           {
             "q": "Acceptez-vous le Régime canadien de soins dentaires (RCSD) ?",
             "r": "Oui. Apportez votre carte à la première visite."
@@ -1896,10 +1902,9 @@
       "texte": "Chaque traitement commence par un examen et une explication claire. Vous décidez ensuite.",
       "adresse": "728, rue Fleury Est, Montréal",
       "heures": [
-        "Lundi 10 h à 18 h",
-        "Mardi 10 h à 18 h",
-        "Mercredi 15 h à 20 h",
-        "Jeudi et vendredi : bientôt disponible"
+        "Lundi au jeudi : 12 h à 20 h",
+        "Samedi et dimanche : 10 h à 14 h",
+        "Vendredi : fermé"
       ]
     }
   },
@@ -1933,9 +1938,9 @@
     ],
     "motifs": [
       "Examen complet (nouveau patient)",
-      "Examen complet et nettoyage",
+      "Offre de la maison : examen, nettoyage et panoramique",
       "Urgence dentaire",
-      "Consultation ciblée",
+      "Consultation gratuite : prothèse, aligneurs ou esthétique",
       "Nettoyage",
       "Prothèse",
       "Réparer une dent",
@@ -1945,13 +1950,16 @@
       "Peu importe",
       "Lundi",
       "Mardi",
-      "Mercredi"
+      "Mercredi",
+      "Jeudi",
+      "Samedi",
+      "Dimanche"
     ],
     "moments": [
       "Peu importe",
-      "Matin",
+      "Matin (fin de semaine)",
       "Après-midi",
-      "Soir (mercredi seulement)"
+      "Soir (lundi au jeudi)"
     ],
     "noteFormulaire": "Ne décrivez pas votre état de santé ici ; nous en parlerons lors de l'appel. Les renseignements transmis servent uniquement à traiter votre demande.",
     "noteFormulaireLien": "Politique de confidentialité",
@@ -1973,7 +1981,7 @@
         "enLigne": "Oui"
       },
       {
-        "motif": "Examen complet et nettoyage (nouveau patient)",
+        "motif": "Offre de la maison : examen complet, nettoyage et panoramique (nouveau patient)",
         "duree": "90 min",
         "enLigne": "Oui"
       },
@@ -1983,7 +1991,7 @@
         "enLigne": "Oui"
       },
       {
-        "motif": "Consultation ciblée (prothèse, esthétique, deuxième avis)",
+        "motif": "Consultation gratuite (prothèse, aligneurs, esthétique)",
         "duree": "30 min",
         "enLigne": "Oui"
       },
@@ -2002,10 +2010,9 @@
     "dureesNoteApres": ".",
     "adresse": "728, rue Fleury Est, Montréal · 1er étage",
     "heures": [
-      "Lundi 10 h à 18 h",
-      "Mardi 10 h à 18 h",
-      "Mercredi 15 h à 20 h",
-      "Jeudi et vendredi : bientôt disponible"
+      "Lundi au jeudi : 12 h à 20 h",
+      "Samedi et dimanche : 10 h à 14 h",
+      "Vendredi : fermé"
     ],
     "avisTitre": "Une demande, pas encore un rendez-vous",
     "avisTexte": "La plage que vous choisissez est transmise au studio, qui vous rappelle pour confirmer. C'est pendant cet appel qu'on valide le motif, la durée et votre couverture.",
@@ -2027,40 +2034,38 @@
   },
   "nouveauPatient": {
     "metaTitre": "Dentiste à Ahuntsic qui accepte les nouveaux patients",
-    "metaDescription": "Examen complet d'environ une heure, rapport écrit et explication claire de vos options. Offre d'ouverture pour les nouveaux patients adultes.",
+    "metaDescription": "Nouveaux patients bienvenus à Ahuntsic : offre de la maison à 395 $ (examen complet, nettoyage et radiographie panoramique) et consultations gratuites pour une prothèse, des aligneurs ou l'esthétique.",
     "titre": "Dentiste à Ahuntsic qui accepte les nouveaux patients",
-    "intro": "Un examen complet d'environ une heure, un rapport écrit et une explication claire de vos options. Vous décidez de la suite.",
+    "intro": "Commencez par l'offre de la maison — examen complet, nettoyage et radiographie panoramique, environ 90 minutes, avec un rapport illustré — ou par une consultation gratuite. Vous décidez de la suite.",
     "atouts": [
-      "Examen d'environ une heure",
-      "Rapport écrit remis",
-      "Atelier dans le studio"
+      "Examen et nettoyage en environ 90 minutes",
+      "Rapport illustré remis",
+      "Service en français, en anglais et en arabe"
     ],
     "ctaPrincipal": "Voir les plages libres",
-    "offreTitre": "Offre d'ouverture pour les nouveaux patients adultes",
-    "prixRegulierEtiquette": "Prix régulier",
-    "prixRegulier": "513 $",
-    "prixOuvertureEtiquette": "Prix d'ouverture",
-    "prixOuverture": "289 $",
-    "offreCondition": "Pour les 100 premiers adultes, jusqu'au 1er janvier 2027.",
-    "comprendTitre": "Comprend",
+    "offreTitre": "Deux façons de commencer",
+    "prixRegulierEtiquette": "Offre de la maison",
+    "prixRegulier": "395 $",
+    "prixOuvertureEtiquette": "Consultation prothèse, aligneurs ou esthétique",
+    "prixOuverture": "Gratuite",
+    "offreCondition": "Prix en vigueur du 7 décembre 2026 au 7 mars 2027. Les urgences sont au tarif régulier.",
+    "comprendTitre": "L'offre de la maison comprend",
     "comprend": [
-      "Examen complet (197 $)",
-      "Radiographie panoramique (110 $)",
-      "Polissage (81 $)",
-      "Détartrage de 30 minutes (125 $)",
-      "Rapport écrit"
+      "Examen complet, avec les radiographies intrabuccales nécessaires",
+      "Radiographie panoramique",
+      "Nettoyage (détartrage, 2 unités)",
+      "Explication de vos résultats et rapport illustré"
     ],
-    "comprendNote": "En deux visites. Les radiographies intrabuccales sont comprises dans le prix de l'examen complet.",
-    "comprendPlus": "Offert en plus : l'examen complet des gencives et, au besoin, des couronnes, ponts ou prothèses (prix régulier de 148 $ chacun).",
+    "comprendNote": "Environ 90 minutes.",
+    "comprendPlus": "Consultation gratuite : 30 minutes pour parler d'une prothèse, d'aligneurs transparents ou de l'esthétique de votre sourire, sans radiographie ni traitement.",
     "comprendPasTitre": "Ne comprend pas",
-    "comprendPas": "Le détartrage au-delà de 30 minutes et les traitements recommandés après le bilan.",
+    "comprendPas": "Le fluorure, le détartrage au-delà de 2 unités et les traitements recommandés après l'examen.",
     "pratiqueTitre": "Infos pratiques",
     "adresse": "728, rue Fleury Est, Montréal",
     "heures": [
-      "Lundi 10 h à 18 h",
-      "Mardi 10 h à 18 h",
-      "Mercredi 15 h à 20 h",
-      "Jeudi et vendredi : bientôt disponible"
+      "Lundi au jeudi : 12 h à 20 h",
+      "Samedi et dimanche : 10 h à 14 h",
+      "Vendredi : fermé"
     ],
     "couvertures": "RCSD, RAMQ et assurances privées acceptés",
     "faqTitre": "Questions fréquentes",
@@ -2071,7 +2076,7 @@
       },
       {
         "q": "Combien de temps dure le premier rendez-vous ?",
-        "r": "Une consultation ciblée dure 30 minutes, un examen complet environ une heure, et un examen complet avec nettoyage environ 1 h 30. Pour un cas complexe, un 2e rendez-vous au bureau de consultation sert à revoir le plan de traitement."
+        "r": "Une consultation gratuite dure 30 minutes, un examen complet environ une heure, et l'offre de la maison (examen complet, nettoyage et panoramique) environ 1 h 30. Pour un cas complexe, un 2e rendez-vous au bureau de consultation sert à revoir le plan de traitement."
       }
     ],
     "faqLien": "En savoir plus →",

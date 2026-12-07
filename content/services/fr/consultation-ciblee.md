@@ -19,8 +19,12 @@ whenToConsult:
     Vous avez un inconfort localisé et voulez savoir s'il demande une
     intervention rapide.
 bonASavoir: >-
-  La consultation ciblée répond à une question ; elle ne dresse pas le portrait
-  de toute la bouche. Pour cela, il faut un examen complet.
+  Jusqu'au 7 mars 2027, la consultation est gratuite pour une prothèse, des
+  aligneurs transparents ou l'esthétique de votre sourire : elle se fait alors
+  sans radiographie ni traitement. Le deuxième avis et l'inconfort localisé
+  sont au tarif régulier. La consultation ciblée répond à une question ; elle
+  ne dresse pas le portrait de toute la bouche. Pour cela, il faut un examen
+  complet.
 treatmentSteps:
   - Entretien sur le motif précis de votre visite.
   - Examen limité à la zone ou à la question concernée.

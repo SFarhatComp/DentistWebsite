@@ -1,8 +1,8 @@
 /* --------------------------------------------------------------------------
  * Calcul des plages libres du studio.
  *
- * Les heures d'ouverture sont celles de la maquette : lundi et mardi 10 h – 18 h,
- * mercredi 15 h – 20 h. Jeudi et vendredi ne sont pas encore ouverts.
+ * Heures d'ouverture du studio : du lundi au jeudi 12 h – 20 h, le samedi et le
+ * dimanche 10 h – 14 h. Fermé le vendredi.
  *
  * Tout est calculé en heure de Montréal. L'agenda Google de la direction a UTC
  * comme fuseau par défaut alors que ses événements portent America/Toronto :
@@ -14,13 +14,13 @@ export const FUSEAU = "America/Toronto"
 
 /** Heures d'ouverture par jour de semaine (0 = dimanche). */
 const OUVERTURE: Record<number, { debut: number; fin: number } | null> = {
-  0: null,
-  1: { debut: 10, fin: 18 },
-  2: { debut: 10, fin: 18 },
-  3: { debut: 15, fin: 20 },
-  4: null,
+  0: { debut: 10, fin: 14 },
+  1: { debut: 12, fin: 20 },
+  2: { debut: 12, fin: 20 },
+  3: { debut: 12, fin: 20 },
+  4: { debut: 12, fin: 20 },
   5: null,
-  6: null,
+  6: { debut: 10, fin: 14 },
 }
 
 /**

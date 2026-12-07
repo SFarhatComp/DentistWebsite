@@ -104,14 +104,15 @@ const jsonLd = {
   ],
   medicalSpecialty: "Dentistry",
   founder: { "@type": "Person", name: "Dr Bader Ramdani", jobTitle: "Dentiste généraliste" },
-  // Lundi et mardi 10 h – 18 h, mercredi 15 h – 20 h (maquette v2).
-  // Jeudi et vendredi ne sont pas déclarés : « bientôt disponible ».
+  // Lundi au jeudi 12 h – 20 h, samedi et dimanche 10 h – 14 h. Fermé le vendredi.
   openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday"], opens: "10:00", closes: "18:00" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Wednesday"], opens: "15:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "12:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday", "Sunday"], opens: "10:00", closes: "14:00" },
   ],
+  knowsLanguage: ["fr", "en", "ar"],
   availableService: [
     { "@type": "MedicalProcedure", name: "Examen dentaire complet" },
+    { "@type": "MedicalProcedure", name: "Consultation gratuite : prothèse, aligneurs, esthétique" },
     { "@type": "MedicalProcedure", name: "Nettoyage et détartrage" },
     { "@type": "MedicalProcedure", name: "Urgence dentaire" },
     { "@type": "MedicalProcedure", name: "Couronnes, ponts et prothèses" },
