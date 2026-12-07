@@ -110,7 +110,7 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
             {t("nouveauPatient.offreTitre")}
           </h2>
 
-          {/* Les deux prix, de taille égale. Voir la note en tête de fichier. */}
+          {/* Les deux prix de la maison, de taille égale : sans et avec panoramique. */}
           <GrilleFilets className="mt-8 max-w-[560px]">
             <CaseFilets base={200} fond="bg-background" className="p-5">
               <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
