@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { HeroPage } from "@/components/v2/hero-page"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
@@ -50,21 +51,13 @@ export default async function FaqPage(props: { params: Promise<{ lang: string }>
 
   return (
     <>
-      <HeroPage lang={lang} surtitre={t("faqPage.surtitre")} titre={t("faqPage.titre")} hauteur={460} />
+      <HeroPage lang={lang} surtitre={t("faqPage.surtitre")} titre={t("faqPage.titre")} intro={`${t("faqPage.introAvant")}514 863-7805${t("faqPage.introApres")}`} image="/v2/salle-attente.webp" alt="" hauteur={560} />
 
       <section className="bg-background">
         <div className="mx-auto flex max-w-page flex-wrap items-start gap-[72px] px-[clamp(16px,5vw,56px)] py-24">
           {/* La colonne des questions prend toute la place disponible : le
               facteur 999 la fait passer avant la carte au moment du repli. */}
           <div className="flex min-w-0 flex-[999_1_560px] flex-col gap-14">
-            <p className="m-0 max-w-[68ch] text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-foreground/85">
-              {t("faqPage.introAvant")}
-              <a href="tel:+15148637805" className="text-primary no-underline hover:underline">
-                514 863-7805
-              </a>
-              {t("faqPage.introApres")}
-            </p>
-
             {groupes.map((g) => (
               <div key={g.titre}>
                 <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
@@ -100,7 +93,7 @@ export default async function FaqPage(props: { params: Promise<{ lang: string }>
             />
             <div className="relative">
               <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-lavender">
-                {t("faqPage.carte.surtitre")}
+                {avecLogo(t("faqPage.carte.surtitre"))}
               </p>
               <p className="mt-4 font-display text-[27px] font-semibold leading-[1.2]">{t("faqPage.carte.titre")}</p>
               <p className="mt-3 text-base text-white/85">{t("faqPage.carte.texte")}</p>

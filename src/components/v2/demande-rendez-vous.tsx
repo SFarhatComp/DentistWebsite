@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { getTranslationList, getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
@@ -48,6 +49,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
   // semaines, et une page de boutons decourage plus qu'elle n'aide.
   const [datesVisibles, setDatesVisibles] = useState(4)
   const [envoi, setEnvoi] = useState(false)
+  const [consentement, setConsentement] = useState(false)
   const [erreur, setErreur] = useState<string | null>(null)
 
   // Le motif gouverne la durée : changer de motif invalide le créneau choisi.
@@ -91,7 +93,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
 
   async function envoyer(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    if (!creneau) return
+    if (!creneau || !consentement) return
     setErreur(null)
     setEnvoi(true)
     const form = e.currentTarget
@@ -201,6 +203,15 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
             <textarea name="precisions" rows={3} maxLength={400} className={`${champ} h-auto py-3`} />
           </label>
 
+          {motif === motifs[2] && (
+            <p className="m-0 flex-[1_1_100%] rounded-sm border border-primary/40 bg-primary/5 p-4 text-[15px] leading-relaxed" role="note">
+              {t("rdv.urgenceAvis")}{" "}
+              <a href={`tel:${t("contact.phoneTel")}`} className="font-medium text-primary underline-offset-4 hover:underline">
+                {t("contact.phoneDisplay")}
+              </a>
+            </p>
+          )}
+
           <p className="m-0 flex-[1_1_100%] text-[15px] text-foreground/75">
             {t("rdv.noteFormulaire")}{" "}
             <Link href={`/${lang}/confidentialite`} className="text-primary underline-offset-4 hover:underline">
@@ -296,9 +307,23 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
           </>
         )}
 
+        {/* La case est à l'étape 2, à côté du bouton d'envoi : une case
+            obligatoire cachée à l'étape 1 bloquerait l'envoi sans rien dire. */}
+        <label className="mt-8 flex cursor-pointer items-start gap-3 text-base leading-[1.4]">
+          <input
+            type="checkbox"
+            name="consentement"
+            value="oui"
+            checked={consentement}
+            onChange={(e) => setConsentement(e.target.checked)}
+            className="mt-1 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
+          />
+          <span>{avecLogo(t("rdv.consentement"))}</span>
+        </label>
+
         <button
           type="submit"
-          disabled={!creneau || envoi}
+          disabled={!creneau || !consentement || envoi}
           className="mt-8 inline-flex min-h-12 cursor-pointer items-center justify-center rounded-sm border-0 bg-primary px-[26px] text-base font-medium text-primary-foreground transition-colors hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-primary"
         >
           {envoi ? t("rdv.envoiEnCours") : t("rdv.envoyer")}

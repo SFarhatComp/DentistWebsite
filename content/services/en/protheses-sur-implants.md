@@ -1,12 +1,12 @@
 ---
 slug: protheses-sur-implants
-title: Implant-supported dentures
+title: 'Implant-supported denture service'
 shortDescription: Stabilising a denture or replacing teeth on implants.
 surtitre: '[ Crowns, bridges and dentures ]'
 intro: >-
   Stabilising a denture or replacing teeth with the support of implants. The
   surgical placement is done by a colleague; the prosthesis is designed and made
-  in our workshop.
+  in our integrated dental laboratory.
 whenToConsult:
   - 'Your lower denture does not hold, despite adjustments.'
   - You want to stabilise an existing appliance.
@@ -20,7 +20,7 @@ treatmentSteps:
   - 'Examination, imaging and assessment of bone volume.'
   - Planning of the implant positions and of the prosthesis they will carry.
   - 'Surgical placement by a colleague, then a healing period.'
-  - Impressions and fabrication of the prosthesis in the workshop.
+  - Impressions and fabrication of the prosthesis in the integrated dental laboratory.
   - 'Fitting, adjustment of the bite, then upkeep and regular checks.'
 faq:
   - question: Who performs the surgery?

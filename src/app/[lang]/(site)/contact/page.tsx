@@ -56,6 +56,8 @@ export default async function ContactPage(props: { params: Promise<{ lang: strin
         surtitre={t("contactPage.surtitre")}
         titre={t("contactPage.titre")}
         intro={t("contactPage.intro")}
+        image="/v2/facade.webp"
+        alt={t("contactPage.titre")}
         hauteur={640}
       />
 

@@ -1,12 +1,12 @@
 ---
 slug: protecteur-buccal
-title: Custom mouthguard
+title: 'Custom mouthguard service'
 shortDescription: >-
   According to your sport, your trade or your hobby. Custom-made in the
-  workshop.
+  integrated dental laboratory.
 surtitre: '[ Prevention and follow-up ]'
 intro: >-
-  A guard custom-made in the workshop, according to your sport, your trade or
+  A guard custom-made in the integrated dental laboratory, according to your sport, your trade or
   your activity.
 whenToConsult:
   - 'You play a contact sport, or one with a risk of falling.'
@@ -18,7 +18,7 @@ bonASavoir: >-
 treatmentSteps:
   - Examination of the teeth and the bite.
   - Digital impression of the arches.
-  - 'Fabrication in the workshop, in the thickness suited to your activity.'
+  - 'Fabrication in the integrated dental laboratory, in the thickness suited to your activity.'
   - Try-in and adjustment.
 faq:
   - question: Does it need replacing?

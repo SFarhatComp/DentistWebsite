@@ -1,6 +1,6 @@
 ---
 slug: extraction
-title: Extraction
+title: 'Extraction service'
 shortDescription: 'When a tooth cannot be kept, wisdom teeth included.'
 surtitre: '[ Care of teeth and gums ]'
 intro: >-

@@ -1,5 +1,6 @@
 "use client"
 import Link from "next/link"
+import { avecLogo } from "@/components/v2/logo"
 import { useState } from "react"
 import { Field, PhoneField, TextareaField, SelectField, CheckboxField, HoneypotField } from "./fields"
 import { getTranslations } from "@/lib/i18n"
@@ -63,7 +64,7 @@ export function ContactForm({ lang }: { lang: Locale }) {
           name="consent_contact"
           value="1"
           required
-          label={t("contactForm.consentContact")}
+          label={avecLogo(t("contactForm.consentContact"))}
         />
         <CheckboxField
           name="consent_privacy"

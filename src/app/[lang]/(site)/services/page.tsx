@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { BandeUrgence } from "@/components/v2/bande-urgence"
 import { getTranslationObjectList, getTranslations } from "@/lib/i18n"
@@ -64,7 +65,7 @@ export default async function ServicesPage(props: { params: Promise<{ lang: stri
             </h1>
             <div className="mt-7 flex max-w-[46ch] flex-col gap-[18px]">
               <p className="m-0 text-[clamp(17px,1.5vw,19px)] leading-[1.7] text-white/[0.88]">
-                {t("servicesPage.intro1")}
+                {avecLogo(t("servicesPage.intro1"))}
               </p>
               <p className="m-0 text-[clamp(17px,1.5vw,19px)] leading-[1.7] text-white/[0.88]">
                 {t("servicesPage.intro2")}

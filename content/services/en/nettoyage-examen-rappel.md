@@ -1,6 +1,6 @@
 ---
 slug: nettoyage-examen-rappel
-title: Cleaning and recall examination
+title: 'Cleaning and recall examination service'
 shortDescription: 'Scaling, polishing and examination, at an interval suited to your risk.'
 whenToConsult:
   - For your regular recall visits

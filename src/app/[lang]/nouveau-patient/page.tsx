@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { GrilleFilets, CaseFilets } from "@/components/v2/grille-filets"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
@@ -65,9 +66,9 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
         </div>
       </header>
 
-      <section className="relative flex min-h-[820px] flex-col overflow-hidden bg-hero text-white">
-        <div className="relative mx-auto mb-0 mt-auto flex w-full max-w-page flex-wrap items-end justify-between gap-12 px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px]">
-          <div className="min-w-0 flex-[1_1_520px]">
+      <section className="relative flex min-h-[720px] flex-col overflow-hidden bg-hero text-white">
+        <div className="relative mx-auto mb-0 mt-auto grid w-full max-w-page items-center gap-x-16 gap-y-12 px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px] lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+          <div className="min-w-0">
             <h1 className="m-0 max-w-[20ch] font-display text-[clamp(38px,5.6vw,68px)] font-semibold leading-[1.02]">
               {t("nouveauPatient.titre")}
             </h1>
@@ -101,6 +102,13 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
               </a>
             </div>
           </div>
+          <figure className="relative m-0 mb-4 mr-4 w-[calc(100%-1rem)] max-w-[560px] justify-self-start lg:justify-self-end">
+            <span aria-hidden="true" className="absolute inset-0 translate-x-4 translate-y-4 rounded-[2px] border border-primary" />
+            <div className="relative rounded-[2px] bg-plum-mid p-3 shadow-[inset_0_0_0_1px_hsl(var(--lavender)/0.55),0_24px_48px_rgba(0,0,0,0.35)]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/v2/bureau.webp" alt="" className="block aspect-[4/5] w-full object-cover sm:aspect-[4/3]" />
+            </div>
+          </figure>
         </div>
       </section>
 
@@ -110,7 +118,7 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
             {t("nouveauPatient.offreTitre")}
           </h2>
 
-          {/* Les deux prix, de taille égale. Voir la note en tête de fichier. */}
+          {/* Les deux prix de la maison, de taille égale : sans et avec panoramique. */}
           <GrilleFilets className="mt-8 max-w-[560px]">
             <CaseFilets base={200} fond="bg-background" className="p-5">
               <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
@@ -159,28 +167,30 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
 
       <section className="bg-foreground text-white">
         <div className="mx-auto flex max-w-page flex-wrap gap-12 px-[clamp(16px,5vw,56px)] py-20">
-          <div className="flex-[1_1_300px]">
-            <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-lavender">
-              {t("nouveauPatient.pratiqueTitre")}
+          {/* Trois repères côte à côte : adresse, heures, couverture. */}
+          <p className="m-0 flex-[1_1_100%] text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-lavender">
+            {t("nouveauPatient.pratiqueTitre")}
+          </p>
+          <div className="grid flex-[1_1_100%] gap-8 sm:grid-cols-3">
+            <p className="m-0 border-t border-white/20 pt-4 text-lg text-white/90">{t("nouveauPatient.adresse")}</p>
+            <p className="m-0 border-t border-white/20 pt-4 text-lg text-white/90">
+              {heures.map((h) => (
+                <span key={h} className="block">
+                  {h}
+                </span>
+              ))}
             </p>
-            <p className="mt-4 text-white/85">{t("nouveauPatient.adresse")}</p>
-            {heures.map((h) => (
-              <span key={h} className="mt-1 block text-white/85">
-                {h}
-              </span>
-            ))}
-            <p className="mt-4 text-white/85">{t("nouveauPatient.couvertures")}</p>
+            <p className="m-0 border-t border-white/20 pt-4 text-lg text-white/90">{t("nouveauPatient.couvertures")}</p>
           </div>
-
         </div>
       </section>
 
       <section className="bg-background text-foreground">
-        <div className="mx-auto max-w-page px-[clamp(16px,5vw,56px)] py-20">
+        <div className="mx-auto grid max-w-page gap-x-16 gap-y-6 px-[clamp(16px,5vw,56px)] py-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
             {t("nouveauPatient.faqTitre")}
           </h2>
-          <div className="mt-6 max-w-[72ch] border-t border-foreground/15">
+          <div className="border-t border-foreground/15">
             {faq.map((x) => (
               <details key={x.q} className="border-b border-foreground/15">
                 <summary className="cursor-pointer py-5 text-lg font-medium">{x.q}</summary>
@@ -211,7 +221,7 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
               {t("nouveauPatient.piedAccessibilite")}
             </Link>
           </div>
-          <p className="mt-6 text-[15px]">{t("nouveauPatient.piedMentions")}</p>
+          <p className="mt-6 text-[15px]">{avecLogo(t("nouveauPatient.piedMentions"))}</p>
           <p className="mt-2 text-sm text-white/70">{t("nouveauPatient.piedResponsable")}</p>
           <p className="mt-2 text-sm text-white/70">{t("nouveauPatient.piedAvis")}</p>
         </div>

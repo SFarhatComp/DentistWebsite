@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils"
  * bande sombre, sinon l'en-tête devient illisible.
  *
  * Deux étages : une barre de 34 px (urgence + langue) puis une rangée de 68 px
- * (logo, navigation, appel à l'action). Sous 1200 px la navigation se replie
+ * (logo, navigation, appel à l'action). Sous 1440 px la navigation se replie
  * derrière un bouton « Menu », comme le prévoit la maquette.
  */
 export function Navbar({ lang }: { lang: Locale }) {
@@ -27,7 +27,7 @@ export function Navbar({ lang }: { lang: Locale }) {
     { href: `/${lang}/premiere-visite`, label: t("nav.premiereVisite") },
     { href: `/${lang}/services`, label: t("nav.services") },
     { href: `/${lang}/parcours`, label: t("nav.parcours") },
-    { href: `/${lang}/atelier`, label: t("nav.atelier") },
+    { href: `/${lang}/laboratoire`, label: t("nav.atelier") },
     { href: `/${lang}/a-propos`, label: t("nav.aPropos") },
     { href: `/${lang}/faq`, label: t("nav.faq") },
     { href: `/${lang}/contact`, label: t("nav.contact") },
@@ -58,20 +58,20 @@ export function Navbar({ lang }: { lang: Locale }) {
       </div>
 
       {/* Rangée principale */}
-      <div className="mx-auto flex h-[68px] max-w-page items-center justify-between gap-6 px-[clamp(16px,5vw,56px)]">
+      <div className="mx-auto flex h-[68px] max-w-page items-center justify-between gap-5 px-[clamp(16px,5vw,56px)]">
         <Link href={`/${lang}`} aria-label={t("nav.retourAccueil")} className="flex shrink-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/v2/logo.svg" alt="Studio Dentaire [de facto]" className="block h-10 w-auto nav:h-[50px]" />
         </Link>
 
-        <nav aria-label={t("nav.principale")} className="hidden items-center gap-[22px] text-[15px] nav:flex">
+        <nav aria-label={t("nav.principale")} className="hidden items-center gap-[14px] text-[14px] nav:flex">
           {liens.map((l) => {
             const actif = pathname === l.href || pathname === `${l.href}/`
             return (
               <Link
                 key={l.href}
                 href={l.href}
-                className={cn("no-underline transition-colors hover:text-primary-pale", actif ? "text-white" : "text-white/[0.88]")}
+                className={cn("whitespace-nowrap no-underline transition-colors hover:text-primary-pale", actif ? "text-white" : "text-white/[0.88]")}
               >
                 {l.label}
               </Link>
@@ -90,7 +90,7 @@ export function Navbar({ lang }: { lang: Locale }) {
         <div className="flex shrink-0 items-center gap-2">
           <Link
             href={`/${lang}/rendez-vous`}
-            className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-sm bg-primary px-3 text-sm font-medium text-primary-foreground no-underline transition-colors hover:bg-primary-hover nav:px-[22px] nav:text-[15px]"
+            className="inline-flex min-h-[44px] items-center justify-center whitespace-nowrap rounded-sm bg-primary px-3 text-sm font-medium text-primary-foreground no-underline transition-colors hover:bg-primary-hover nav:px-[18px] nav:text-[15px]"
           >
             <span className="nav:hidden">{t("nav.ctaCourt")}</span>
             <span className="hidden nav:inline">{t("nav.cta")}</span>

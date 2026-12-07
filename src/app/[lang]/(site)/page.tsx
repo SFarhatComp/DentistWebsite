@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { HeroAccueil } from "@/components/v2/hero-accueil"
+import { AtoutsAccueil } from "@/components/v2/atouts-accueil"
 import { EspacesSection } from "@/components/v2/espaces-section"
 import { CarteSoinsSection } from "@/components/v2/carte-soins-section"
 import { getTranslations } from "@/lib/i18n"
@@ -13,9 +14,9 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
 }
 
 /**
- * Accueil — trois sections seulement, comme le prévoit la maquette : le plan
- * d'ouverture, les trois espaces, la carte des soins. La bande urgence ferme
- * la page avant le pied de page.
+ * Accueil — le plan d'ouverture, puis ce qui fait le studio et ses deux
+ * offres, les trois espaces, la carte des soins. La bande urgence ferme la
+ * page avant le pied de page.
  */
 export default async function AccueilPage(props: { params: Promise<{ lang: string }> }) {
   const params = await props.params
@@ -23,6 +24,7 @@ export default async function AccueilPage(props: { params: Promise<{ lang: strin
   return (
     <>
       <HeroAccueil lang={lang} />
+      <AtoutsAccueil lang={lang} />
       <EspacesSection lang={lang} />
       <CarteSoinsSection lang={lang} />
     </>

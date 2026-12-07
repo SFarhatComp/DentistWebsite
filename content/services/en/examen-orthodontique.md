@@ -1,6 +1,6 @@
 ---
 slug: examen-orthodontique
-title: Orthodontic examination
+title: 'Aligner assessment service'
 shortDescription: An assessment of tooth position and of the bite.
 surtitre: '[ Examinations and consultations ]'
 intro: >-

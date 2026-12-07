@@ -1,5 +1,6 @@
 import Link from "next/link"
 import type { Locale } from "@/types"
+import { avecLogo } from "@/components/v2/logo"
 
 /**
  * Héros commun aux pages intérieures.
@@ -42,14 +43,20 @@ export function HeroPage({
       className="relative flex flex-col overflow-hidden bg-hero text-white"
       style={{ minHeight: `${hauteur}px` }}
     >
-      <div className="relative mx-auto mb-0 mt-auto flex w-full max-w-page flex-wrap items-end justify-between gap-12 px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px]">
-        <div className="min-w-0 flex-[1_1_520px]">
+      {/* Deux colonnes sur grand écran : le texte prend un peu plus de la
+          moitié, la photo remplit le reste, sans vide au milieu. */}
+      <div
+        className={`relative mx-auto mb-0 mt-auto grid w-full max-w-page items-center gap-x-16 gap-y-12 px-[clamp(16px,5vw,56px)] pb-[72px] pt-[150px] ${
+          image ? "lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]" : ""
+        }`}
+      >
+        <div className="min-w-0">
           <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-surface-alt">{surtitre}</p>
-          <h1 className="mt-4 max-w-[20ch] font-display text-[clamp(38px,5.6vw,68px)] font-semibold leading-[1.02]">
-            {titre}
+          <h1 className="mt-4 max-w-[22ch] font-display text-[clamp(38px,5.6vw,68px)] font-semibold leading-[1.02]">
+            {avecLogo(titre, "titre")}
           </h1>
           {intro && (
-            <p className="mt-6 max-w-[58ch] text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-white/[0.88]">{intro}</p>
+            <p className="mt-6 max-w-[62ch] text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-white/[0.88]">{avecLogo(intro)}</p>
           )}
           {cta && (
             <Link
@@ -62,7 +69,7 @@ export function HeroPage({
         </div>
 
         {image && (
-          <figure className="relative m-0 mb-4 mr-4 w-full max-w-[400px] flex-[0_1_400px]">
+          <figure className="relative m-0 mb-4 mr-4 w-[calc(100%-1rem)] max-w-[560px] justify-self-start lg:justify-self-end">
             <span
               aria-hidden="true"
               className="absolute inset-0 translate-x-4 translate-y-4 rounded-[2px] border border-primary"
@@ -72,7 +79,7 @@ export function HeroPage({
               <img
                 src={image}
                 alt={alt ?? ""}
-                className="block aspect-[4/5] w-full object-cover shadow-[0_0_0_1px_rgba(255,255,255,0.12)]"
+                className="block aspect-[4/5] w-full object-cover sm:aspect-[4/3] shadow-[0_0_0_1px_rgba(255,255,255,0.12)]"
               />
             </div>
           </figure>

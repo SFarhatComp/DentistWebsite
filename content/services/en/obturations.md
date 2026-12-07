@@ -1,6 +1,6 @@
 ---
 slug: obturations
-title: Fillings
+title: 'Filling service'
 shortDescription: Bringing active decay under control before going further.
 whenToConsult:
   - In case of decay or a minor fracture

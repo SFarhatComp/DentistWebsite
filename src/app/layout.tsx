@@ -30,7 +30,7 @@ const leagueSpartan = League_Spartan({
 export const metadata: Metadata = {
   title: { default: "Studio Dentaire [de facto]", template: "%s | Studio Dentaire [de facto]" },
   description:
-    "Studio dentaire indépendant à Ahuntsic, Montréal. Dr Bader Ramdani, dentiste généraliste. Atelier de prothèses sur place.",
+    "Studio dentaire indépendant à Ahuntsic, Montréal. Dr Bader Ramdani, dentiste généraliste. Laboratoire dentaire intégré.",
   metadataBase: new URL("https://studiodefacto.ca"),
   alternates: {
     // « x-default » dit a Google quelle version servir a qui n'est ni
@@ -78,7 +78,7 @@ const jsonLd = {
   name: "Studio Dentaire De Facto",
   alternateName: "Studio Dentaire [de facto]",
   description:
-    "Studio dentaire independant a Ahuntsic, Montreal. Dr Bader Ramdani, dentiste generaliste. Examen complet, urgence le jour meme, atelier de protheses sur place.",
+    "Studio dentaire independant a Ahuntsic, Montreal. Dr Bader Ramdani, dentiste generaliste. Examen complet, urgence le jour meme, laboratoire dentaire integre.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "728 rue Fleury Est",
@@ -104,11 +104,10 @@ const jsonLd = {
   ],
   medicalSpecialty: "Dentistry",
   founder: { "@type": "Person", name: "Dr Bader Ramdani", jobTitle: "Dentiste généraliste" },
-  // Lundi et mardi 10 h – 18 h, mercredi 15 h – 20 h (maquette v2).
-  // Jeudi et vendredi ne sont pas déclarés : « bientôt disponible ».
+  // Du lundi au jeudi 12 h – 20 h, samedi 10 h – 14 h (horaire du 6 décembre 2026).
   openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday"], opens: "10:00", closes: "18:00" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Wednesday"], opens: "15:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "12:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday"], opens: "10:00", closes: "14:00" },
   ],
   availableService: [
     { "@type": "MedicalProcedure", name: "Examen dentaire complet" },

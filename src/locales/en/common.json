@@ -18,7 +18,7 @@
     "appeler": "Call",
     "parcours": "The [de facto] pathway",
     "assurances": "Insurance",
-    "atelier": "Workshop",
+    "atelier": "Integrated dental laboratory",
     "aPropos": "About",
     "faq": "FAQ",
     "urgence": "Emergency",
@@ -182,12 +182,12 @@
     "courriel": "info@studiodefacto.ca",
     "heures": "Hours",
     "horaireLabel": "Hours",
-    "horaireDays": "Monday to Wednesday",
-    "horaireHours": "10 a.m. to 6 p.m.",
+    "horaireDays": "Monday to Thursday, and Saturday",
+    "horaireHours": "Noon to 8 p.m.; Saturday, 10 a.m. to 2 p.m.",
     "phonePlaceholder": "514 863 7805",
     "phoneTel": "+15148637805",
     "emailPlaceholder": "contact@studiodefacto.ca",
-    "hoursPlaceholder": "Mon. – Wed. · 10 a.m. to 6 p.m.",
+    "hoursPlaceholder": "Mon. – Thu. · noon to 8 p.m. · Sat. · 10 a.m. to 2 p.m.",
     "coordonneesHeading": "Contact information",
     "nousEcrireHeading": "Write to us",
     "demanderRdv": "Book an appointment",
@@ -209,13 +209,11 @@
       "formulaire": "Emergency form"
     },
     "mapTitle": "Map — [de facto] Dental Studio",
-    "metaDescription": "[de facto] Dental Studio — 728 rue Fleury Est, Ahuntsic, Montreal. Phone: 514 863 7805. Monday to Wednesday, 10 a.m. to 6 p.m.",
+    "metaDescription": "[de facto] Dental Studio — 728 rue Fleury Est, Ahuntsic, Montreal. Phone: 514 863-7805. Monday to Thursday, noon to 8 p.m.; Saturday, 10 a.m. to 2 p.m.",
     "phoneDisplay": "514 863-7805",
     "adresseComplete": "728 rue Fleury Est, Montreal",
-    "heuresLundi": "Monday 10 a.m. to 6 p.m.",
-    "heuresMardi": "Tuesday 10 a.m. to 6 p.m.",
-    "heuresMercredi": "Wednesday 3 p.m. to 8 p.m.",
-    "heuresJeudiVendredi": "Thursday and Friday: coming soon"
+    "heuresSemaine": "Monday to Thursday: noon to 8 p.m.",
+    "heuresSamedi": "Saturday: 10 a.m. to 2 p.m."
   },
   "consentGroup": {
     "block1Title": "Required consents",
@@ -277,7 +275,7 @@
     "metaTitle": "Privacy and personal information",
     "metaDescription": "How [de facto] Dental Studio collects, uses and protects your personal and health information. A simple policy adapted to the dental context.",
     "intro": "Electronic communications may involve certain risks. Information transmitted by form, email or SMS should be limited to what is necessary for the request.",
-    "lastUpdated": "Last updated: May 15, 2026.",
+    "lastUpdated": "Last updated: December 6, 2026.",
     "sections": [
       {
         "title": "Information collected",
@@ -306,6 +304,10 @@
       {
         "title": "Electronic communication",
         "body": "Communications by email, SMS or web form may involve risks inherent to digital transit. The information transmitted should be limited to what is necessary for the request. For particularly sensitive information, an in-person or phone exchange may be preferable."
+      },
+      {
+        "title": "Audience measurement cookies",
+        "body": "If you accept, the site uses Google Analytics to measure its traffic: pages viewed, clicks on the phone number and requests sent, in aggregate. No health information or form content is sent. Without your consent, no measurement cookie is set. You can change your choice at any time through the “Measurement cookies” link at the bottom of every page."
       },
       {
         "title": "Person responsible for the protection of personal information",
@@ -590,7 +592,7 @@
     "laboratoire": "Laboratory",
     "rendezVous": "Book an appointment",
     "horaires": "Hours",
-    "horairesPlaceholder": "Mon. – Wed. · 10 a.m. to 6 p.m.",
+    "horairesPlaceholder": "Mon. – Thu. · noon to 8 p.m. · Sat. · 10 a.m. to 2 p.m.",
     "mention": "Information on this site does not replace a clinical evaluation by a dentist.",
     "signature1": "Nothing more.",
     "signature2": "Nothing less.",
@@ -599,7 +601,8 @@
     "accessibilite": "Accessibility",
     "raisonSociale": "Studio Dentaire [de facto] · Dr Bader Ramdani, general dentist",
     "responsableLoi25": "Privacy officer: Dr Bader Ramdani, general dentist · info@studiodefacto.ca · 514 863-7805",
-    "avisClinique": "The information on this site is general and does not replace a dental examination."
+    "avisClinique": "The information on this site is general and does not replace a dental examination.",
+    "instagram": "Instagram: @de.facto.studio"
   },
   "accueil": {
     "hero": {
@@ -620,7 +623,7 @@
         },
         {
           "num": "III",
-          "nom": "The workshop"
+          "nom": "The integrated dental laboratory"
         }
       ]
     },
@@ -629,13 +632,13 @@
       "jourLabel": "Day",
       "momentLabel": "Time of day",
       "cta": "See available times",
-      "note": "Choose an available time, tell us what you need, then enter your contact details. Every appointment booked online must be confirmed by the studio within 24 hours.",
+      "note": "Choose an available time, tell us what you need, then enter your contact details. The studio calls you back within the hour, during opening hours, to confirm.",
       "motifs": [
         "Complete examination (new patient)",
-        "Complete examination and cleaning",
+        "Complete examination and cleaning (new patient)",
         "Dental emergency",
-        "Targeted consultation",
-        "Cleaning",
+        "Free consultation (dentures, aligners, aesthetics)",
+        "Cleaning (studio patient)",
         "Denture",
         "Repair a tooth",
         "Other"
@@ -644,13 +647,14 @@
         "No preference",
         "Monday",
         "Tuesday",
-        "Wednesday"
+        "Wednesday",
+        "Thursday",
+        "Saturday"
       ],
       "moments": [
         "No preference",
-        "Morning",
-        "Afternoon",
-        "Evening (Wednesday only)"
+        "Before 5 p.m.",
+        "After 5 p.m. (Monday to Thursday)"
       ]
     },
     "espaces": {
@@ -673,9 +677,9 @@
         },
         {
           "num": "III.",
-          "nom": "The workshop.",
-          "texte": "The digital design room and the workshop, where crowns, dentures and guards are made.",
-          "alt": "The workshop bench, with its articulator"
+          "nom": "The integrated dental laboratory.",
+          "texte": "The digital design room and the integrated dental laboratory, where crowns, dentures and guards are made.",
+          "alt": "The bench of the integrated dental laboratory, with its articulator"
         }
       ]
     },
@@ -689,23 +693,23 @@
           "titre": "Examinations and consultations",
           "soins": [
             {
-              "nom": "Complete examination",
+              "nom": "Complete examination service",
               "slug": "examen-complet"
             },
             {
-              "nom": "Targeted consultation",
+              "nom": "Targeted consultation service",
               "slug": "consultation-ciblee"
             },
             {
-              "nom": "Periodontal examination",
+              "nom": "Gum examination service",
               "slug": "examen-parodontal"
             },
             {
-              "nom": "Orthodontic examination",
+              "nom": "Aligner assessment service",
               "slug": "examen-orthodontique"
             },
             {
-              "nom": "Prosthodontic examination",
+              "nom": "Crown and denture examination service",
               "slug": "examen-prosthodontique"
             }
           ]
@@ -714,19 +718,19 @@
           "titre": "Care of teeth and gums",
           "soins": [
             {
-              "nom": "Fillings",
+              "nom": "Filling service",
               "slug": "obturations"
             },
             {
-              "nom": "Root canal treatment",
+              "nom": "Root canal treatment service",
               "slug": "traitement-de-canal"
             },
             {
-              "nom": "Gum treatment",
+              "nom": "Gum treatment service",
               "slug": "traitement-des-gencives"
             },
             {
-              "nom": "Extraction",
+              "nom": "Extraction service",
               "slug": "extraction"
             }
           ]
@@ -735,19 +739,19 @@
           "titre": "Crowns, bridges and dentures",
           "soins": [
             {
-              "nom": "Inlay, crown and bridge",
+              "nom": "Inlay, crown and bridge service",
               "slug": "incrustation-couronne-pont"
             },
             {
-              "nom": "Complete and partial dentures",
+              "nom": "Complete and partial denture service",
               "slug": "protheses-completes-partielles"
             },
             {
-              "nom": "Single implant",
+              "nom": "Single implant service",
               "slug": "implant-unitaire"
             },
             {
-              "nom": "Implant-supported dentures",
+              "nom": "Implant-supported denture service",
               "slug": "protheses-sur-implants"
             }
           ]
@@ -756,19 +760,19 @@
           "titre": "Prevention and follow-up",
           "soins": [
             {
-              "nom": "Cleaning and recall examination",
+              "nom": "Cleaning and recall examination service",
               "slug": "nettoyage-examen-rappel"
             },
             {
-              "nom": "Fluoride tray",
+              "nom": "Fluoride tray service",
               "slug": "gouttiere-de-fluor"
             },
             {
-              "nom": "Custom mouthguard",
+              "nom": "Custom mouthguard service",
               "slug": "protecteur-buccal"
             },
             {
-              "nom": "Occlusal splint (grinding and clenching)",
+              "nom": "Occlusal splint service (grinding and clenching)",
               "slug": "plaque-occlusale"
             }
           ]
@@ -777,15 +781,15 @@
           "titre": "Aesthetics",
           "soins": [
             {
-              "nom": "Veneers",
+              "nom": "Veneer service",
               "slug": "facettes"
             },
             {
-              "nom": "Whitening",
+              "nom": "Whitening service",
               "slug": "blanchiment"
             },
             {
-              "nom": "Clear aligners",
+              "nom": "Clear aligner service",
               "slug": "aligneurs-transparents"
             }
           ]
@@ -793,18 +797,44 @@
       ]
     },
     "metaTitre": "Dentist in Ahuntsic, Montreal | Studio Dentaire [de facto]",
-    "metaDescription": "Independent dental studio in Ahuntsic. Dr Bader Ramdani, general dentist. Complete examination, same-day emergencies, prosthetics workshop on site."
+    "metaDescription": "Independent dental studio in Ahuntsic. Dr Bader Ramdani, general dentist. Free 30-minute consultation, complete first visit, emergencies, laboratory on site. CDCP accepted.",
+    "atouts": {
+      "surtitre": "[ At the studio ]",
+      "titre": "Understand before treating",
+      "liste": [
+        {
+          "num": "I",
+          "titre": "We sit down first.",
+          "texte": "30 minutes at the office, your images on screen, before any treatment."
+        },
+        {
+          "num": "II",
+          "titre": "A written, illustrated report.",
+          "texte": "Given to every new patient, so you keep a record and decide at your own pace."
+        },
+        {
+          "num": "III",
+          "titre": "A laboratory on site.",
+          "texte": "Crowns, bridges and dentures designed and made here, at the studio."
+        }
+      ],
+      "bandeau": [
+        "CDCP accepted",
+        "Service in French, English and Arabic",
+        "Monday to Thursday, noon to 8 p.m. · Saturday, 10 a.m. to 2 p.m."
+      ]
+    }
   },
   "urgence": {
     "bandeTitre": "Dental emergency",
-    "bandeTexte": "Pain, a broken tooth, swelling? A same-day appointment is possible during our hours. Call",
+    "bandeTexte": "Pain, a broken tooth, swelling? A same-day appointment is possible, depending on availability, during our hours. Call",
     "bandeLien": "What to do in an emergency →",
     "metaTitre": "Dental emergency in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. A same-day appointment is possible during our hours. Emergency examination $61.",
+    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. Same-day appointment depending on availability, during our hours. Emergency examination $61.",
     "surtitre": "[ Emergency ]",
     "titre": "Dental emergency in Ahuntsic",
     "chapeau1": "Pain, a broken tooth, swelling? Call",
-    "chapeau2": "An emergency appointment is possible the same day, during our opening hours.",
+    "chapeau2": "A same-day emergency appointment is possible, depending on availability, during our opening hours.",
     "appeler": "Call 514 863-7805",
     "motifsTitre": "Reasons for an emergency visit",
     "motifs": [
@@ -842,7 +872,7 @@
       "A crown, filling or denture broken or come loose",
       "Bleeding after an extraction"
     ],
-    "appelerHeures": "Hours to reach the studio: Monday and Tuesday, 10 a.m. to 6 p.m.; Wednesday, 3 p.m. to 8 p.m.",
+    "appelerHeures": "Hours to reach the studio: Monday to Thursday, noon to 8 p.m.; Saturday, 10 a.m. to 2 p.m.",
     "horsHeuresTitre": "Outside our hours",
     "horsHeuresTexte": "If you have signs of an infection spreading through the body (fever, chills, swelling of the face that is increasing, difficulty swallowing or breathing, extreme fatigue), go without delay to a hospital emergency department or call 911. For a health question, Info-Santé answers at 811.",
     "formTitre": "Emergency request",
@@ -966,7 +996,7 @@
   },
   "visite": {
     "metaTitre": "First dental visit in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Your first visit to Studio Dentaire [de facto]: a complete oral health assessment, a written report, what to bring, coverage and payment.",
+    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $301 for the complete examination, cleaning and an illustrated report, or a free 30-minute consultation. What to bring, coverage and payment.",
     "surtitre": "[ First visit ]",
     "titre": "Your first visit to the dentist, in Ahuntsic",
     "intro": "A complete oral health assessment. We listen, we examine, we explain. You leave with a written summary and advice suited to you, with no obligation to proceed.",
@@ -1008,16 +1038,15 @@
     "commencerIntro": "Choose the appointment that matches what you need.",
     "commencer": [
       {
-        "num": "30 minutes",
-        "titre": "Targeted consultation.",
-        "intro": "For one specific question:",
+        "num": "30 minutes · free",
+        "titre": "Free consultation.",
+        "intro": "For a specific project:",
         "points": [
-          "Denture",
-          "Aesthetics",
-          "Second opinion",
-          "Emergency"
+          "Dentures",
+          "Clear aligners",
+          "Aesthetics"
         ],
-        "note": "No commitment. We answer your questions and point you to the right resources if needed."
+        "note": "Free, with no commitment. One X-ray is included if it is useful for your case. Treatments are not included."
       },
       {
         "num": "About 1 hour",
@@ -1030,7 +1059,7 @@
         ]
       },
       {
-        "num": "About 1 h 30",
+        "num": "About 1 h 30 · $301",
         "titre": "Complete examination and cleaning.",
         "intro": "The complete examination, followed by the cleaning.",
         "points": [
@@ -1102,7 +1131,7 @@
     "couvertureRamqLien": "See the services covered by RAMQ",
     "couverturePrivees": "Private insurance: accepted.",
     "couverturePaiement": "Payment: cash, debit or credit card.",
-    "couvertureFinancement": "Financing: offered by third parties — Accord D, Flexiti and others. We can point you to these resources.",
+    "couvertureFinancement": "Financing: offered by financing companies independent of the studio. We can point you to these resources.",
     "couvertureNote": "Before any treatment, you receive a written estimate of the costs.",
     "savoirTitre": "Good to know",
     "savoir": [
@@ -1153,12 +1182,14 @@
         "num": "06",
         "texte": "Treatment and prevention plan"
       }
-    ]
+    ],
+    "offresTitre": "The free consultation and the first visit"
   },
   "liensExternes": {
     "rcsd": "https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html",
     "ramq": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie/soins-dentaires",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto%2C+728+rue+Fleury+Est%2C+Montr%C3%A9al+QC+H2C+1P1"
+    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto%2C+728+rue+Fleury+Est%2C+Montr%C3%A9al+QC+H2C+1P1",
+    "instagram": "https://www.instagram.com/de.facto.studio/"
   },
   "servicesPage": {
     "metaTitre": "Dental services in Ahuntsic | Studio Dentaire [de facto]",
@@ -1226,27 +1257,27 @@
         "alt": "The consultation office",
         "soins": [
           {
-            "nom": "Complete examination",
+            "nom": "Complete examination service",
             "desc": "An assessment of about an hour and a written oral health report.",
             "slug": "examen-complet"
           },
           {
-            "nom": "Targeted consultation",
+            "nom": "Targeted consultation service",
             "desc": "30 minutes for one specific question: a denture, aesthetics or a second opinion.",
             "slug": "consultation-ciblee"
           },
           {
-            "nom": "Periodontal examination",
+            "nom": "Gum examination service",
             "desc": "A detailed assessment of the gums and of the bone that supports the teeth.",
             "slug": "examen-parodontal"
           },
           {
-            "nom": "Orthodontic examination",
+            "nom": "Aligner assessment service",
             "desc": "An assessment of tooth position and of the bite.",
             "slug": "examen-orthodontique"
           },
           {
-            "nom": "Prosthodontic examination",
+            "nom": "Crown and denture examination service",
             "desc": "An assessment of crowns, bridges and dentures, or of teeth to be replaced.",
             "slug": "examen-prosthodontique"
           }
@@ -1258,22 +1289,22 @@
         "intro": "Treating decay, infection and gum disease.",
         "soins": [
           {
-            "nom": "Gum treatment",
+            "nom": "Gum treatment service",
             "desc": "Deep scaling and root planing to bring gum disease under control.",
             "slug": "traitement-des-gencives"
           },
           {
-            "nom": "Root canal treatment",
+            "nom": "Root canal treatment service",
             "desc": "Treating an infected tooth in order to keep it.",
             "slug": "traitement-de-canal"
           },
           {
-            "nom": "Extraction",
+            "nom": "Extraction service",
             "desc": "When a tooth cannot be kept, wisdom teeth included.",
             "slug": "extraction"
           },
           {
-            "nom": "Fillings",
+            "nom": "Filling service",
             "desc": "Bringing active decay under control before going further.",
             "slug": "obturations"
           }
@@ -1282,27 +1313,27 @@
       {
         "num": "03",
         "titre": "Crowns, bridges and dentures",
-        "intro": "Protecting a fragile tooth or replacing teeth, with pieces made in our workshop.",
+        "intro": "Protecting a fragile tooth or replacing teeth, with pieces made in our integrated dental laboratory.",
         "image": "/v2/atelier.webp",
-        "alt": "The workshop bench",
+        "alt": "The bench of the integrated dental laboratory",
         "soins": [
           {
-            "nom": "Indirect restoration: inlay, crown, bridge",
-            "desc": "Made in the workshop to protect a fragile tooth or replace a missing one.",
+            "nom": "Indirect restoration service: inlay, crown, bridge",
+            "desc": "Made in the integrated dental laboratory to protect a fragile tooth or replace a missing one.",
             "slug": "incrustation-couronne-pont"
           },
           {
-            "nom": "Complete and partial removable dentures",
+            "nom": "Complete and partial removable denture service",
             "desc": "Replacing teeth with a removable appliance.",
             "slug": "protheses-completes-partielles"
           },
           {
-            "nom": "Single implant",
+            "nom": "Single implant service",
             "desc": "Replacing one tooth. A colleague places it surgically; we make the crown and follow up.",
             "slug": "implant-unitaire"
           },
           {
-            "nom": "Implant-supported dentures",
+            "nom": "Implant-supported denture service",
             "desc": "Stabilising a denture or replacing teeth on implants.",
             "slug": "protheses-sur-implants"
           }
@@ -1322,23 +1353,23 @@
         ],
         "soins": [
           {
-            "nom": "Cleaning and recall examination",
+            "nom": "Cleaning and recall examination service",
             "desc": "Scaling, polishing and examination, at an interval suited to your risk.",
             "slug": "nettoyage-examen-rappel"
           },
           {
-            "nom": "Fluoride tray",
-            "desc": "Applying fluoride at home to strengthen enamel, if your decay risk warrants it. Made in the workshop.",
+            "nom": "Fluoride tray service",
+            "desc": "Applying fluoride at home to strengthen enamel, if your decay risk warrants it. Made in the integrated dental laboratory.",
             "slug": "gouttiere-de-fluor"
           },
           {
-            "nom": "Custom mouthguard",
-            "desc": "According to your sport, your trade or your hobby. Custom-made in the workshop.",
+            "nom": "Custom mouthguard service",
+            "desc": "According to your sport, your trade or your hobby. Custom-made in the integrated dental laboratory.",
             "slug": "protecteur-buccal"
           },
           {
-            "nom": "Occlusal splint",
-            "desc": "Protecting the teeth if you grind or clench. Made in the workshop.",
+            "nom": "Occlusal splint service",
+            "desc": "Protecting the teeth if you grind or clench. Made in the integrated dental laboratory.",
             "slug": "plaque-occlusale"
           }
         ]
@@ -1349,17 +1380,17 @@
         "intro": "Changing the shade, the shape or the position of the teeth, once the mouth is healthy.",
         "soins": [
           {
-            "nom": "Clear aligners",
+            "nom": "Clear aligner service",
             "desc": "Straightening teeth with trays, for minor cases.",
             "slug": "aligneurs-transparents"
           },
           {
-            "nom": "Veneers and other aesthetic treatments",
+            "nom": "Veneer and aesthetic treatment service",
             "desc": "Changing the shape or the shade of the front teeth.",
             "slug": "facettes"
           },
           {
-            "nom": "Whitening",
+            "nom": "Whitening service",
             "desc": "Lightening the shade of the teeth, in a supervised way.",
             "slug": "blanchiment"
           }
@@ -1381,7 +1412,7 @@
     "apres": "After treatment",
     "faq": "Frequently asked questions",
     "servicesLies": "Related services",
-    "lienAtelier": "The workshop →",
+    "lienAtelier": "The integrated dental laboratory →",
     "avis": "The information on this page is general. Only an examination can tell what suits your situation.",
     "encadreSurtitre": "[ Studio Dentaire [de facto] ]",
     "encadreTitre": "An examination first",
@@ -1389,10 +1420,10 @@
   },
   "apropos": {
     "metaTitre": "About — Studio Dentaire [de facto]",
-    "metaDescription": "An independent dental studio on Fleury Street East, in Ahuntsic. Dr Bader Ramdani, general dentist, with a denture workshop on site.",
+    "metaDescription": "An independent dental studio on Fleury Street East, in Ahuntsic. Dr Bader Ramdani, general dentist, with an integrated dental laboratory.",
     "surtitre": "[ About ]",
     "titre": "About Studio Dentaire [de facto]",
-    "intro": "Studio Dentaire [de facto] is an independent studio on Fleury Street East, in Ahuntsic. We are not part of any chain. We designed the place to take the time: an office to talk, bright rooms to treat, a workshop to build.",
+    "intro": "Studio Dentaire [de facto] is an independent studio on Fleury Street East, in Ahuntsic. We designed the place to take the time: an office to talk, bright rooms to treat, an integrated dental laboratory to build.",
     "altHero": "The studio's facade at 728 Fleury Street East",
     "pieces": {
       "titre": "The studio, room by room",
@@ -1441,16 +1472,16 @@
         },
         {
           "num": "08",
-          "nom": "The workshop.",
+          "nom": "The integrated dental laboratory.",
           "texte": "Where they are made.",
-          "alt": "The workshop bench, with articulator"
+          "alt": "The bench of the integrated dental laboratory, with articulator"
         }
       ]
     },
     "blocs": [
       {
         "titre": "The dentist",
-        "texte": "Dr Bader Ramdani, general dentist, born in Montreal. A 2021 doctor of dental medicine from Université Laval in Quebec City, he is a member of the Ordre des dentistes du Québec. He founded Studio [de facto] in Ahuntsic, with a denture workshop on site, to give himself the time to examine, to explain and to treat. He sees patients in French and in English."
+        "texte": "Dr Bader Ramdani, general dentist, born in Montreal. A 2021 doctor of dental medicine from Université Laval in Quebec City, he is a member of the Ordre des dentistes du Québec. He founded Studio [de facto] in Ahuntsic, with an integrated dental laboratory, to give himself the time to examine, to explain and to treat. He sees patients in French, English and Arabic."
       },
       {
         "titre": "The studio team",
@@ -1555,9 +1586,9 @@
     "ctaTitre": "Start with stage 0."
   },
   "atelier": {
-    "metaTitre": "Workshop — a dental technologist within the studio itself",
+    "metaTitre": "Integrated dental laboratory — a dental technologist within the studio itself",
     "metaDescription": "Crowns, dentures and guards designed and made on site, in Ahuntsic. Try-ins and adjustments at the studio.",
-    "surtitre": "[ Workshop ]",
+    "surtitre": "[ Integrated dental laboratory ]",
     "titre": "A dental technologist within the studio itself",
     "intro": "Crowns, dentures and guards, designed and made on site. Try-ins and adjustments at the studio, without going through an outside laboratory.",
     "legendeHero": "The digital design room (CAD-CAM)",
@@ -1668,8 +1699,8 @@
       }
     ],
     "equipementNote": "Externally: digitizing of conventional impressions and metal frameworks.",
-    "equipeTitre": "The workshop team",
-    "equipeTexte": "The workshop is made up of Dr Ramdani, general dentist and founder of studio [de facto], and a dental technologist, Amira Thameur, who graduated in 2022 and is a member of the Ordre des technologues en prothèses et appareils dentaires du Québec. Dr Ramdani plans and supervises every piece; Amira Thameur makes it and finishes it by hand. Hand finishing is what separates a correct piece from one you never notice: it is the last tenth of a millimetre, and no machine does it for you.",
+    "equipeTitre": "The integrated dental laboratory team",
+    "equipeTexte": "The integrated dental laboratory is made up of Dr Ramdani, general dentist and founder of studio [de facto], and a dental technologist, Amira Thameur, who graduated in 2022 and is a member of the Ordre des technologues en prothèses et appareils dentaires du Québec. Dr Ramdani plans and supervises every piece; Amira Thameur makes it and finishes it by hand. Hand finishing is what separates a correct piece from one you never notice: it is the last tenth of a millimetre, and no machine does it for you.",
     "photos": [
       {
         "num": "01",
@@ -1687,7 +1718,7 @@
     "ctaTitre": "A crown or a denture to make? Start with an examination.",
     "changeIntro": "In most practices, the impression goes to a laboratory that will never see your mouth. Here, the person who makes your piece works a few metres from the treatment room.",
     "fabriqueIntro": "The list is deliberately precise: you can know, before starting, what is made here and what goes outside.",
-    "photosIntro": "The workshop occupies three benches, one after the other."
+    "photosIntro": "The integrated dental laboratory occupies three benches, one after the other."
   },
   "contactPage": {
     "metaTitre": "Contact — reaching us and coming to the studio",
@@ -1714,20 +1745,12 @@
     "heuresTitre": "Hours",
     "heures": [
       {
-        "jour": "Monday",
-        "valeur": "10 a.m. to 6 p.m."
+        "jour": "Monday to Thursday",
+        "valeur": "Noon to 8 p.m."
       },
       {
-        "jour": "Tuesday",
-        "valeur": "10 a.m. to 6 p.m."
-      },
-      {
-        "jour": "Wednesday",
-        "valeur": "3 p.m. to 8 p.m."
-      },
-      {
-        "jour": "Thursday to Sunday",
-        "valeur": "Closed"
+        "jour": "Saturday",
+        "valeur": "10 a.m. to 2 p.m."
       }
     ],
     "heuresNote": "Closed on public holidays.",
@@ -1814,7 +1837,7 @@
           },
           {
             "q": "Are you open evenings or weekends?",
-            "r": "For now, Wednesday until 8 p.m.; the studio is closed Thursday through Sunday. Dr Ramdani plans to open the studio full time: new hours are coming."
+            "r": "Yes: Monday to Thursday until 8 p.m., and Saturday from 10 a.m. to 2 p.m."
           },
           {
             "q": "How do I cancel or move an appointment?",
@@ -1868,7 +1891,7 @@
           },
           {
             "q": "Do you see emergencies?",
-            "r": "Yes, the same day if possible, during our hours. Call first; do not come without confirmation. {lien}.",
+            "r": "Yes, the same day depending on availability, during our hours. Call first; do not come without confirmation. {lien}.",
             "lien": {
               "texte": "Dental emergency",
               "vers": "urgence"
@@ -1896,21 +1919,19 @@
       "texte": "Every treatment begins with an examination and a clear explanation. You decide afterwards.",
       "adresse": "728 Fleury Street East, Montreal",
       "heures": [
-        "Monday 10 a.m. to 6 p.m.",
-        "Tuesday 10 a.m. to 6 p.m.",
-        "Wednesday 3 p.m. to 8 p.m.",
-        "Thursday and Friday: coming soon"
+        "Monday to Thursday: noon to 8 p.m.",
+        "Saturday: 10 a.m. to 2 p.m."
       ]
     }
   },
   "rdv": {
     "metaTitre": "Book an appointment — Studio Dentaire [de facto]",
-    "metaDescription": "Book a slot online, or leave your details and the studio calls you back. Confirmation within 24 hours.",
+    "metaDescription": "Book a slot online, or leave your details: the studio calls you back within the hour, during opening hours.",
     "surtitre": "[ Appointment ]",
-    "titre": "Request an appointment at Studio [de facto]",
-    "introAvant": "Choose a free slot and leave your details: your request reaches the studio, which calls you back to confirm, within 24 hours. Would you rather speak to someone right away? Call ",
+    "titre": "Book an appointment at Studio [de facto]",
+    "introAvant": "Choose a free slot and leave your details: your request reaches the studio, which calls you back within the hour to confirm, during opening hours. Would you rather speak to someone right away? Call ",
     "introApres": ".",
-    "horaireTitre": "Request an appointment",
+    "horaireTitre": "Book an appointment",
     "horaireTexte": "Two steps: your answers, then the choice of a slot. The studio confirms the exact time when it calls you back.",
     "rappelTitre": "Would you rather we called you?",
     "rappelTexte": "Leave your details and your preferences. The studio calls you back during opening hours to set the time.",
@@ -1925,18 +1946,18 @@
     "oui": "Yes",
     "non": "No",
     "couvertures": [
-      "CDCP",
+      "CDCP (Canadian Dental Care Plan)",
       "RAMQ",
       "Private insurance",
       "None",
-      "I do not know"
+      "I don't know"
     ],
     "motifs": [
       "Complete examination (new patient)",
-      "Complete examination and cleaning",
+      "Complete examination and cleaning (new patient)",
       "Dental emergency",
-      "Focused consultation",
-      "Cleaning",
+      "Free consultation (dentures, aligners, aesthetics)",
+      "Cleaning (studio patient)",
       "Denture",
       "Repair a tooth",
       "Other"
@@ -1945,13 +1966,14 @@
       "No preference",
       "Monday",
       "Tuesday",
-      "Wednesday"
+      "Wednesday",
+      "Thursday",
+      "Saturday"
     ],
     "moments": [
       "No preference",
-      "Morning",
-      "Afternoon",
-      "Evening (Wednesday only)"
+      "Before 5 p.m.",
+      "After 5 p.m. (Monday to Thursday)"
     ],
     "noteFormulaire": "Do not describe your health condition here; we will discuss it on the call. The information you send is used only to handle your request.",
     "noteFormulaireLien": "Privacy policy",
@@ -1983,29 +2005,27 @@
         "enLigne": "Yes"
       },
       {
-        "motif": "Focused consultation (denture, aesthetics, second opinion)",
+        "motif": "Free consultation (dentures, aligners, aesthetics)",
         "duree": "30 min",
         "enLigne": "Yes"
       },
       {
         "motif": "Emergency",
         "duree": "30 min",
-        "enLigne": "Yes"
+        "enLigne": "Yes, but calling is faster"
       },
       {
         "motif": "Repair a tooth or a denture",
-        "duree": "Depends on the case",
+        "duree": "45 min",
         "enLigne": "Yes"
       }
     ],
-    "dureesNoteAvant": "Every slot requested online is confirmed by the studio within 24 hours. To cancel or move it: ",
+    "dureesNoteAvant": "Every slot requested online is confirmed by a call from the studio, within the hour during opening hours. To cancel or move it: ",
     "dureesNoteApres": ".",
     "adresse": "728 Fleury Street East, Montreal · 2nd floor",
     "heures": [
-      "Monday 10 a.m. to 6 p.m.",
-      "Tuesday 10 a.m. to 6 p.m.",
-      "Wednesday 3 p.m. to 8 p.m.",
-      "Thursday and Friday: coming soon"
+      "Monday to Thursday: noon to 8 p.m.",
+      "Saturday: 10 a.m. to 2 p.m."
     ],
     "avisTitre": "A request, not yet an appointment",
     "avisTexte": "The slot you choose is sent to the studio, which calls you back to confirm. That call is when we confirm the reason, the duration and your coverage.",
@@ -2022,45 +2042,44 @@
     "aucunePlage": "No free slot for this reason in the coming weeks. Call 514 863-7805 and we will find a solution.",
     "erreurPlages": "The slots cannot be shown right now. Please call 514 863-7805.",
     "recapTitre": "Your request",
-    "recapNote": "The studio calls you back within 24 hours to confirm. The slot is not reserved until that call has taken place.",
-    "plusDeDates": "See more dates"
+    "recapNote": "The studio calls you back within the hour, during opening hours, to confirm. The slot is not reserved until that call has taken place.",
+    "plusDeDates": "See more dates",
+    "urgenceAvis": "For an emergency, the fastest way is to call 514 863-7805. An emergency request sent online is called back in less than an hour, during opening hours.",
+    "consentement": "I authorize Studio Dentaire [de facto] to contact me about my request, and I have read the privacy policy."
   },
   "nouveauPatient": {
     "metaTitre": "Dentist in Ahuntsic accepting new patients",
-    "metaDescription": "A complete examination of about an hour, a written report and a clear explanation of your options. Opening offer for new adult patients.",
+    "metaDescription": "Complete first visit for $301: examination, cleaning, 30 minutes at the office and an illustrated written report. Studio Dentaire [de facto], in Ahuntsic, accepts new patients.",
     "titre": "Dentist in Ahuntsic accepting new patients",
-    "intro": "A complete examination of about an hour, a written report and a clear explanation of your options. You decide what comes next.",
+    "intro": "A complete first visit of about an hour and a half: examination, cleaning, then 30 minutes at the office to look at everything together. You decide what comes next.",
     "atouts": [
-      "Examination of about an hour",
-      "Written report given to you",
-      "Workshop inside the studio"
+      "Visit of about 1 h 30",
+      "Written, illustrated report",
+      "Integrated dental laboratory"
     ],
     "ctaPrincipal": "See the free slots",
-    "offreTitre": "Opening offer for new adult patients",
-    "prixRegulierEtiquette": "Regular price",
-    "prixRegulier": "$513",
-    "prixOuvertureEtiquette": "Opening price",
-    "prixOuverture": "$289",
-    "offreCondition": "For the first 100 adults, until January 1, 2027.",
+    "offreTitre": "The complete first visit, at the house price",
+    "prixRegulierEtiquette": "Complete first visit",
+    "prixRegulier": "$301",
+    "prixOuvertureEtiquette": "With panoramic X-ray",
+    "prixOuverture": "$395",
+    "offreCondition": "For new patients. The panoramic X-ray is added only if it is indicated.",
     "comprendTitre": "Includes",
     "comprend": [
-      "Complete examination ($197)",
-      "Panoramic radiograph ($110)",
-      "Polishing ($81)",
-      "30 minutes of scaling ($125)",
-      "Written report"
+      "Complete examination, X-rays and photos",
+      "Scaling and polishing",
+      "30 minutes at the office, with your images on screen",
+      "A written, illustrated report to keep"
     ],
-    "comprendNote": "Over two visits. Intraoral radiographs are included in the price of the complete examination.",
-    "comprendPlus": "Also offered: the complete examination of the gums and, if needed, of crowns, bridges or dentures (regular price $148 each).",
+    "comprendNote": "In one visit of about an hour and a half.",
+    "comprendPlus": "A free 30-minute consultation is also offered for dentures, clear aligners or aesthetics.",
     "comprendPasTitre": "Does not include",
-    "comprendPas": "Scaling beyond 30 minutes and the treatments recommended after the assessment.",
+    "comprendPas": "Treatments recommended after the visit: you receive a written estimate before starting. The emergency examination stays at the usual fee.",
     "pratiqueTitre": "Practical information",
     "adresse": "728 Fleury Street East, Montreal",
     "heures": [
-      "Monday 10 a.m. to 6 p.m.",
-      "Tuesday 10 a.m. to 6 p.m.",
-      "Wednesday 3 p.m. to 8 p.m.",
-      "Thursday and Friday: coming soon"
+      "Monday to Thursday: noon to 8 p.m.",
+      "Saturday: 10 a.m. to 2 p.m."
     ],
     "couvertures": "CDCP, RAMQ and private insurance accepted",
     "faqTitre": "Frequently asked questions",
@@ -2081,5 +2100,195 @@
     "piedConfidentialite": "Privacy",
     "piedConditions": "Terms of use",
     "piedAccessibilite": "Accessibility"
+  },
+  "offres": {
+    "surtitre": "[ House price ]",
+    "titre": "The complete first visit: $301",
+    "intro": "About 1 h 30, for new patients. We examine, we clean, then we sit down at the office to look at everything together.",
+    "comprendTitre": "Includes",
+    "comprend": [
+      "Complete examination, X-rays and photos",
+      "Scaling and polishing",
+      "30 minutes at the office, with your images on screen",
+      "A written, illustrated report to keep"
+    ],
+    "panoramique": "$395 if a panoramic X-ray is indicated.",
+    "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting. The emergency examination stays at the usual fee.",
+    "consultTitre": "Free 30-minute consultation",
+    "consultTexte": "For dentures, clear aligners or an aesthetic touch-up: Dr Bader Ramdani, general dentist, takes a look, then explains your options and the costs.",
+    "consultInclus": "One X-ray is included if it is useful for your case. Treatments are not included.",
+    "consultLien": "Learn more",
+    "visiteLien": "See the first visit"
+  },
+  "consultations": {
+    "metaTitre": "Free consultation in Ahuntsic: dentures, aligners, aesthetics | Studio Dentaire [de facto]",
+    "metaDescription": "Free 30-minute consultation at Studio Dentaire [de facto] in Ahuntsic: dentures, clear aligners or aesthetics. One X-ray included if useful. CDCP accepted.",
+    "surtitre": "[ Free consultation ]",
+    "titre": "Free consultation: dentures, aligners, aesthetics",
+    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. One X-ray is included if it is useful for your case.",
+    "alt": "The studio office, where we look at the images together",
+    "cta": "Book my consultation",
+    "projetsTitre": "For which project?",
+    "projets": [
+      {
+        "num": "Dentures",
+        "titre": "A denture to make or redo.",
+        "intro": "You are missing teeth, or your denture moves, hurts or has aged.",
+        "points": [
+          "Complete or partial denture",
+          "Crown or bridge",
+          "Implant-supported denture (the implant is placed by a colleague)"
+        ]
+      },
+      {
+        "num": "Clear aligners",
+        "titre": "Teeth to realign.",
+        "intro": "Crowded teeth or a gap that bothers you.",
+        "points": [
+          "Assessment of your case",
+          "Estimated length and costs",
+          "Referral to an orthodontist if your case calls for it"
+        ]
+      },
+      {
+        "num": "Aesthetics",
+        "titre": "A colour or shape to revisit.",
+        "intro": "Dull teeth, a small chip, a shape that bothers you.",
+        "points": [
+          "Whitening",
+          "Veneers",
+          "Shape touch-ups"
+        ]
+      }
+    ],
+    "etapesTitre": "How it works",
+    "etapes": [
+      {
+        "num": "1",
+        "titre": "You tell us.",
+        "intro": "What bothers you, what you would like."
+      },
+      {
+        "num": "2",
+        "titre": "We take a look.",
+        "intro": "A focused examination, photos, and an X-ray if it is useful for your case."
+      },
+      {
+        "num": "3",
+        "titre": "We explain.",
+        "intro": "The options, what each one involves and what it costs. Then you decide, with no commitment."
+      }
+    ],
+    "offresTitre": "Two ways to start",
+    "savoirTitre": "Good to know",
+    "savoir": [
+      {
+        "titre": "What is included",
+        "texte": "30 minutes with the dentist, a focused examination, photos, and an X-ray if it is useful for your case."
+      },
+      {
+        "titre": "What is not",
+        "texte": "Treatments. If you decide to go ahead, you receive a written estimate before starting."
+      },
+      {
+        "titre": "Coverage",
+        "texte": "CDCP, RAMQ and private insurance accepted. Bring your card."
+      },
+      {
+        "titre": "Pain or an emergency?",
+        "texte": "The free consultation is not meant for emergencies. The emergency examination is at the usual fee: call 514 863-7805."
+      }
+    ],
+    "bandeTitre": "Book your free consultation."
+  },
+  "couronnes": {
+    "metaTitre": "Crowns, bridges and dentures in Ahuntsic, laboratory on site | Studio Dentaire [de facto]",
+    "metaDescription": "Crowns, bridges and dentures designed and made in the laboratory of Studio Dentaire [de facto], in Ahuntsic. Free 30-minute consultation. CDCP accepted.",
+    "surtitre": "[ Crowns, bridges and dentures ]",
+    "titre": "Crown, bridge and denture service in Ahuntsic",
+    "intro": "The pieces are designed and made in the studio's laboratory. Dr Bader Ramdani, general dentist, follows every step, from the examination to the fitting.",
+    "alt": "The workstation of the studio's laboratory",
+    "cta": "Book a free consultation",
+    "soinsTitre": "What we do",
+    "soins": [
+      {
+        "num": "Crowns and bridges",
+        "titre": "Protect a tooth or replace one.",
+        "intro": "A crown covers a weakened tooth; a bridge replaces a missing tooth by resting on its neighbours."
+      },
+      {
+        "num": "Complete and partial dentures",
+        "titre": "Replace several teeth.",
+        "intro": "A removable denture, complete or partial, designed for your mouth and adjusted at the studio."
+      },
+      {
+        "num": "Implant-supported dentures",
+        "titre": "Stabilize a denture.",
+        "intro": "The implant is placed by a colleague we refer you to; we make the denture and do the follow-up."
+      }
+    ],
+    "liensTitre": "See the services:",
+    "liens": [
+      {
+        "nom": "Crown and bridge service",
+        "slug": "incrustation-couronne-pont"
+      },
+      {
+        "nom": "Complete and partial denture service",
+        "slug": "protheses-completes-partielles"
+      },
+      {
+        "nom": "Implant-supported denture service",
+        "slug": "protheses-sur-implants"
+      }
+    ],
+    "etapesTitre": "How it works",
+    "etapes": [
+      {
+        "num": "1",
+        "titre": "The consultation.",
+        "intro": "30 minutes, free: we take a look and explain the options."
+      },
+      {
+        "num": "2",
+        "titre": "The examination and the plan.",
+        "intro": "You receive a written estimate before starting."
+      },
+      {
+        "num": "3",
+        "titre": "The scan.",
+        "intro": "A digital impression, then the piece is designed on screen."
+      },
+      {
+        "num": "4",
+        "titre": "The making.",
+        "intro": "In the studio's laboratory."
+      },
+      {
+        "num": "5",
+        "titre": "The fitting.",
+        "intro": "Adjustments and touch-ups are done at the studio."
+      },
+      {
+        "num": "6",
+        "titre": "The follow-up.",
+        "intro": "A call after the treatment, then your check-up appointments."
+      }
+    ],
+    "labTitre": "Why a laboratory at the studio",
+    "labTexte": "The dentist sees the piece being made and adjusts it himself. When a touch-up is needed, it is done on site.",
+    "labLien": "Visit the integrated dental laboratory →",
+    "offresTitre": "To get started",
+    "couvertureTitre": "Coverage",
+    "couvertureTexte": "CDCP, RAMQ and private insurance accepted. Before any treatment, you receive a written estimate of the costs.",
+    "bandeTitre": "Let's talk about your project."
+  },
+  "mesure": {
+    "titre": "Audience measurement",
+    "texte": "With your consent, we use Google Analytics to count visits and learn which pages help our patients. No health information is sent. Without your consent, nothing is measured.",
+    "accepter": "Accept",
+    "refuser": "Decline",
+    "lien": "Privacy policy",
+    "gerer": "Measurement cookies"
   }
 }

@@ -4,6 +4,7 @@ import { HeroPage } from "@/components/v2/hero-page"
 import { Section, TitreSection } from "@/components/v2/section"
 import { CartesNumerotees, type CarteNumerotee } from "@/components/v2/cartes-numerotees"
 import * as Ic from "@/components/v2/icones"
+import { BlocOffres } from "@/components/v2/offres"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import { metaPage } from "@/lib/metadonnees"
 import type { Locale } from "@/types"
@@ -83,6 +84,13 @@ export default async function PremiereVisitePage(props: { params: Promise<{ lang
         </p>
         {/* Ici la tête de carte porte une durée, pas un numéro d'étape. */}
         <CartesNumerotees cartes={commencer} tete="etiquette" base={300} />
+      </Section>
+
+      <Section fond="ivoire" id="prix">
+        <TitreSection>{t("visite.offresTitre")}</TitreSection>
+        <div className="mt-10">
+          <BlocOffres lang={lang} detail sansLien="premiere-visite" />
+        </div>
       </Section>
 
       {/* Les six temps de l'examen. La maquette met le détail à gauche et, à

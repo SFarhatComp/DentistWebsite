@@ -70,7 +70,7 @@ export function EspacesSection({ lang }: { lang: Locale }) {
                 ) : (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
-                    src={i === 0 ? "/v2/bureau.webp" : "/v2/atelier.webp"}
+                    src={i === 0 ? "/v2/planification.webp" : "/v2/atelier.webp"}
                     alt={e.alt}
                     loading="lazy"
                     className="block aspect-[4/5] w-full object-cover"

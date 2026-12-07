@@ -1,10 +1,10 @@
 ---
 slug: protecteur-buccal
-title: Protecteur buccal sur mesure
-shortDescription: 'Selon votre sport, votre métier ou votre hobby. Fait sur mesure à l''atelier.'
+title: 'Service de protecteur buccal sur mesure'
+shortDescription: 'Selon votre sport, votre métier ou votre hobby. Fait sur mesure au laboratoire dentaire intégré.'
 surtitre: '[ Prévention et suivi ]'
 intro: >-
-  Un protecteur fait sur mesure à l'atelier, selon votre sport, votre métier ou
+  Un protecteur fait sur mesure au laboratoire dentaire intégré, selon votre sport, votre métier ou
   votre activité.
 whenToConsult:
   - Vous pratiquez un sport de contact ou à risque de chute.
@@ -16,7 +16,7 @@ bonASavoir: >-
 treatmentSteps:
   - Examen des dents et de la morsure.
   - Empreinte numérique des arcades.
-  - 'Fabrication à l''atelier, dans l''épaisseur adaptée à votre activité.'
+  - 'Fabrication au laboratoire dentaire intégré, dans l''épaisseur adaptée à votre activité.'
   - Essayage et ajustement.
 faq:
   - question: Faut-il le remplacer ?

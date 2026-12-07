@@ -1,6 +1,6 @@
 ---
 slug: blanchiment
-title: Blanchiment
+title: 'Service de blanchiment'
 shortDescription: 'Éclaircir la teinte des dents, de façon encadrée.'
 surtitre: '[ Esthétique ]'
 intro: >-
@@ -21,7 +21,7 @@ treatmentSteps:
     Examen préalable : carie, gencives et sensibilité sont vérifiées avant
     d'entreprendre quoi que ce soit.
   - Prise de teinte de départ et photographies.
-  - Empreinte numérique et fabrication des gouttières à l'atelier.
+  - Empreinte numérique et fabrication des gouttières au laboratoire dentaire intégré.
   - >-
     Explication du produit, de la durée et de la fréquence, puis application
     encadrée.

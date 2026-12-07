@@ -1,7 +1,7 @@
 ---
 slug: consultation-ciblee
-title: Consultation ciblée
-shortDescription: '30 minutes pour un aspect spécifique : prothèse, esthétique ou deuxième avis.'
+title: 'Service de consultation ciblée'
+shortDescription: '30 minutes pour un aspect précis. Gratuite pour une prothèse, des aligneurs transparents ou l''esthétique ; une radiographie incluse si elle est utile.'
 surtitre: '[ Examens et consultations ]'
 intro: >-
   Un rendez-vous de 30 minutes pour une question précise : une prothèse, un

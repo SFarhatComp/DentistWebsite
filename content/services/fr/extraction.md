@@ -1,6 +1,6 @@
 ---
 slug: extraction
-title: Extraction
+title: 'Service d''extraction'
 shortDescription: 'Quand une dent ne peut pas être conservée, y compris les dents de sagesse.'
 surtitre: '[ Soins des dents et des gencives ]'
 intro: >-

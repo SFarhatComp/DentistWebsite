@@ -1,11 +1,11 @@
 ---
 slug: protheses-completes-partielles
-title: Prothèses amovibles complètes et partielles
+title: 'Service de prothèses amovibles complètes et partielles'
 shortDescription: Remplacer des dents avec un appareil amovible.
 surtitre: '[ Couronnes, ponts et prothèses ]'
 intro: >-
   Remplacer des dents avec un appareil amovible, complet ou partiel, conçu et
-  fabriqué à notre atelier.
+  fabriqué à notre laboratoire dentaire intégré.
 whenToConsult:
   - Il vous manque plusieurs dents et la mastication en souffre.
   - 'Votre prothèse blesse, ne tient plus ou s''est fracturée.'
@@ -24,7 +24,7 @@ treatmentSteps:
   - >-
     Essai en cire : on valide ensemble la forme, la teinte et l'apparence avant
     la fabrication définitive.
-  - 'Fabrication à l''atelier, puis livraison et ajustement.'
+  - 'Fabrication au laboratoire dentaire intégré, puis livraison et ajustement.'
   - 'Contrôles d''ajustement rapprochés, puis entretien au suivi régulier.'
 faq:
   - question: Combien de rendez-vous faut-il ?

@@ -1,6 +1,6 @@
 ---
 slug: examen-prosthodontique
-title: Prosthodontic examination
+title: 'Crown and denture examination service'
 shortDescription: 'An assessment of crowns, bridges and dentures, or of teeth to be replaced.'
 surtitre: '[ Examinations and consultations ]'
 intro: >-

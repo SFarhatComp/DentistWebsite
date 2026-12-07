@@ -18,7 +18,7 @@
     "appeler": "Appeler",
     "parcours": "Le parcours [de facto]",
     "assurances": "Assurances",
-    "atelier": "Atelier",
+    "atelier": "Laboratoire dentaire intégré",
     "aPropos": "À propos",
     "faq": "FAQ",
     "urgence": "Urgence",
@@ -60,7 +60,7 @@
       "title": "Collaboration avec les spécialistes",
       "body": "Lorsque la situation dépasse le champ de traitement indiqué au studio, nous coordonnons la référence vers un spécialiste approprié.",
       "labCta": "Laboratoire intégré",
-      "rdvCta": "Demander un rendez-vous"
+      "rdvCta": "Prendre rendez-vous"
     },
     "examen-complet": {
       "title": "Examen complet et diagnostic",
@@ -182,15 +182,15 @@
     "courriel": "info@studiodefacto.ca",
     "heures": "Heures d'ouverture",
     "horaireLabel": "Horaire",
-    "horaireDays": "Lundi au mercredi",
-    "horaireHours": "10 h à 18 h",
+    "horaireDays": "Lundi au jeudi, et samedi",
+    "horaireHours": "12 h à 20 h ; samedi, 10 h à 14 h",
     "phonePlaceholder": "514 863 7805",
     "phoneTel": "+15148637805",
     "emailPlaceholder": "contact@studiodefacto.ca",
-    "hoursPlaceholder": "Lun. – mer. · 10 h à 18 h",
+    "hoursPlaceholder": "Lun. – jeu. · 12 h à 20 h · Sam. · 10 h à 14 h",
     "coordonneesHeading": "Coordonnées",
     "nousEcrireHeading": "Nous écrire",
-    "demanderRdv": "Demander un rendez-vous",
+    "demanderRdv": "Prendre rendez-vous",
     "premiereVisite": "Première visite",
     "acces": {
       "label": "Accès",
@@ -209,13 +209,11 @@
       "formulaire": "Formulaire d'urgence"
     },
     "mapTitle": "Carte — Studio Dentaire [de facto]",
-    "metaDescription": "Studio Dentaire [de facto] — 728 rue Fleury Est, Ahuntsic, Montréal. Téléphone : 514 863 7805. Lundi au mercredi, 10 h à 18 h.",
+    "metaDescription": "Studio Dentaire [de facto] — 728, rue Fleury Est, Ahuntsic, Montréal. Téléphone : 514 863-7805. Lundi au jeudi, 12 h à 20 h ; samedi, 10 h à 14 h.",
     "phoneDisplay": "514 863-7805",
     "adresseComplete": "728, rue Fleury Est, Montréal",
-    "heuresLundi": "Lundi 10 h à 18 h",
-    "heuresMardi": "Mardi 10 h à 18 h",
-    "heuresMercredi": "Mercredi 15 h à 20 h",
-    "heuresJeudiVendredi": "Jeudi et vendredi : bientôt disponible"
+    "heuresSemaine": "Lundi au jeudi : 12 h à 20 h",
+    "heuresSamedi": "Samedi : 10 h à 14 h"
   },
   "consentGroup": {
     "block1Title": "Consentements obligatoires",
@@ -277,7 +275,7 @@
     "metaTitle": "Confidentialité et renseignements personnels",
     "metaDescription": "Comment Studio Dentaire [de facto] recueille, utilise et protège vos renseignements personnels et de santé. Politique simple et adaptée au contexte dentaire.",
     "intro": "Les communications électroniques peuvent comporter certains risques. Les informations transmises par formulaire, courriel ou SMS doivent être limitées aux renseignements nécessaires à la demande.",
-    "lastUpdated": "Dernière mise à jour : 15 mai 2026.",
+    "lastUpdated": "Dernière mise à jour : 6 décembre 2026.",
     "sections": [
       {
         "title": "Renseignements recueillis",
@@ -306,6 +304,10 @@
       {
         "title": "Communication électronique",
         "body": "Les communications par courriel, SMS ou formulaire web peuvent comporter certains risques inhérents au transit numérique. Les informations transmises doivent être limitées à ce qui est nécessaire à la demande. Pour des renseignements particulièrement sensibles, un échange en personne ou téléphonique peut être préférable."
+      },
+      {
+        "title": "Témoins de mesure d'audience",
+        "body": "Si vous l'acceptez, le site utilise Google Analytics pour mesurer sa fréquentation : pages vues, clics sur le numéro de téléphone et demandes envoyées, de façon agrégée. Aucun renseignement de santé ni contenu de formulaire n'y est transmis. Sans votre accord, aucun témoin de mesure n'est déposé. Vous pouvez changer votre choix en tout temps par le lien « Témoins de mesure » au bas de chaque page."
       },
       {
         "title": "Responsable de la protection des renseignements personnels",
@@ -590,7 +592,7 @@
     "laboratoire": "Laboratoire",
     "rendezVous": "Prendre rendez-vous",
     "horaires": "Heures d'ouverture",
-    "horairesPlaceholder": "Lun. – mer. · 10 h à 18 h",
+    "horairesPlaceholder": "Lun. – jeu. · 12 h à 20 h · Sam. · 10 h à 14 h",
     "mention": "Les informations du site ne remplacent pas une évaluation clinique par un dentiste.",
     "signature1": "Ni plus.",
     "signature2": "Ni moins.",
@@ -599,7 +601,8 @@
     "accessibilite": "Accessibilité",
     "raisonSociale": "Studio Dentaire [de facto] · Dr Bader Ramdani, dentiste généraliste",
     "responsableLoi25": "Responsable de la protection des renseignements personnels : Dr Bader Ramdani, dentiste généraliste · info@studiodefacto.ca · 514 863-7805",
-    "avisClinique": "L'information de ce site est générale et ne remplace pas un examen dentaire."
+    "avisClinique": "L'information de ce site est générale et ne remplace pas un examen dentaire.",
+    "instagram": "Instagram : @de.facto.studio"
   },
   "accueil": {
     "hero": {
@@ -620,7 +623,7 @@
         },
         {
           "num": "III",
-          "nom": "L'atelier"
+          "nom": "Le laboratoire dentaire intégré"
         }
       ]
     },
@@ -629,13 +632,13 @@
       "jourLabel": "Jour",
       "momentLabel": "Moment",
       "cta": "Voir les plages libres",
-      "note": "Choisissez une plage libre, précisez votre demande, puis entrez vos coordonnées. Tout rendez-vous pris en ligne doit être confirmé par le studio dans les 24 heures.",
+      "note": "Choisissez une plage libre, précisez votre demande, puis entrez vos coordonnées. Le studio vous rappelle dans l'heure, pendant ses heures d'ouverture, pour confirmer.",
       "motifs": [
         "Examen complet (nouveau patient)",
-        "Examen complet et nettoyage",
+        "Examen complet et nettoyage (nouveau patient)",
         "Urgence dentaire",
-        "Consultation ciblée",
-        "Nettoyage",
+        "Consultation gratuite (prothèse, aligneurs, esthétique)",
+        "Nettoyage (patient du studio)",
         "Prothèse",
         "Réparer une dent",
         "Autre"
@@ -644,13 +647,14 @@
         "Peu importe",
         "Lundi",
         "Mardi",
-        "Mercredi"
+        "Mercredi",
+        "Jeudi",
+        "Samedi"
       ],
       "moments": [
         "Peu importe",
-        "Matin",
-        "Après-midi",
-        "Soir (mercredi seulement)"
+        "Avant 17 h",
+        "Après 17 h (lundi au jeudi)"
       ]
     },
     "espaces": {
@@ -673,9 +677,9 @@
         },
         {
           "num": "III.",
-          "nom": "L'atelier.",
-          "texte": "La salle de conception numérique et l'atelier, où l'on fabrique couronnes, prothèses et gouttières.",
-          "alt": "Le poste de travail de l'atelier, avec articulateur"
+          "nom": "Le laboratoire dentaire intégré.",
+          "texte": "La salle de conception numérique et le laboratoire dentaire intégré, où l'on fabrique couronnes, prothèses et gouttières.",
+          "alt": "Le poste de travail du laboratoire dentaire intégré, avec articulateur"
         }
       ]
     },
@@ -689,23 +693,23 @@
           "titre": "Examens et consultations",
           "soins": [
             {
-              "nom": "Examen complet",
+              "nom": "Service d'examen complet",
               "slug": "examen-complet"
             },
             {
-              "nom": "Consultation ciblée",
+              "nom": "Service de consultation ciblée",
               "slug": "consultation-ciblee"
             },
             {
-              "nom": "Examen parodontal",
+              "nom": "Service d'examen des gencives",
               "slug": "examen-parodontal"
             },
             {
-              "nom": "Examen orthodontique",
+              "nom": "Service d'évaluation pour aligneurs",
               "slug": "examen-orthodontique"
             },
             {
-              "nom": "Examen prosthodontique",
+              "nom": "Service d'examen pour couronnes et prothèses",
               "slug": "examen-prosthodontique"
             }
           ]
@@ -714,19 +718,19 @@
           "titre": "Soins des dents et des gencives",
           "soins": [
             {
-              "nom": "Obturations",
+              "nom": "Service d'obturations",
               "slug": "obturations"
             },
             {
-              "nom": "Traitement de canal",
+              "nom": "Service de traitement de canal",
               "slug": "traitement-de-canal"
             },
             {
-              "nom": "Traitement des gencives",
+              "nom": "Service de traitement des gencives",
               "slug": "traitement-des-gencives"
             },
             {
-              "nom": "Extraction",
+              "nom": "Service d'extraction",
               "slug": "extraction"
             }
           ]
@@ -735,19 +739,19 @@
           "titre": "Couronnes, ponts et prothèses",
           "soins": [
             {
-              "nom": "Incrustation, couronne et pont",
+              "nom": "Service d'incrustation, couronne et pont",
               "slug": "incrustation-couronne-pont"
             },
             {
-              "nom": "Prothèses complètes et partielles",
+              "nom": "Service de prothèses complètes et partielles",
               "slug": "protheses-completes-partielles"
             },
             {
-              "nom": "Implant unitaire",
+              "nom": "Service d'implant unitaire",
               "slug": "implant-unitaire"
             },
             {
-              "nom": "Prothèses sur implants",
+              "nom": "Service de prothèses sur implants",
               "slug": "protheses-sur-implants"
             }
           ]
@@ -756,19 +760,19 @@
           "titre": "Prévention et suivi",
           "soins": [
             {
-              "nom": "Nettoyage et examen de rappel",
+              "nom": "Service de nettoyage et examen de rappel",
               "slug": "nettoyage-examen-rappel"
             },
             {
-              "nom": "Gouttière de fluor",
+              "nom": "Service de gouttière de fluor",
               "slug": "gouttiere-de-fluor"
             },
             {
-              "nom": "Protecteur buccal sur mesure",
+              "nom": "Service de protecteur buccal sur mesure",
               "slug": "protecteur-buccal"
             },
             {
-              "nom": "Plaque occlusale (bruxisme et serrement)",
+              "nom": "Service de plaque occlusale (bruxisme et serrement)",
               "slug": "plaque-occlusale"
             }
           ]
@@ -777,15 +781,15 @@
           "titre": "Esthétique",
           "soins": [
             {
-              "nom": "Facettes",
+              "nom": "Service de facettes",
               "slug": "facettes"
             },
             {
-              "nom": "Blanchiment",
+              "nom": "Service de blanchiment",
               "slug": "blanchiment"
             },
             {
-              "nom": "Aligneurs transparents",
+              "nom": "Service d'aligneurs transparents",
               "slug": "aligneurs-transparents"
             }
           ]
@@ -793,18 +797,44 @@
       ]
     },
     "metaTitre": "Dentiste à Ahuntsic, Montréal | Studio Dentaire [de facto]",
-    "metaDescription": "Studio dentaire indépendant à Ahuntsic. Dr Bader Ramdani, dentiste généraliste. Examen complet, urgence le jour même, atelier de prothèses sur place."
+    "metaDescription": "Studio dentaire indépendant à Ahuntsic. Dr Bader Ramdani, dentiste généraliste. Consultation gratuite de 30 minutes, première visite complète, urgences, laboratoire sur place. RCSD accepté.",
+    "atouts": {
+      "surtitre": "[ Au studio ]",
+      "titre": "Comprendre avant de traiter",
+      "liste": [
+        {
+          "num": "I",
+          "titre": "On s'assoit d'abord.",
+          "texte": "30 minutes au bureau, vos images à l'écran, avant tout traitement."
+        },
+        {
+          "num": "II",
+          "titre": "Un rapport écrit et illustré.",
+          "texte": "Remis à chaque nouveau patient, pour garder une trace et décider à votre rythme."
+        },
+        {
+          "num": "III",
+          "titre": "Un laboratoire sur place.",
+          "texte": "Couronnes, ponts et prothèses conçus et fabriqués ici, au studio."
+        }
+      ],
+      "bandeau": [
+        "RCSD accepté",
+        "Service en français, en anglais et en arabe",
+        "Lundi au jeudi, 12 h à 20 h · samedi, 10 h à 14 h"
+      ]
+    }
   },
   "urgence": {
     "bandeTitre": "Urgence dentaire",
-    "bandeTexte": "Douleur, dent cassée, enflure ? Rendez-vous possible le jour même pendant nos heures. Appelez le",
+    "bandeTexte": "Douleur, dent cassée, enflure ? Un rendez-vous le jour même est possible selon les disponibilités, pendant nos heures. Appelez le",
     "bandeLien": "Que faire en cas d'urgence →",
     "metaTitre": "Urgence dentaire à Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Rendez-vous possible le jour même pendant nos heures. Examen d'urgence 61 $.",
+    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Rendez-vous le jour même selon les disponibilités, pendant nos heures. Examen d'urgence 61 $.",
     "surtitre": "[ Urgence ]",
     "titre": "Urgence dentaire à Ahuntsic",
     "chapeau1": "Douleur, dent cassée, enflure ? Appelez le",
-    "chapeau2": "Un rendez-vous d'urgence est possible le jour même, pendant nos heures d'ouverture.",
+    "chapeau2": "Un rendez-vous d'urgence le jour même est possible selon les disponibilités, pendant nos heures d'ouverture.",
     "appeler": "Appeler le 514 863-7805",
     "motifsTitre": "Motifs de consultation d'urgence",
     "motifs": [
@@ -842,7 +872,7 @@
       "Couronne, obturation ou prothèse cassée ou décollée",
       "Saignement après une extraction"
     ],
-    "appelerHeures": "Heures pour joindre le studio : lundi et mardi, 10 h à 18 h ; mercredi, 15 h à 20 h.",
+    "appelerHeures": "Heures pour joindre le studio : du lundi au jeudi, de 12 h à 20 h ; le samedi, de 10 h à 14 h.",
     "horsHeuresTitre": "Hors de nos heures",
     "horsHeuresTexte": "Si vous avez des signes d'une infection qui se répand dans le corps (fièvre, frissons, enflure du visage qui augmente, difficulté à avaler ou à respirer, grande fatigue), rendez-vous sans attendre à l'urgence d'un hôpital ou composez le 911. Pour une question de santé, Info-Santé répond au 811.",
     "formTitre": "Demande d'urgence",
@@ -966,7 +996,7 @@
   },
   "visite": {
     "metaTitre": "Première visite chez le dentiste à Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Votre première visite au Studio Dentaire [de facto] : bilan bucco-dentaire complet, rapport écrit, quoi apporter, couverture et paiement.",
+    "metaDescription": "Votre première visite au Studio Dentaire [de facto] : 301 $ pour l'examen complet, le nettoyage et un rapport illustré, ou une consultation gratuite de 30 minutes. Quoi apporter, couverture et paiement.",
     "surtitre": "[ Première visite ]",
     "titre": "Votre première visite chez le dentiste, à Ahuntsic",
     "intro": "Un bilan bucco-dentaire complet. On vous écoute, on examine, on explique. Vous repartez avec un résumé écrit et des conseils adaptés, sans obligation de traitement.",
@@ -1008,16 +1038,15 @@
     "commencerIntro": "Choisissez le rendez-vous qui correspond à votre besoin.",
     "commencer": [
       {
-        "num": "30 minutes",
-        "titre": "Consultation ciblée.",
-        "intro": "Pour un aspect spécifique :",
+        "num": "30 minutes · gratuite",
+        "titre": "Consultation gratuite.",
+        "intro": "Pour un projet précis :",
         "points": [
           "Prothèse",
-          "Esthétique",
-          "Deuxième avis",
-          "Urgence"
+          "Aligneurs transparents",
+          "Esthétique"
         ],
-        "note": "Sans engagement. On répond à vos questions et on vous dirige vers les bonnes ressources au besoin."
+        "note": "Gratuite et sans engagement. Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus."
       },
       {
         "num": "Environ 1 heure",
@@ -1030,7 +1059,7 @@
         ]
       },
       {
-        "num": "Environ 1 h 30",
+        "num": "Environ 1 h 30 · 301 $",
         "titre": "Examen complet et nettoyage.",
         "intro": "L'examen complet, suivi du nettoyage.",
         "points": [
@@ -1102,7 +1131,7 @@
     "couvertureRamqLien": "Voir les services couverts par la RAMQ",
     "couverturePrivees": "Assurances privées : acceptées.",
     "couverturePaiement": "Paiement : comptant, débit ou carte de crédit.",
-    "couvertureFinancement": "Financement : offert par des tiers : Accord D, Flexiti et autres. Nous pouvons vous orienter vers ces ressources.",
+    "couvertureFinancement": "Financement : offert par des organismes de financement indépendants du studio. Nous pouvons vous orienter vers ces ressources.",
     "couvertureNote": "Avant tout traitement, vous recevez une estimation écrite des coûts.",
     "savoirTitre": "Bon à savoir",
     "savoir": [
@@ -1153,12 +1182,14 @@
         "num": "06",
         "texte": "Plan de traitement et de prévention"
       }
-    ]
+    ],
+    "offresTitre": "La consultation gratuite et la première visite"
   },
   "liensExternes": {
     "rcsd": "https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html",
     "ramq": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie/soins-dentaires",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto%2C+728+rue+Fleury+Est%2C+Montr%C3%A9al+QC+H2C+1P1"
+    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto%2C+728+rue+Fleury+Est%2C+Montr%C3%A9al+QC+H2C+1P1",
+    "instagram": "https://www.instagram.com/de.facto.studio/"
   },
   "servicesPage": {
     "metaTitre": "Services dentaires à Ahuntsic | Studio Dentaire [de facto]",
@@ -1226,27 +1257,27 @@
         "alt": "Le bureau de consultation",
         "soins": [
           {
-            "nom": "Examen complet",
+            "nom": "Service d'examen complet",
             "desc": "Un bilan d'environ une heure et un rapport bucco-dentaire écrit.",
             "slug": "examen-complet"
           },
           {
-            "nom": "Consultation ciblée",
+            "nom": "Service de consultation ciblée",
             "desc": "30 minutes pour un aspect spécifique : prothèse, esthétique ou deuxième avis.",
             "slug": "consultation-ciblee"
           },
           {
-            "nom": "Examen parodontal",
+            "nom": "Service d'examen des gencives",
             "desc": "L'évaluation détaillée des gencives et de l'os qui supporte les dents.",
             "slug": "examen-parodontal"
           },
           {
-            "nom": "Examen orthodontique",
+            "nom": "Service d'évaluation pour aligneurs",
             "desc": "L'évaluation de la position des dents et de l'occlusion.",
             "slug": "examen-orthodontique"
           },
           {
-            "nom": "Examen prosthodontique",
+            "nom": "Service d'examen pour couronnes et prothèses",
             "desc": "L'évaluation des couronnes, ponts et prothèses, ou des dents à remplacer.",
             "slug": "examen-prosthodontique"
           }
@@ -1258,22 +1289,22 @@
         "intro": "Soigner la carie, l'infection et les maladies des gencives.",
         "soins": [
           {
-            "nom": "Traitement des gencives",
+            "nom": "Service de traitement des gencives",
             "desc": "Détartrage en profondeur et surfaçage pour contrôler une maladie des gencives.",
             "slug": "traitement-des-gencives"
           },
           {
-            "nom": "Traitement de canal",
+            "nom": "Service de traitement de canal",
             "desc": "Soigner une dent infectée pour la conserver.",
             "slug": "traitement-de-canal"
           },
           {
-            "nom": "Extraction",
+            "nom": "Service d'extraction",
             "desc": "Quand une dent ne peut pas être conservée, y compris les dents de sagesse.",
             "slug": "extraction"
           },
           {
-            "nom": "Obturations",
+            "nom": "Service d'obturations",
             "desc": "Contrôler les caries actives avant d'aller plus loin.",
             "slug": "obturations"
           }
@@ -1282,27 +1313,27 @@
       {
         "num": "03",
         "titre": "Couronnes, ponts et prothèses",
-        "intro": "Protéger une dent fragile ou remplacer des dents, avec des pièces fabriquées à notre atelier.",
+        "intro": "Protéger une dent fragile ou remplacer des dents, avec des pièces fabriquées à notre laboratoire dentaire intégré.",
         "image": "/v2/atelier.webp",
-        "alt": "Le poste de travail de l'atelier",
+        "alt": "Le poste de travail du laboratoire dentaire intégré",
         "soins": [
           {
-            "nom": "Restauration indirecte : incrustation, couronne, pont",
-            "desc": "Fabriquée à l'atelier pour protéger une dent fragile ou remplacer une dent absente.",
+            "nom": "Service de restauration indirecte : incrustation, couronne, pont",
+            "desc": "Fabriquée au laboratoire dentaire intégré pour protéger une dent fragile ou remplacer une dent absente.",
             "slug": "incrustation-couronne-pont"
           },
           {
-            "nom": "Prothèses amovibles complètes et partielles",
+            "nom": "Service de prothèses amovibles complètes et partielles",
             "desc": "Remplacer des dents avec un appareil amovible.",
             "slug": "protheses-completes-partielles"
           },
           {
-            "nom": "Implant unitaire",
+            "nom": "Service d'implant unitaire",
             "desc": "Remplacer une dent. Un collègue fait la pose chirurgicale ; nous faisons la couronne et le suivi.",
             "slug": "implant-unitaire"
           },
           {
-            "nom": "Prothèses sur implants",
+            "nom": "Service de prothèses sur implants",
             "desc": "Stabiliser un dentier ou remplacer des dents sur implants.",
             "slug": "protheses-sur-implants"
           }
@@ -1322,23 +1353,23 @@
         ],
         "soins": [
           {
-            "nom": "Nettoyage et examen de rappel",
+            "nom": "Service de nettoyage et examen de rappel",
             "desc": "Détartrage, polissage et examen, à un intervalle adapté à votre risque.",
             "slug": "nettoyage-examen-rappel"
           },
           {
-            "nom": "Gouttière de fluor",
-            "desc": "Appliquer le fluor à la maison pour renforcer l'émail, si votre risque de carie le justifie. Fabriquée à l'atelier.",
+            "nom": "Service de gouttière de fluor",
+            "desc": "Appliquer le fluor à la maison pour renforcer l'émail, si votre risque de carie le justifie. Fabriquée au laboratoire dentaire intégré.",
             "slug": "gouttiere-de-fluor"
           },
           {
-            "nom": "Protecteur buccal sur mesure",
-            "desc": "Selon votre sport, votre métier ou votre hobby. Fait sur mesure à l'atelier.",
+            "nom": "Service de protecteur buccal sur mesure",
+            "desc": "Selon votre sport, votre métier ou votre hobby. Fait sur mesure au laboratoire dentaire intégré.",
             "slug": "protecteur-buccal"
           },
           {
-            "nom": "Plaque occlusale",
-            "desc": "Protéger les dents si vous grincez ou serrez les dents. Fabriquée à l'atelier.",
+            "nom": "Service de plaque occlusale",
+            "desc": "Protéger les dents si vous grincez ou serrez les dents. Fabriquée au laboratoire dentaire intégré.",
             "slug": "plaque-occlusale"
           }
         ]
@@ -1349,17 +1380,17 @@
         "intro": "Changer la teinte, la forme ou la position des dents, une fois la bouche saine.",
         "soins": [
           {
-            "nom": "Aligneurs transparents",
+            "nom": "Service d'aligneurs transparents",
             "desc": "Redresser les dents avec des gouttières, pour les cas mineurs.",
             "slug": "aligneurs-transparents"
           },
           {
-            "nom": "Facettes et autres traitements esthétiques",
+            "nom": "Service de facettes et autres traitements esthétiques",
             "desc": "Changer la forme ou la teinte des dents avant.",
             "slug": "facettes"
           },
           {
-            "nom": "Blanchiment",
+            "nom": "Service de blanchiment",
             "desc": "Éclaircir la teinte des dents, de façon encadrée.",
             "slug": "blanchiment"
           }
@@ -1381,7 +1412,7 @@
     "apres": "Après le traitement",
     "faq": "Questions fréquentes",
     "servicesLies": "Services liés",
-    "lienAtelier": "L'atelier →",
+    "lienAtelier": "Le laboratoire dentaire intégré →",
     "avis": "L'information de cette page est générale. Seul un examen permet de savoir ce qui convient à votre situation.",
     "encadreSurtitre": "[ Studio Dentaire [de facto] ]",
     "encadreTitre": "Un examen d'abord",
@@ -1389,10 +1420,10 @@
   },
   "apropos": {
     "metaTitre": "À propos — Studio Dentaire [de facto]",
-    "metaDescription": "Studio dentaire indépendant sur la rue Fleury Est, dans Ahuntsic. Dr Bader Ramdani, dentiste généraliste, et un atelier de prothèses sur place.",
+    "metaDescription": "Studio dentaire indépendant sur la rue Fleury Est, dans Ahuntsic. Dr Bader Ramdani, dentiste généraliste, et un laboratoire dentaire intégré.",
     "surtitre": "[ À propos ]",
     "titre": "À propos du Studio Dentaire [de facto]",
-    "intro": "Le Studio Dentaire [de facto] est un studio indépendant, sur la rue Fleury Est, dans Ahuntsic. Nous ne faisons partie d'aucune chaîne. Nous avons conçu le lieu pour prendre le temps : un bureau pour parler, des salles lumineuses pour soigner, un atelier pour fabriquer.",
+    "intro": "Le Studio Dentaire [de facto] est un studio indépendant, sur la rue Fleury Est, dans Ahuntsic. Nous avons conçu le lieu pour prendre le temps : un bureau pour parler, des salles lumineuses pour soigner, un laboratoire dentaire intégré pour fabriquer.",
     "altHero": "La façade du studio au 728, rue Fleury Est",
     "pieces": {
       "titre": "Le studio, pièce par pièce",
@@ -1441,16 +1472,16 @@
         },
         {
           "num": "08",
-          "nom": "L'atelier.",
+          "nom": "Le laboratoire dentaire intégré.",
           "texte": "Où on les fabrique.",
-          "alt": "Le poste de travail de l'atelier, avec articulateur"
+          "alt": "Le poste de travail du laboratoire dentaire intégré, avec articulateur"
         }
       ]
     },
     "blocs": [
       {
         "titre": "Le dentiste",
-        "texte": "Dr Bader Ramdani, dentiste généraliste, né à Montréal. Diplômé en médecine dentaire de l'Université Laval, à Québec, en 2021, il est membre de l'Ordre des dentistes du Québec. Il fonde le Studio [de facto] à Ahuntsic, avec un atelier de prothèses sur place, pour se donner le temps d'examiner, d'expliquer et de soigner. Il reçoit ses patients en français et en anglais."
+        "texte": "Dr Bader Ramdani, dentiste généraliste, né à Montréal. Diplômé en médecine dentaire de l'Université Laval, à Québec, en 2021, il est membre de l'Ordre des dentistes du Québec. Il fonde le Studio [de facto] à Ahuntsic, avec un laboratoire dentaire intégré, pour se donner le temps d'examiner, d'expliquer et de soigner. Il reçoit ses patients en français, en anglais et en arabe."
       },
       {
         "titre": "L'équipe du studio",
@@ -1555,9 +1586,9 @@
     "ctaTitre": "Commencez par le stade 0."
   },
   "atelier": {
-    "metaTitre": "Atelier — une technologue dentaire au sein même du studio",
+    "metaTitre": "Laboratoire dentaire intégré — une technologue dentaire au sein même du studio",
     "metaDescription": "Couronnes, prothèses et gouttières conçues et fabriquées sur place, à Ahuntsic. Essais et ajustements au studio.",
-    "surtitre": "[ Atelier ]",
+    "surtitre": "[ Laboratoire dentaire intégré ]",
     "titre": "Une technologue dentaire au sein même du studio",
     "intro": "Couronnes, prothèses et gouttières, conçues et fabriquées sur place. Essais et ajustements au studio, sans passer par un laboratoire extérieur.",
     "legendeHero": "La salle de conception numérique (CAD-CAM)",
@@ -1668,8 +1699,8 @@
       }
     ],
     "equipementNote": "À l'externe : numérisation des empreintes conventionnelles et squelettes de métal.",
-    "equipeTitre": "L'équipe de l'atelier",
-    "equipeTexte": "L'atelier se compose du Dr Ramdani, dentiste généraliste et fondateur du studio [de facto], et d'une technologue dentaire, Amira Thameur, diplômée depuis 2022 et membre de l'Ordre des technologues en prothèses et appareils dentaires du Québec. Le Dr Ramdani planifie et supervise chaque pièce ; Amira Thameur la fabrique et la finit à la main. La finition à la main est ce qui distingue une pièce correcte d'une pièce qu'on oublie de remarquer : c'est le dernier dixième de millimètre, et aucune machine ne le fait à votre place.",
+    "equipeTitre": "L'équipe du laboratoire dentaire intégré",
+    "equipeTexte": "Le laboratoire dentaire intégré se compose du Dr Ramdani, dentiste généraliste et fondateur du studio [de facto], et d'une technologue dentaire, Amira Thameur, diplômée depuis 2022 et membre de l'Ordre des technologues en prothèses et appareils dentaires du Québec. Le Dr Ramdani planifie et supervise chaque pièce ; Amira Thameur la fabrique et la finit à la main. La finition à la main est ce qui distingue une pièce correcte d'une pièce qu'on oublie de remarquer : c'est le dernier dixième de millimètre, et aucune machine ne le fait à votre place.",
     "photos": [
       {
         "num": "01",
@@ -1687,7 +1718,7 @@
     "ctaTitre": "Une couronne ou une prothèse à faire ? Commencez par un examen.",
     "changeIntro": "Dans la plupart des cabinets, l'empreinte part chez un laboratoire qui ne verra jamais votre bouche. Ici, la personne qui fabrique votre pièce travaille à quelques mètres de la salle de soins.",
     "fabriqueIntro": "La liste est volontairement précise : vous pouvez ainsi savoir, avant de commencer, ce qui se fait ici et ce qui part à l'externe.",
-    "photosIntro": "L'atelier occupe trois postes, à la suite les uns des autres."
+    "photosIntro": "Le laboratoire dentaire intégré occupe trois postes, à la suite les uns des autres."
   },
   "contactPage": {
     "metaTitre": "Contact — nous joindre et venir au studio",
@@ -1714,20 +1745,12 @@
     "heuresTitre": "Heures",
     "heures": [
       {
-        "jour": "Lundi",
-        "valeur": "10 h à 18 h"
+        "jour": "Lundi au jeudi",
+        "valeur": "12 h à 20 h"
       },
       {
-        "jour": "Mardi",
-        "valeur": "10 h à 18 h"
-      },
-      {
-        "jour": "Mercredi",
-        "valeur": "15 h à 20 h"
-      },
-      {
-        "jour": "Jeudi au dimanche",
-        "valeur": "Fermé"
+        "jour": "Samedi",
+        "valeur": "10 h à 14 h"
       }
     ],
     "heuresNote": "Fermé les jours fériés.",
@@ -1814,7 +1837,7 @@
           },
           {
             "q": "Êtes-vous ouverts le soir ou la fin de semaine ?",
-            "r": "Pour l'instant, le mercredi jusqu'à 20 h ; le studio est fermé du jeudi au dimanche. Le Dr Ramdani prévoit d'ouvrir le studio à temps plein : de nouvelles plages horaires sont à venir."
+            "r": "Oui : du lundi au jeudi jusqu'à 20 h, et le samedi de 10 h à 14 h."
           },
           {
             "q": "Comment annuler ou déplacer un rendez-vous ?",
@@ -1868,7 +1891,7 @@
           },
           {
             "q": "Recevez-vous les urgences ?",
-            "r": "Oui, le jour même si possible, pendant nos heures. Appelez d'abord ; ne vous présentez pas sans confirmation. {lien}.",
+            "r": "Oui, le jour même selon les disponibilités, pendant nos heures. Appelez d'abord ; ne vous présentez pas sans confirmation. {lien}.",
             "lien": {
               "texte": "Urgence dentaire",
               "vers": "urgence"
@@ -1896,21 +1919,19 @@
       "texte": "Chaque traitement commence par un examen et une explication claire. Vous décidez ensuite.",
       "adresse": "728, rue Fleury Est, Montréal",
       "heures": [
-        "Lundi 10 h à 18 h",
-        "Mardi 10 h à 18 h",
-        "Mercredi 15 h à 20 h",
-        "Jeudi et vendredi : bientôt disponible"
+        "Lundi au jeudi : 12 h à 20 h",
+        "Samedi : 10 h à 14 h"
       ]
     }
   },
   "rdv": {
     "metaTitre": "Prendre rendez-vous — Studio Dentaire [de facto]",
-    "metaDescription": "Réservez une plage en ligne, ou laissez vos coordonnées et le studio vous rappelle. Confirmation dans les 24 heures.",
+    "metaDescription": "Réservez une plage en ligne, ou laissez vos coordonnées : le studio vous rappelle dans l'heure, pendant ses heures d'ouverture.",
     "surtitre": "[ Rendez-vous ]",
-    "titre": "Demander un rendez-vous au Studio [de facto]",
-    "introAvant": "Choisissez une plage libre et laissez vos coordonnées : votre demande arrive au studio, qui vous rappelle pour confirmer, dans les 24 heures. Vous préférez parler à quelqu'un tout de suite ? Appelez le ",
+    "titre": "Prendre rendez-vous au Studio [de facto]",
+    "introAvant": "Choisissez une plage libre et laissez vos coordonnées : votre demande arrive au studio, qui vous rappelle dans l'heure pour confirmer, pendant ses heures d'ouverture. Vous préférez parler à quelqu'un tout de suite ? Appelez le ",
     "introApres": ".",
-    "horaireTitre": "Demander un rendez-vous",
+    "horaireTitre": "Prendre rendez-vous",
     "horaireTexte": "Deux étapes : vos réponses, puis le choix d'une plage. Le studio confirme l'heure exacte en vous rappelant.",
     "rappelTitre": "Vous préférez qu'on vous rappelle ?",
     "rappelTexte": "Laissez vos coordonnées et vos préférences. Le studio vous rappelle pendant ses heures d'ouverture pour fixer l'heure.",
@@ -1925,7 +1946,7 @@
     "oui": "Oui",
     "non": "Non",
     "couvertures": [
-      "RCSD",
+      "RCSD (Régime canadien de soins dentaires)",
       "RAMQ",
       "Assurance privée",
       "Aucune",
@@ -1933,10 +1954,10 @@
     ],
     "motifs": [
       "Examen complet (nouveau patient)",
-      "Examen complet et nettoyage",
+      "Examen complet et nettoyage (nouveau patient)",
       "Urgence dentaire",
-      "Consultation ciblée",
-      "Nettoyage",
+      "Consultation gratuite (prothèse, aligneurs, esthétique)",
+      "Nettoyage (patient du studio)",
       "Prothèse",
       "Réparer une dent",
       "Autre"
@@ -1945,13 +1966,14 @@
       "Peu importe",
       "Lundi",
       "Mardi",
-      "Mercredi"
+      "Mercredi",
+      "Jeudi",
+      "Samedi"
     ],
     "moments": [
       "Peu importe",
-      "Matin",
-      "Après-midi",
-      "Soir (mercredi seulement)"
+      "Avant 17 h",
+      "Après 17 h (lundi au jeudi)"
     ],
     "noteFormulaire": "Ne décrivez pas votre état de santé ici ; nous en parlerons lors de l'appel. Les renseignements transmis servent uniquement à traiter votre demande.",
     "noteFormulaireLien": "Politique de confidentialité",
@@ -1983,29 +2005,27 @@
         "enLigne": "Oui"
       },
       {
-        "motif": "Consultation ciblée (prothèse, esthétique, deuxième avis)",
+        "motif": "Consultation gratuite (prothèse, aligneurs, esthétique)",
         "duree": "30 min",
         "enLigne": "Oui"
       },
       {
         "motif": "Urgence",
         "duree": "30 min",
-        "enLigne": "Oui"
+        "enLigne": "Oui, mais appeler est plus rapide"
       },
       {
         "motif": "Réparer une dent ou une prothèse",
-        "duree": "Selon le cas",
+        "duree": "45 min",
         "enLigne": "Oui"
       }
     ],
-    "dureesNoteAvant": "Toute plage demandée en ligne est confirmée par le studio dans les 24 heures. Pour annuler ou déplacer : ",
+    "dureesNoteAvant": "Toute plage demandée en ligne est confirmée par un appel du studio, dans l'heure pendant nos heures d'ouverture. Pour annuler ou déplacer : ",
     "dureesNoteApres": ".",
     "adresse": "728, rue Fleury Est, Montréal · 1er étage",
     "heures": [
-      "Lundi 10 h à 18 h",
-      "Mardi 10 h à 18 h",
-      "Mercredi 15 h à 20 h",
-      "Jeudi et vendredi : bientôt disponible"
+      "Lundi au jeudi : 12 h à 20 h",
+      "Samedi : 10 h à 14 h"
     ],
     "avisTitre": "Une demande, pas encore un rendez-vous",
     "avisTexte": "La plage que vous choisissez est transmise au studio, qui vous rappelle pour confirmer. C'est pendant cet appel qu'on valide le motif, la durée et votre couverture.",
@@ -2022,45 +2042,44 @@
     "aucunePlage": "Aucune plage libre pour ce motif dans les prochaines semaines. Appelez le 514 863-7805 : on trouvera une solution.",
     "erreurPlages": "Impossible d'afficher les plages pour l'instant. Appelez le 514 863-7805.",
     "recapTitre": "Votre demande",
-    "recapNote": "Le studio vous rappelle dans les 24 heures pour confirmer. La plage n'est pas réservée tant que cet appel n'a pas eu lieu.",
-    "plusDeDates": "Voir d’autres dates"
+    "recapNote": "Le studio vous rappelle dans l'heure, pendant ses heures d'ouverture, pour confirmer. La plage n'est pas réservée tant que cet appel n'a pas eu lieu.",
+    "plusDeDates": "Voir d’autres dates",
+    "urgenceAvis": "Pour une urgence, le plus rapide est d'appeler le 514 863-7805. Une demande d'urgence envoyée en ligne est rappelée en moins d'une heure, pendant nos heures d'ouverture.",
+    "consentement": "J'autorise le Studio Dentaire [de facto] à me joindre au sujet de ma demande, et j'ai pris connaissance de la politique de confidentialité."
   },
   "nouveauPatient": {
     "metaTitre": "Dentiste à Ahuntsic qui accepte les nouveaux patients",
-    "metaDescription": "Examen complet d'environ une heure, rapport écrit et explication claire de vos options. Offre d'ouverture pour les nouveaux patients adultes.",
+    "metaDescription": "Première visite complète à 301 $ : examen, nettoyage, 30 minutes au bureau et rapport écrit illustré. Le Studio Dentaire [de facto], à Ahuntsic, accepte les nouveaux patients.",
     "titre": "Dentiste à Ahuntsic qui accepte les nouveaux patients",
-    "intro": "Un examen complet d'environ une heure, un rapport écrit et une explication claire de vos options. Vous décidez de la suite.",
+    "intro": "Une première visite complète d'environ 1 h 30 : examen, nettoyage, puis 30 minutes au bureau pour tout regarder ensemble. Vous décidez de la suite.",
     "atouts": [
-      "Examen d'environ une heure",
-      "Rapport écrit remis",
-      "Atelier dans le studio"
+      "Visite d'environ 1 h 30",
+      "Rapport écrit et illustré",
+      "Laboratoire dentaire intégré"
     ],
     "ctaPrincipal": "Voir les plages libres",
-    "offreTitre": "Offre d'ouverture pour les nouveaux patients adultes",
-    "prixRegulierEtiquette": "Prix régulier",
-    "prixRegulier": "513 $",
-    "prixOuvertureEtiquette": "Prix d'ouverture",
-    "prixOuverture": "289 $",
-    "offreCondition": "Pour les 100 premiers adultes, jusqu'au 1er janvier 2027.",
+    "offreTitre": "La première visite complète, au prix de la maison",
+    "prixRegulierEtiquette": "Première visite complète",
+    "prixRegulier": "301 $",
+    "prixOuvertureEtiquette": "Avec radiographie panoramique",
+    "prixOuverture": "395 $",
+    "offreCondition": "Pour les nouveaux patients. La panoramique s'ajoute seulement si elle est indiquée.",
     "comprendTitre": "Comprend",
     "comprend": [
-      "Examen complet (197 $)",
-      "Radiographie panoramique (110 $)",
-      "Polissage (81 $)",
-      "Détartrage de 30 minutes (125 $)",
-      "Rapport écrit"
+      "Examen complet, radiographies et photos",
+      "Détartrage et polissage",
+      "30 minutes au bureau, vos images à l'écran",
+      "Un rapport écrit et illustré, à garder"
     ],
-    "comprendNote": "En deux visites. Les radiographies intrabuccales sont comprises dans le prix de l'examen complet.",
-    "comprendPlus": "Offert en plus : l'examen complet des gencives et, au besoin, des couronnes, ponts ou prothèses (prix régulier de 148 $ chacun).",
+    "comprendNote": "En une visite d'environ 1 h 30.",
+    "comprendPlus": "Une consultation gratuite de 30 minutes est aussi offerte pour une prothèse, des aligneurs transparents ou l'esthétique.",
     "comprendPasTitre": "Ne comprend pas",
-    "comprendPas": "Le détartrage au-delà de 30 minutes et les traitements recommandés après le bilan.",
+    "comprendPas": "Les traitements recommandés après la visite : vous recevez une estimation écrite avant de commencer. L'examen d'urgence reste au tarif habituel.",
     "pratiqueTitre": "Infos pratiques",
     "adresse": "728, rue Fleury Est, Montréal",
     "heures": [
-      "Lundi 10 h à 18 h",
-      "Mardi 10 h à 18 h",
-      "Mercredi 15 h à 20 h",
-      "Jeudi et vendredi : bientôt disponible"
+      "Lundi au jeudi : 12 h à 20 h",
+      "Samedi : 10 h à 14 h"
     ],
     "couvertures": "RCSD, RAMQ et assurances privées acceptés",
     "faqTitre": "Questions fréquentes",
@@ -2081,5 +2100,195 @@
     "piedConfidentialite": "Confidentialité",
     "piedConditions": "Conditions d'utilisation",
     "piedAccessibilite": "Accessibilité"
+  },
+  "offres": {
+    "surtitre": "[ Prix de la maison ]",
+    "titre": "La première visite complète : 301 $",
+    "intro": "Environ 1 h 30, pour les nouveaux patients. On examine, on nettoie, puis on s'assoit au bureau pour tout regarder ensemble.",
+    "comprendTitre": "Comprend",
+    "comprend": [
+      "Examen complet, radiographies et photos",
+      "Détartrage et polissage",
+      "30 minutes au bureau, vos images à l'écran",
+      "Un rapport écrit et illustré, à garder"
+    ],
+    "panoramique": "395 $ si une radiographie panoramique est indiquée.",
+    "note": "Les traitements recommandés après la visite ne sont pas inclus : vous recevez une estimation écrite avant de commencer. L'examen d'urgence reste au tarif habituel.",
+    "consultTitre": "Consultation gratuite de 30 minutes",
+    "consultTexte": "Pour une prothèse, des aligneurs transparents ou une retouche esthétique : le Dr Bader Ramdani, dentiste généraliste, regarde, puis vous explique les options et les coûts.",
+    "consultInclus": "Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus.",
+    "consultLien": "En savoir plus",
+    "visiteLien": "Voir la première visite"
+  },
+  "consultations": {
+    "metaTitre": "Consultation gratuite à Ahuntsic : prothèse, aligneurs, esthétique | Studio Dentaire [de facto]",
+    "metaDescription": "Consultation gratuite de 30 minutes au Studio Dentaire [de facto], à Ahuntsic : prothèse, aligneurs transparents ou esthétique. Une radiographie incluse si utile. RCSD accepté.",
+    "surtitre": "[ Consultation gratuite ]",
+    "titre": "Consultation gratuite : prothèse, aligneurs, esthétique",
+    "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Une radiographie est incluse si elle est utile à votre cas.",
+    "alt": "Le bureau du studio, où l'on regarde les images ensemble",
+    "cta": "Réserver ma consultation",
+    "projetsTitre": "Pour quel projet ?",
+    "projets": [
+      {
+        "num": "Prothèse",
+        "titre": "Une prothèse à faire ou à refaire.",
+        "intro": "Il vous manque des dents, ou votre prothèse bouge, blesse ou a vieilli.",
+        "points": [
+          "Prothèse complète ou partielle",
+          "Couronne ou pont",
+          "Prothèse sur implants (la pose de l'implant est faite par un collègue)"
+        ]
+      },
+      {
+        "num": "Aligneurs transparents",
+        "titre": "Des dents à réaligner.",
+        "intro": "Des dents qui se chevauchent ou un espace qui vous dérange.",
+        "points": [
+          "Évaluation de votre cas",
+          "Durée et coûts estimés",
+          "Référence à un orthodontiste si votre cas le demande"
+        ]
+      },
+      {
+        "num": "Esthétique",
+        "titre": "Une couleur ou une forme à revoir.",
+        "intro": "Des dents ternies, une petite cassure, une forme qui vous gêne.",
+        "points": [
+          "Blanchiment",
+          "Facettes",
+          "Retouches de forme"
+        ]
+      }
+    ],
+    "etapesTitre": "Comment ça se passe",
+    "etapes": [
+      {
+        "num": "1",
+        "titre": "Vous nous racontez.",
+        "intro": "Ce qui vous dérange, ce que vous souhaitez."
+      },
+      {
+        "num": "2",
+        "titre": "On regarde.",
+        "intro": "Un examen ciblé, des photos, et une radiographie si elle est utile à votre cas."
+      },
+      {
+        "num": "3",
+        "titre": "On vous explique.",
+        "intro": "Les options, ce que chacune demande et ce qu'elle coûte. Vous décidez ensuite, sans engagement."
+      }
+    ],
+    "offresTitre": "Nos deux façons de commencer",
+    "savoirTitre": "Bon à savoir",
+    "savoir": [
+      {
+        "titre": "Ce qui est inclus",
+        "texte": "30 minutes avec le dentiste, un examen ciblé, des photos, et une radiographie si elle est utile à votre cas."
+      },
+      {
+        "titre": "Ce qui ne l'est pas",
+        "texte": "Les traitements. Si vous décidez d'aller de l'avant, vous recevez une estimation écrite avant de commencer."
+      },
+      {
+        "titre": "Couverture",
+        "texte": "RCSD, RAMQ et assurances privées acceptés. Apportez votre carte."
+      },
+      {
+        "titre": "Une douleur ou une urgence ?",
+        "texte": "La consultation gratuite n'est pas faite pour les urgences. L'examen d'urgence est au tarif habituel : appelez le 514 863-7805."
+      }
+    ],
+    "bandeTitre": "Réservez votre consultation gratuite."
+  },
+  "couronnes": {
+    "metaTitre": "Couronnes, ponts et prothèses à Ahuntsic, laboratoire sur place | Studio Dentaire [de facto]",
+    "metaDescription": "Couronnes, ponts et prothèses conçus et fabriqués dans le laboratoire du Studio Dentaire [de facto], à Ahuntsic. Consultation gratuite de 30 minutes. RCSD accepté.",
+    "surtitre": "[ Couronnes, ponts et prothèses ]",
+    "titre": "Service de couronnes, de ponts et de prothèses à Ahuntsic",
+    "intro": "Les pièces sont conçues et fabriquées dans le laboratoire du studio. Le Dr Bader Ramdani, dentiste généraliste, suit chaque étape, de l'examen à la pose.",
+    "alt": "Le poste de travail du laboratoire du studio",
+    "cta": "Réserver une consultation gratuite",
+    "soinsTitre": "Ce que nous faisons",
+    "soins": [
+      {
+        "num": "Couronnes et ponts",
+        "titre": "Protéger une dent ou en remplacer une.",
+        "intro": "Une couronne recouvre une dent fragilisée ; un pont remplace une dent absente en s'appuyant sur ses voisines."
+      },
+      {
+        "num": "Prothèses complètes et partielles",
+        "titre": "Remplacer plusieurs dents.",
+        "intro": "Une prothèse amovible, complète ou partielle, conçue pour votre bouche et ajustée au studio."
+      },
+      {
+        "num": "Prothèses sur implants",
+        "titre": "Stabiliser une prothèse.",
+        "intro": "La pose de l'implant est faite par un collègue à qui nous vous référons ; nous faisons la prothèse et le suivi."
+      }
+    ],
+    "liensTitre": "Voir les services :",
+    "liens": [
+      {
+        "nom": "Service de couronnes et de ponts",
+        "slug": "incrustation-couronne-pont"
+      },
+      {
+        "nom": "Service de prothèses complètes et partielles",
+        "slug": "protheses-completes-partielles"
+      },
+      {
+        "nom": "Service de prothèses sur implants",
+        "slug": "protheses-sur-implants"
+      }
+    ],
+    "etapesTitre": "Comment ça se passe",
+    "etapes": [
+      {
+        "num": "1",
+        "titre": "La consultation.",
+        "intro": "30 minutes, gratuite : on regarde et on vous explique les options."
+      },
+      {
+        "num": "2",
+        "titre": "L'examen et le plan.",
+        "intro": "Vous recevez une estimation écrite avant de commencer."
+      },
+      {
+        "num": "3",
+        "titre": "La numérisation.",
+        "intro": "Une empreinte numérique, puis la conception de la pièce à l'écran."
+      },
+      {
+        "num": "4",
+        "titre": "La fabrication.",
+        "intro": "Dans le laboratoire du studio."
+      },
+      {
+        "num": "5",
+        "titre": "La pose.",
+        "intro": "Les ajustements et les retouches se font au studio."
+      },
+      {
+        "num": "6",
+        "titre": "Le suivi.",
+        "intro": "Un appel après le traitement, puis vos rendez-vous de contrôle."
+      }
+    ],
+    "labTitre": "Pourquoi un laboratoire au studio",
+    "labTexte": "Le dentiste voit la pièce se faire et l'ajuste lui-même. Quand une retouche est nécessaire, elle se fait sur place.",
+    "labLien": "Visiter le laboratoire dentaire intégré →",
+    "offresTitre": "Pour commencer",
+    "couvertureTitre": "Couverture",
+    "couvertureTexte": "RCSD, RAMQ et assurances privées acceptés. Avant tout traitement, vous recevez une estimation écrite des coûts.",
+    "bandeTitre": "Parlons de votre projet."
+  },
+  "mesure": {
+    "titre": "Mesure d'audience",
+    "texte": "Avec votre accord, nous utilisons Google Analytics pour compter les visites et savoir quelles pages aident nos patients. Aucun renseignement de santé n'est transmis. Sans votre accord, rien n'est mesuré.",
+    "accepter": "Accepter",
+    "refuser": "Refuser",
+    "lien": "Politique de confidentialité",
+    "gerer": "Témoins de mesure"
   }
 }

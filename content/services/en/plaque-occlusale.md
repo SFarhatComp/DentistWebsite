@@ -1,10 +1,10 @@
 ---
 slug: plaque-occlusale
-title: Occlusal splint
-shortDescription: Protecting the teeth if you grind or clench. Made in the workshop.
+title: 'Occlusal splint service'
+shortDescription: Protecting the teeth if you grind or clench. Made in the integrated dental laboratory.
 surtitre: '[ Prevention and follow-up ]'
 intro: >-
-  A splint custom-made in the workshop, to protect the teeth when you clench or
+  A splint custom-made in the integrated dental laboratory, to protect the teeth when you clench or
   grind, by day or by night.
 whenToConsult:
   - You wake with a tense or sore jaw.
@@ -17,7 +17,7 @@ bonASavoir: >-
 treatmentSteps:
   - 'Examination of the wear, the bite and the jaw joints.'
   - Digital impression and recording of the bite.
-  - Fabrication of the splint in the workshop.
+  - Fabrication of the splint in the integrated dental laboratory.
   - 'Try-in and adjustment of the contacts, so the bite is balanced.'
   - 'A check after a few weeks, then at the regular follow-up.'
 faq:

@@ -71,15 +71,17 @@
 # Toutes pointent vers une page qui existe : les anciennes regles menaient a
 # /laboratoire, supprimee par la refonte, donc a une 404 apres redirection.
 
-# L'atelier a remplace la page laboratoire et ses sous-pages B2B.
+# La page du laboratoire dentaire integre s'appelait « atelier » : l'ancienne
+# adresse mene a la nouvelle. Les anciennes sous-pages B2B du laboratoire
+# menent a la page principale.
 [[redirects]]
-  from = "/:lang/laboratoire"
-  to = "/:lang/atelier"
+  from = "/:lang/atelier"
+  to = "/:lang/laboratoire"
   status = 301
 
 [[redirects]]
-  from = "/:lang/laboratoire/*"
-  to = "/:lang/atelier"
+  from = "/:lang/laboratoire/:page"
+  to = "/:lang/laboratoire"
   status = 301
 
 # Les soins sont devenus les services.

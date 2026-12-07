@@ -1,6 +1,6 @@
 ---
 slug: implant-unitaire
-title: Single implant
+title: 'Single implant service'
 shortDescription: >-
   Replacing one tooth. A colleague places it surgically; we make the crown and
   follow up.
@@ -12,7 +12,7 @@ whenToConsult:
 treatmentSteps:
   - Consultation and assessment (3D imaging as needed)
   - Digital planning of implant positioning
-  - Surgical placement (by us or a referred specialist)
+  - Surgical placement, by a colleague we refer you to
   - Healing period (3 to 6 months)
   - 'Final restoration (crown, bridge, or prosthesis)'
 options:

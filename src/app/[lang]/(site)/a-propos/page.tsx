@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { avecLogo } from "@/components/v2/logo"
 import { HeroPage } from "@/components/v2/hero-page"
 import { BandeCta } from "@/components/v2/bande-cta"
 import { PiecesSection } from "@/components/v2/pieces-section"
@@ -43,19 +44,20 @@ export default async function AProposPage(props: { params: Promise<{ lang: strin
 
       <section className="bg-background">
         <div className="mx-auto flex max-w-page flex-wrap gap-x-16 gap-y-12 px-[clamp(16px,5vw,56px)] py-24">
-          <div className="flex-[1_1_100%] border-t border-foreground pt-6">
+          {/* Titre à gauche, texte à droite : la ligne entière est occupée. */}
+          <div className="grid flex-[1_1_100%] gap-x-16 gap-y-4 border-t border-foreground pt-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
             <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
               {dentiste.titre}
             </h2>
-            <p className="mt-4 max-w-[68ch] text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-foreground/85">
-              {dentiste.texte}
+            <p className="m-0 text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-foreground/85">
+              {avecLogo(dentiste.texte)}
             </p>
           </div>
 
           {secondaires.map((b) => (
-            <div key={b.titre} className="flex-[1_1_340px] border-t border-foreground/15 pt-6">
+            <div key={b.titre} className="flex-[1_1_280px] border-t border-foreground/15 pt-6">
               <h2 className="m-0 font-display text-[27px] font-semibold leading-[1.2]">{b.titre}</h2>
-              <p className="mt-3 text-foreground/85">{b.texte}</p>
+              <p className="mt-3 text-foreground/85">{avecLogo(b.texte)}</p>
             </div>
           ))}
         </div>
