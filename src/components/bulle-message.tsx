@@ -60,7 +60,7 @@ export function BulleMessage({ lang }: { lang: Locale }) {
   const [consent, setConsent] = useState(false)
   const [invalide, setInvalide] = useState(false)
 
-  if (/\/(contact|merci|rendez-vous|urgence|nouveau-patient)(\/|$)/.test(chemin)) return null
+  if (/\/(contact|merci|rendez-vous|urgence|nouveau-patient|questionnaire)(\/|$)/.test(chemin)) return null
 
   async function envoyer(e: React.FormEvent) {
     e.preventDefault()
