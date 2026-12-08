@@ -276,7 +276,7 @@
     "metaTitle": "Confidentialité et renseignements personnels",
     "metaDescription": "Comment Studio Dentaire [de facto] recueille, utilise et protège vos renseignements personnels et de santé. Politique simple et adaptée au contexte dentaire.",
     "intro": "Les communications électroniques peuvent comporter certains risques. Les informations transmises par formulaire, courriel ou SMS doivent être limitées aux renseignements nécessaires à la demande.",
-    "lastUpdated": "Dernière mise à jour : 6 décembre 2026.",
+    "lastUpdated": "Dernière mise à jour : 8 décembre 2026.",
     "sections": [
       {
         "title": "Renseignements recueillis",
@@ -288,7 +288,7 @@
       },
       {
         "title": "Partage des renseignements",
-        "body": "Vos renseignements ne sont partagés que lorsque cela est nécessaire au soin, à une référence à un autre professionnel, à la collaboration avec le laboratoire, ou lorsque la loi l'exige."
+        "body": "Vos renseignements ne sont partagés que lorsque cela est nécessaire au soin, à une référence à un autre professionnel, à la collaboration avec le laboratoire, ou lorsque la loi l'exige. Ils ne sont jamais vendus. Aucun renseignement de santé n'est transmis à des fins publicitaires, notamment à Meta ou à Google."
       },
       {
         "title": "Sécurité",
@@ -307,12 +307,25 @@
         "body": "Les communications par courriel, SMS ou formulaire web peuvent comporter certains risques inhérents au transit numérique. Les informations transmises doivent être limitées à ce qui est nécessaire à la demande. Pour des renseignements particulièrement sensibles, un échange en personne ou téléphonique peut être préférable."
       },
       {
+        "title": "Messages sur Facebook et Instagram",
+        "body": "Lorsque vous écrivez à Studio Dentaire [de facto] sur Facebook Messenger ou Instagram, votre message, votre nom de profil et l'identifiant que Meta nous transmet sont reçus par l'intermédiaire de Meta, puis copiés dans notre système interne de gestion des demandes, hébergé sur un serveur situé au studio. Ils servent uniquement à vous répondre et à organiser votre rendez-vous. Meta traite aussi ces messages selon sa propre politique de confidentialité. Évitez d'y décrire des détails de santé : pour toute question clinique, appelez-nous ou venez nous voir."
+      },
+      {
+        "title": "Conservation",
+        "body": "Les demandes et messages qui ne mènent pas à un rendez-vous sont conservés au plus 24 mois, puis supprimés. Les renseignements versés au dossier clinique sont conservés pendant la durée prévue par la réglementation professionnelle applicable aux dentistes. Les renseignements sont conservés dans nos systèmes internes et chez des fournisseurs de services tenus à la confidentialité."
+      },
+      {
+        "id": "suppression",
+        "title": "Suppression de vos renseignements",
+        "body": "Vous pouvez demander la suppression des messages et renseignements que vous nous avez transmis, y compris par Facebook ou Instagram. Écrivez à info@studiodefacto.ca ou appelez au 514 863-7805 en indiquant votre nom et le compte utilisé pour nous écrire. Nous confirmons la suppression dans un délai de 30 jours, sauf pour les renseignements que la loi nous oblige à conserver au dossier clinique."
+      },
+      {
         "title": "Témoins de mesure d'audience",
         "body": "Si vous l'acceptez, le site utilise Google Analytics pour mesurer sa fréquentation : pages vues, clics sur le numéro de téléphone et demandes envoyées, de façon agrégée. Aucun renseignement de santé ni contenu de formulaire n'y est transmis. Sans votre accord, aucun témoin de mesure n'est déposé. Vous pouvez changer votre choix en tout temps par le lien « Témoins de mesure » au bas de chaque page."
       },
       {
         "title": "Responsable de la protection des renseignements personnels",
-        "body": "Pour toute question relative à la confidentialité, à l'accès, à la correction de vos renseignements personnels ou à la sécurité des données, vous pouvez contacter le responsable de la protection des renseignements personnels du Studio Dentaire [de facto] par téléphone ou par courriel. Studio Dentaire [de facto] opère dans le cadre des lois applicables au Québec et au Canada, notamment la Loi sur la protection des renseignements personnels dans le secteur privé (Loi 25) et la LPRPDE au niveau fédéral."
+        "body": "Le responsable de la protection des renseignements personnels de Studio Dentaire [de facto] est le Dr Bader Ramdani, dentiste généraliste. Pour toute question relative à la confidentialité, à l'accès, à la correction ou à la suppression de vos renseignements personnels, écrivez à info@studiodefacto.ca ou appelez au 514 863-7805. Studio Dentaire [de facto] opère dans le cadre des lois applicables au Québec et au Canada, notamment la Loi sur la protection des renseignements personnels dans le secteur privé (Loi 25) et la LPRPDE au niveau fédéral."
       }
     ]
   },

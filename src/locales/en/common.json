@@ -276,7 +276,7 @@
     "metaTitle": "Privacy and personal information",
     "metaDescription": "How [de facto] Dental Studio collects, uses and protects your personal and health information. A simple policy adapted to the dental context.",
     "intro": "Electronic communications may involve certain risks. Information transmitted by form, email or SMS should be limited to what is necessary for the request.",
-    "lastUpdated": "Last updated: December 6, 2026.",
+    "lastUpdated": "Last updated: December 8, 2026.",
     "sections": [
       {
         "title": "Information collected",
@@ -288,7 +288,7 @@
       },
       {
         "title": "Sharing of information",
-        "body": "Your information is only shared when necessary for care, for a referral to another professional, for collaboration with the laboratory, or when required by law."
+        "body": "Your information is only shared when necessary for care, for a referral to another professional, for collaboration with the laboratory, or when required by law. It is never sold. No health information is shared for advertising purposes, including with Meta or Google."
       },
       {
         "title": "Security",
@@ -307,12 +307,25 @@
         "body": "Communications by email, SMS or web form may involve risks inherent to digital transit. The information transmitted should be limited to what is necessary for the request. For particularly sensitive information, an in-person or phone exchange may be preferable."
       },
       {
+        "title": "Messages on Facebook and Instagram",
+        "body": "When you write to [de facto] Dental Studio on Facebook Messenger or Instagram, your message, your profile name and the identifier Meta provides are received through Meta, then copied into our internal request management system, hosted on a server located at the studio. They are used only to reply to you and to organize your appointment. Meta also processes these messages under its own privacy policy. Please avoid describing health details there: for any clinical question, call us or visit us."
+      },
+      {
+        "title": "Retention",
+        "body": "Requests and messages that do not lead to an appointment are kept for at most 24 months, then deleted. Information added to the clinical record is kept for the period required by the professional regulations that apply to dentists. Information is kept in our internal systems and with service providers bound by confidentiality."
+      },
+      {
+        "id": "suppression",
+        "title": "Deleting your information",
+        "body": "You can ask us to delete the messages and information you sent us, including through Facebook or Instagram. Write to info@studiodefacto.ca or call 514 863-7805, giving your name and the account you used to write to us. We confirm the deletion within 30 days, except for information the law requires us to keep in the clinical record."
+      },
+      {
         "title": "Audience measurement cookies",
         "body": "If you accept, the site uses Google Analytics to measure its traffic: pages viewed, clicks on the phone number and requests sent, in aggregate. No health information or form content is sent. Without your consent, no measurement cookie is set. You can change your choice at any time through the “Measurement cookies” link at the bottom of every page."
       },
       {
         "title": "Person responsible for the protection of personal information",
-        "body": "For any question regarding privacy, access to or correction of your personal information, or data security, you may contact the [de facto] Dental Studio's person responsible for the protection of personal information by phone or email. [de facto] Dental Studio operates under the laws applicable in Quebec and Canada, in particular the Act respecting the protection of personal information in the private sector (Law 25) and PIPEDA at the federal level."
+        "body": "The person responsible for the protection of personal information at [de facto] Dental Studio is Dr Bader Ramdani, general dentist. For any question about privacy, or about access to, correction or deletion of your personal information, write to info@studiodefacto.ca or call 514 863-7805. [de facto] Dental Studio operates under the laws applicable in Quebec and Canada, in particular the Act respecting the protection of personal information in the private sector (Law 25) and PIPEDA at the federal level."
       }
     ]
   },
