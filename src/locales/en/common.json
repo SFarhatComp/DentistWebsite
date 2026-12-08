@@ -1046,7 +1046,7 @@
           "Clear aligners",
           "Aesthetics"
         ],
-        "note": "Free, with no commitment. One X-ray is included if it is useful for your case. Treatments are not included."
+        "note": "Free, with no commitment. One X-ray is included if it is useful for your case. Treatments are not included. Offer valid until March 7, 2027."
       },
       {
         "num": "About 1 hour",
@@ -2116,7 +2116,7 @@
     "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting. The emergency examination stays at the usual fee.",
     "consultTitre": "Free 30-minute consultation",
     "consultTexte": "For dentures, clear aligners or an aesthetic touch-up: Dr Bader Ramdani, general dentist, takes a look, then explains your options and the costs.",
-    "consultInclus": "One X-ray is included if it is useful for your case. Treatments are not included.",
+    "consultInclus": "One X-ray is included if it is useful for your case. Treatments are not included. Offer valid until March 7, 2027.",
     "consultLien": "Learn more",
     "visiteLien": "See the first visit"
   },
@@ -2125,7 +2125,7 @@
     "metaDescription": "Free 30-minute consultation at Studio Dentaire [de facto] in Ahuntsic: dentures, clear aligners or aesthetics. One X-ray included if useful. CDCP accepted.",
     "surtitre": "[ Free consultation ]",
     "titre": "Free consultation: dentures, aligners, aesthetics",
-    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. One X-ray is included if it is useful for your case.",
+    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. One X-ray is included if it is useful for your case. Offer valid until March 7, 2027.",
     "alt": "The studio office, where we look at the images together",
     "cta": "Book my consultation",
     "projetsTitre": "For which project?",
@@ -2182,6 +2182,10 @@
     "offresTitre": "Two ways to start",
     "savoirTitre": "Good to know",
     "savoir": [
+      {
+        "titre": "Until March 7, 2027",
+        "texte": "The consultation is free when booked and held by March 7, 2027."
+      },
       {
         "titre": "What is included",
         "texte": "30 minutes with the dentist, a focused examination, photos, and an X-ray if it is useful for your case."
