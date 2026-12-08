@@ -42,6 +42,12 @@ export default async function MerciPage(props: { params: Promise<{ lang: string 
           >
             {t("merci.backHome")}
           </Link>
+          <Link
+            href={`/${lang}/questionnaire`}
+            className="inline-flex min-h-12 items-center justify-center rounded-sm px-[26px] text-base font-medium text-white no-underline shadow-[inset_0_0_0_1px_rgba(255,255,255,0.35)] transition-colors hover:bg-white/10"
+          >
+            {t("merci.questionnaire")}
+          </Link>
           <a
             href="tel:+15148637805"
             className="inline-flex min-h-12 items-center justify-center rounded-sm px-[26px] text-base font-medium text-white no-underline shadow-[inset_0_0_0_1px_rgba(255,255,255,0.35)] transition-colors hover:bg-white/10"

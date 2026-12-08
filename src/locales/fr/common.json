@@ -266,7 +266,8 @@
     "label": "Confirmation",
     "title": "Merci, votre demande a été reçue.",
     "body": "Notre équipe prendra contact avec vous afin de confirmer les prochaines étapes. En cas d'urgence médicale, rendez-vous immédiatement à l'urgence de l'hôpital le plus proche.",
-    "backHome": "Retour à l'accueil"
+    "backHome": "Retour à l'accueil",
+    "questionnaire": "Remplir le questionnaire de santé"
   },
   "confidentialite": {
     "label": "Conformité",

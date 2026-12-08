@@ -266,7 +266,8 @@
     "label": "Confirmation",
     "title": "Thank you — your request has been received.",
     "body": "Our team will contact you to confirm the next steps. In case of a medical emergency, go immediately to the emergency department of the nearest hospital.",
-    "backHome": "Back to home"
+    "backHome": "Back to home",
+    "questionnaire": "Fill in the health questionnaire"
   },
   "confidentialite": {
     "label": "Compliance",
