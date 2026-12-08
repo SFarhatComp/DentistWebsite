@@ -1,8 +1,10 @@
 /* --------------------------------------------------------------------------
  * Calcul des plages libres du studio.
  *
- * Heures d'ouverture retenues le 6 décembre 2026 : du lundi au jeudi, 12 h – 20 h,
- * et le samedi, 10 h – 14 h. Vendredi et dimanche : fermé.
+ * Les fenêtres offertes en ligne sont définies dans lib/plages-en-ligne.ts
+ * (ou dans un agenda Google dédié, voir ce fichier). Ici, on les découpe en
+ * créneaux de la durée du motif, puis on retire ce qui chevauche un
+ * rendez-vous déjà inscrit.
  *
  * Tout est calculé en heure de Montréal. L'agenda Google de la direction a UTC
  * comme fuseau par défaut alors que ses événements portent America/Toronto :
@@ -10,18 +12,15 @@
  * heures selon la saison.
  * ----------------------------------------------------------------------- */
 
-export const FUSEAU = "America/Toronto"
+import {
+  DELAI_MINIMAL_HEURES,
+  HORIZON_JOURS,
+  PAS_MINUTES,
+  PLAGES_PAR_JOUR,
+  joursFeries,
+} from "@/lib/plages-en-ligne"
 
-/** Heures d'ouverture par jour de semaine (0 = dimanche). */
-const OUVERTURE: Record<number, { debut: number; fin: number } | null> = {
-  0: null,
-  1: { debut: 12, fin: 20 },
-  2: { debut: 12, fin: 20 },
-  3: { debut: 12, fin: 20 },
-  4: { debut: 12, fin: 20 },
-  5: null,
-  6: { debut: 10, fin: 14 },
-}
+export const FUSEAU = "America/Toronto"
 
 /**
  * Durée d'un rendez-vous, en minutes, selon le motif déclaré.
@@ -42,16 +41,20 @@ export const DUREES: Record<string, number> = {
 }
 
 export interface Plage {
-  /** Début, en ISO 8601 avec décalage. */
+  /** Début, en ISO 8601 (UTC). */
   debut: string
   fin: string
   /** Libellé lisible, déjà en heure de Montréal. */
   libelle: string
 }
 
+export interface Intervalle {
+  start: string
+  end: string
+}
+
 /** Décalage de Montréal par rapport à UTC, en minutes, à une date donnée. */
 function decalageMinutes(d: Date): number {
-  // On lit l'heure locale de Montréal via Intl, puis on mesure l'écart avec UTC.
   const fmt = new Intl.DateTimeFormat("en-CA", {
     timeZone: FUSEAU,
     year: "numeric",
@@ -92,7 +95,12 @@ function jourSemaineMontreal(d: Date): number {
   return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(nom)
 }
 
-function libelle(d: Date): string {
+/** Date locale de Montréal, « AAAA-MM-JJ ». */
+export function dateMontreal(d: Date): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: FUSEAU, year: "numeric", month: "2-digit", day: "2-digit" }).format(d)
+}
+
+export function libelle(d: Date): string {
   return new Intl.DateTimeFormat("fr-CA", {
     timeZone: FUSEAU,
     weekday: "long",
@@ -104,49 +112,78 @@ function libelle(d: Date): string {
   }).format(d)
 }
 
+function hm(s: string): [number, number] {
+  const [h, m] = s.split(":").map(Number)
+  return [h || 0, m || 0]
+}
+
 /**
- * Découpe les heures d'ouverture en plages de `duree` minutes, sur `jours`
- * jours à partir de demain, puis retire celles qui chevauchent une occupation.
+ * Fenêtres offertes, en instants absolus, à partir du tableau de
+ * lib/plages-en-ligne.ts. Les jours fériés sont retirés.
+ */
+export function fenetresDuTableau(jours = HORIZON_JOURS): Intervalle[] {
+  const out: Intervalle[] = []
+  const maintenant = Date.now()
+  for (let i = 0; i <= jours; i++) {
+    const repere = new Date(maintenant + i * 86400000)
+    const date = dateMontreal(repere)
+    const [A, M, J] = date.split("-").map(Number)
+    if (joursFeries(A).has(date)) continue
+    for (const f of PLAGES_PAR_JOUR[jourSemaineMontreal(repere)] ?? []) {
+      const [h1, m1] = hm(f.debut)
+      const [h2, m2] = hm(f.fin)
+      out.push({
+        start: instantMontreal(A, M - 1, J, h1, m1).toISOString(),
+        end: instantMontreal(A, M - 1, J, h2, m2).toISOString(),
+      })
+    }
+  }
+  return out
+}
+
+/** Retire les jours fériés de fenêtres venues d'un agenda. */
+export function sansFeries(fenetres: Intervalle[]): Intervalle[] {
+  return fenetres.filter((f) => {
+    const date = dateMontreal(new Date(f.start))
+    return !joursFeries(Number(date.slice(0, 4))).has(date)
+  })
+}
+
+/**
+ * Découpe les fenêtres en créneaux de `duree` minutes, puis retire ceux qui
+ * chevauchent une occupation ou qui tombent avant le délai minimal.
  *
- * `pas` est l'écart entre deux débuts proposés, et non la durée : à 15 minutes
- * on obtenait plus de deux cents boutons sur trois semaines, ce qui ne se
- * choisit pas. Une demi-heure couvre la journée sans la hacher.
+ * Les créneaux partent de l'heure pleine ou de la demie, même si une fenêtre
+ * de l'agenda commence à 12 h 10 : on arrondit au pas suivant.
  *
  * `occupees` vient de l'API FreeBusy : des intervalles, sans détail — on n'a
  * besoin de rien d'autre, et surtout pas du contenu des rendez-vous.
  */
-export function plagesLibres(
-  occupees: { start: string; end: string }[],
-  duree: number,
-  jours = 21,
-  pas = 30
-): Plage[] {
+export function plagesLibres(fenetres: Intervalle[], occupees: Intervalle[], duree: number, pas = PAS_MINUTES): Plage[] {
   const occ = occupees.map((o) => ({ d: new Date(o.start).getTime(), f: new Date(o.end).getTime() }))
+  const limite = Date.now() + DELAI_MINIMAL_HEURES * 3600000
+  const horizon = Date.now() + (HORIZON_JOURS + 1) * 86400000
+  const pasMs = pas * 60000
+  const vus = new Set<number>()
   const out: Plage[] = []
-  const maintenant = Date.now()
 
-  for (let i = 1; i <= jours; i++) {
-    const repere = new Date(maintenant + i * 86400000)
-    const jour = jourSemaineMontreal(repere)
-    const h = OUVERTURE[jour]
-    if (!h) continue
-
-    const parts = Object.fromEntries(
-      new Intl.DateTimeFormat("en-CA", { timeZone: FUSEAU, year: "numeric", month: "2-digit", day: "2-digit" })
-        .formatToParts(repere)
-        .map((x) => [x.type, x.value])
-    )
-    const [A, M, J] = [Number(parts.year), Number(parts.month) - 1, Number(parts.day)]
-
-    const ouverture = instantMontreal(A, M, J, h.debut, 0).getTime()
-    const fermeture = instantMontreal(A, M, J, h.fin, 0).getTime()
-
-    for (let t = ouverture; t + duree * 60000 <= fermeture; t += pas * 60000) {
+  for (const f of fenetres) {
+    const ouverture = new Date(f.start).getTime()
+    const fermeture = new Date(f.end).getTime()
+    // Arrondi au pas suivant (les décalages de Montréal sont des heures pleines).
+    const premier = Math.ceil(ouverture / pasMs) * pasMs
+    for (let t = premier; t + duree * 60000 <= fermeture; t += pasMs) {
+      if (t < limite || t > horizon || vus.has(t)) continue
       const fin = t + duree * 60000
-      const chevauche = occ.some((o) => t < o.f && fin > o.d)
-      if (chevauche) continue
+      if (occ.some((o) => t < o.f && fin > o.d)) continue
+      vus.add(t)
       out.push({ debut: new Date(t).toISOString(), fin: new Date(fin).toISOString(), libelle: libelle(new Date(t)) })
     }
   }
-  return out
+  return out.sort((a, b) => a.debut.localeCompare(b.debut))
+}
+
+/** Vrai si [debut, fin[ tombe dans une fenêtre offerte. */
+export function dansUneFenetre(fenetres: Intervalle[], debut: Date, fin: Date): boolean {
+  return fenetres.some((f) => new Date(f.start).getTime() <= debut.getTime() && fin.getTime() <= new Date(f.end).getTime())
 }
