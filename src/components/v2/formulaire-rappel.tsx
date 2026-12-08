@@ -5,6 +5,7 @@ import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { getTranslationList, getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
+import { envoyerFormulaire } from "@/lib/envoi-formulaire"
 
 /**
  * « Vous préférez qu'on vous rappelle ? »
@@ -57,12 +58,7 @@ export function FormulaireRappel({ lang }: { lang: Locale }) {
     setEnvoi(true)
     const form = e.currentTarget
     try {
-      const reponse = await fetch("/__forms.html", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
-      })
-      if (!reponse.ok) throw new Error(String(reponse.status))
+      await envoyerFormulaire("rappel", new FormData(form))
       window.location.href = `/${lang}/merci`
     } catch {
       setErreur(true)

@@ -17,6 +17,8 @@
 import { NextResponse } from "next/server"
 import { Resend } from "resend"
 import { renderTemplate, type NetlifyPayload } from "@/lib/email-templates"
+import { accuseReception } from "@/lib/email-templates/accuse"
+import { DESTINATAIRE } from "@/lib/email-templates/destinataire"
 
 // Force this route to be dynamic (no static optimization)
 export const dynamic = "force-dynamic"
@@ -51,6 +53,11 @@ export async function POST(request: Request) {
 
   console.log(`[form-notification] Received submission for form: ${payload.form_name}`)
 
+  // Sonde d'Ethos (vérification hebdomadaire du formulaire) : aucun courriel.
+  if (payload.data && (payload.data as Record<string, unknown>).sonde) {
+    return NextResponse.json({ ok: true, note: "sonde" }, { status: 200 })
+  }
+
   // Render the appropriate template (returns Promise — render() is async)
   const template = await renderTemplate(payload)
   if (!template) {
@@ -78,6 +85,20 @@ export async function POST(request: Request) {
     }
 
     console.log(`[form-notification] Sent email id=${data?.id} for form=${payload.form_name}`)
+
+    // Accusé de réception à la personne, si elle a laissé un courriel.
+    const accuse = accuseReception(payload)
+    if (accuse) {
+      const r = await resend.emails.send({
+        from: FROM_EMAIL,
+        to: accuse.to,
+        subject: accuse.subject,
+        html: accuse.html,
+        text: accuse.text,
+        replyTo: DESTINATAIRE,
+      })
+      if (r.error) console.error("[form-notification] Accusé non envoyé", r.error)
+    }
     return NextResponse.json({ ok: true, emailId: data?.id }, { status: 200 })
   } catch (e) {
     console.error("[form-notification] Unexpected error", e)

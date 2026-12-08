@@ -4,6 +4,8 @@ import { getTranslations } from "@/lib/i18n"
 import type { Metadata } from "next"
 import type { Locale } from "@/types"
 import { Mesure } from "@/components/mesure"
+import { Provenance } from "@/components/provenance"
+import { BulleMessage } from "@/components/bulle-message"
 
 /* --------------------------------------------------------------------------
  * Gabarit de langue.
@@ -51,6 +53,8 @@ export default async function LangLayout(props: { children: React.ReactNode; par
       {props.children}
       {/* Mesure d'audience : rien ne se charge ni ne s'affiche sans NEXT_PUBLIC_GA_ID et sans accord. */}
       <Mesure lang={params.lang as Locale} />
+      <Provenance />
+      <BulleMessage lang={params.lang as Locale} />
     </>
   )
 }
