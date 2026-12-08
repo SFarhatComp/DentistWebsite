@@ -25,7 +25,7 @@ export function HeroAccueil({ lang }: { lang: Locale }) {
   return (
     <section className="relative flex min-h-[clamp(640px,100svh,900px)] flex-col overflow-hidden bg-hero text-white">
       <div className="relative mx-auto flex w-full max-w-page flex-grow flex-wrap items-end justify-between gap-10 px-[clamp(16px,5vw,56px)] pb-10 pt-[clamp(156px,16vw,176px)]">
-        <div className="max-w-[760px] flex-[1_1_560px]">
+        <div className="entree max-w-[760px] flex-[1_1_560px]">
           <h1 className="m-0 font-semibold">
             <span className="block font-sans text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-surface-alt">
               {t("accueil.hero.surtitre")}
@@ -56,18 +56,18 @@ export function HeroAccueil({ lang }: { lang: Locale }) {
         </div>
 
         <div className="flex w-full max-w-[400px] flex-[0_1_400px] flex-col gap-8">
-          <figure className="relative m-0 mb-4 mr-4 w-full max-w-[400px] flex-[0_1_400px]">
+          <figure className="entree-cadre relative m-0 mb-4 mr-4 w-full max-w-[400px] flex-[0_1_400px]">
             {/* Filet terracotta décalé : l'encadrement double de la maquette. */}
             <span
               aria-hidden="true"
-              className="absolute inset-0 translate-x-4 translate-y-4 rounded-[2px] border border-primary"
+              className="cadre-filet absolute inset-0 translate-x-4 translate-y-4 rounded-[2px] border border-primary"
             />
             <div className="relative rounded-[2px] bg-plum-mid p-3 shadow-[inset_0_0_0_1px_hsl(var(--lavender)/0.55),0_24px_48px_rgba(0,0,0,0.35)]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/v2/bureau.webp"
                 alt={t("accueil.hero.altBureau")}
-                className="block aspect-[4/5] w-full object-cover shadow-[0_0_0_1px_rgba(255,255,255,0.12)]"
+                className="photo-lente block aspect-[4/5] w-full object-cover shadow-[0_0_0_1px_rgba(255,255,255,0.12)]"
               />
             </div>
           </figure>

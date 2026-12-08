@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/layout/navbar"
 import { Footer } from "@/components/layout/footer"
+import { Reveles } from "@/components/reveles"
 import type { Locale } from "@/types"
 
 /**
@@ -25,6 +26,7 @@ export default async function SiteLayout(props: {
       <Navbar lang={lang} />
       <main>{props.children}</main>
       <Footer lang={lang} />
+      <Reveles />
     </div>
   )
 }

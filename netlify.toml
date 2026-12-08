@@ -25,12 +25,14 @@
   to = "/fr"
   status = 301
 
-# Security headers
+# Security headers des fichiers statiques. Les pages rendues par Next.js
+# recoivent leurs en-tetes (CSP, HSTS, etc.) de next.config.js : ceux d'ici
+# ne s'y appliquent pas. X-XSS-Protection retire : obsolete, et nuisible sur
+# les navigateurs qui l'interpretaient encore.
 [[headers]]
   for = "/*"
   [headers.values]
     X-Frame-Options = "DENY"
-    X-XSS-Protection = "1; mode=block"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
@@ -45,11 +47,13 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Netlify Identity redirect for admin
+# L'ancienne console Decap CMS (/admin) est retiree : elle chargeait un
+# script non epingle depuis unpkg et reposait sur Netlify Identity, abandonne
+# par Netlify. Le contenu se modifie par le depot GitHub.
 [[redirects]]
   from = "/admin/*"
-  to = "/admin/index.html"
-  status = 200
+  to = "/fr"
+  status = 301
 
 # Language-specific hreflang headers
 [[headers]]

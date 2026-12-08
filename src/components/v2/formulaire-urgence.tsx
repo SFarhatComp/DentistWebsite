@@ -108,7 +108,7 @@ export function FormulaireUrgence({ lang }: { lang: Locale }) {
     fd.append("consentement", consent ? "oui" : "non")
     try {
       const res = await fetch("/__forms.html", { method: "POST", body: fd })
-      if (!res.ok && res.status !== 200 && res.status !== 404) throw new Error("echec")
+      if (!res.ok || res.redirected) throw new Error("echec")
       setEnvoye(true)
     } catch {
       setErreur(true)

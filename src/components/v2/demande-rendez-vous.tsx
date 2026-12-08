@@ -98,12 +98,12 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
     setEnvoi(true)
     const form = e.currentTarget
     try {
-      const r = await fetch("/", {
+      const r = await fetch("/__forms.html", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
       })
-      if (!r.ok) throw new Error(String(r.status))
+      if (!r.ok || r.redirected) throw new Error(String(r.status))
       window.location.href = `/${lang}/merci`
     } catch {
       setErreur(t("rdv.erreur"))
@@ -145,7 +145,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
 
       {/* Les réponses de l'étape 1 restent dans le document à l'étape 2 : sans
           cela, le formulaire n'enverrait que le créneau. */}
-      <div className={etape === 1 ? "" : "hidden"}>
+      <div className={etape === 1 ? "anim-etape" : "hidden"}>
         <Etape numero="1" titre={t("rdv.etape1")} />
         <div className="mt-6 flex flex-wrap gap-5">
           <label className="flex-[1_1_100%]">
@@ -230,7 +230,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
         </div>
       </div>
 
-      <div className={etape === 2 ? "" : "hidden"}>
+      <div className={etape === 2 ? "anim-etape" : "hidden"}>
         <Etape numero="2" titre={t("rdv.etape2")} />
 
         <button
@@ -252,8 +252,8 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
         )}
 
         <div className="mt-6 flex flex-col gap-7">
-          {jours.slice(0, datesVisibles).map((j) => (
-            <div key={j.date}>
+          {jours.slice(0, datesVisibles).map((j, n) => (
+            <div key={j.date} className="anim-jour" style={{ ["--i" as string]: n % 4 }}>
               <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
                 {dateLisible(j.date)}
               </p>
@@ -266,7 +266,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
                       type="button"
                       onClick={() => setCreneau(c)}
                       aria-pressed={choisi}
-                      className={`min-h-11 cursor-pointer rounded-sm px-4 text-[15px] transition-colors ${
+                      className={`creneau min-h-11 cursor-pointer rounded-sm px-4 text-[15px] transition-colors ${
                         choisi
                           ? "border-0 bg-primary font-medium text-primary-foreground"
                           : "border border-foreground/25 bg-white text-foreground hover:border-primary hover:text-primary"
@@ -296,7 +296,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
             <input type="hidden" name="creneau" value={creneau.debut} />
             <input type="hidden" name="creneauFin" value={creneau.fin} />
             <input type="hidden" name="creneauLibelle" value={creneau.libelle} />
-            <div className="mt-8 rounded-sm bg-surface p-6">
+            <div key={creneau.debut} className="anim-recap mt-8 rounded-sm bg-surface p-6">
               <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
                 {t("rdv.recapTitre")}
               </p>

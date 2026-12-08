@@ -26,7 +26,7 @@ export function ContactForm({ lang }: { lang: Locale }) {
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: body.toString(),
       })
-      if (!res.ok && res.status !== 200 && res.status !== 404) throw new Error("Submit failed")
+      if (!res.ok || res.redirected) throw new Error("Submit failed")
       window.location.assign(`/${lang}/merci`)
     } catch {
       setError(true)
