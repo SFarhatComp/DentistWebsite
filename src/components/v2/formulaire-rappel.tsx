@@ -57,7 +57,7 @@ export function FormulaireRappel({ lang }: { lang: Locale }) {
     setEnvoi(true)
     const form = e.currentTarget
     try {
-      const reponse = await fetch("/", {
+      const reponse = await fetch("/__forms.html", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
