@@ -53,5 +53,5 @@ export async function envoyerFormulaire(nomFormulaire: string, champs: FormData 
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: corps.toString(),
   })
-  if (!reponse.ok) throw new Error(String(reponse.status))
+  if (!reponse.ok || reponse.redirected) throw new Error(String(reponse.status))
 }

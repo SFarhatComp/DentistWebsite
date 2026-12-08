@@ -3,6 +3,7 @@ import { HeroPage } from "@/components/v2/hero-page"
 import { Section, TitreSection } from "@/components/v2/section"
 import { CartesNumerotees, type CarteNumerotee } from "@/components/v2/cartes-numerotees"
 import { BandeCta } from "@/components/v2/bande-cta"
+import { ReservationGoogle } from "@/components/v2/reservation-google"
 import { BlocOffres } from "@/components/v2/offres"
 import { getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import { metaPage } from "@/lib/metadonnees"
@@ -46,6 +47,7 @@ export default async function ConsultationsPage(props: { params: Promise<{ lang:
         image="/v2/bureau.webp"
         alt={t("consultations.alt")}
         cta={t("consultations.cta")}
+        ctaHref="#reserver"
         hauteur={680}
       />
 
@@ -60,13 +62,17 @@ export default async function ConsultationsPage(props: { params: Promise<{ lang:
       </Section>
 
       <Section fond="ivoire">
+        <ReservationGoogle lang={lang} />
+      </Section>
+
+      <Section>
         <TitreSection>{t("consultations.offresTitre")}</TitreSection>
         <div className="mt-10">
           <BlocOffres lang={lang} sansLien="consultations" />
         </div>
       </Section>
 
-      <Section>
+      <Section fond="ivoire">
         <TitreSection>{t("consultations.savoirTitre")}</TitreSection>
         <dl className="m-0 mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
           {savoir.map((b) => (

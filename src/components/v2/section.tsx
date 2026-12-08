@@ -29,7 +29,9 @@ export function Section({
   }
   return (
     <section id={id} className={cn(fonds[fond], className)}>
-      <div className="mx-auto max-w-page px-[clamp(16px,5vw,56px)] py-24">{children}</div>
+      <div data-reveal className="mx-auto max-w-page px-[clamp(16px,5vw,56px)] py-24">
+        {children}
+      </div>
     </section>
   )
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { HeroPage } from "@/components/v2/hero-page"
 import { DemandeRendezVous } from "@/components/v2/demande-rendez-vous"
+import { ReservationGoogle } from "@/components/v2/reservation-google"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import { metaPage } from "@/lib/metadonnees"
 import type { Locale } from "@/types"
@@ -46,7 +47,11 @@ export default async function RendezVousPage(props: { params: Promise<{ lang: st
               {t("rdv.introApres")}
             </p>
 
-            <h2 className="mt-12 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
+            <div className="mt-12">
+              <ReservationGoogle lang={lang} />
+            </div>
+
+            <h2 className="mt-16 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
               {t("rdv.horaireTitre")}
             </h2>
             <p className="mt-4 max-w-[68ch] text-foreground/85">{t("rdv.horaireTexte")}</p>

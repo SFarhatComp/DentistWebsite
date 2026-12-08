@@ -19,6 +19,8 @@ import { Resend } from "resend"
 import { renderTemplate, type NetlifyPayload } from "@/lib/email-templates"
 import { accuseReception } from "@/lib/email-templates/accuse"
 import { DESTINATAIRE } from "@/lib/email-templates/destinataire"
+import { verifierSignatureNetlify } from "@/lib/signature-netlify"
+import { inscrireDansAgenda } from "@/lib/inscription-agenda"
 
 // Force this route to be dynamic (no static optimization)
 export const dynamic = "force-dynamic"
@@ -31,16 +33,25 @@ const FROM_EMAIL = process.env.NOTIFICATION_FROM || "Studio De Facto <notificati
 // Cloudflare Email Routing then forwards these to the dentist's real Gmail.
 
 export async function POST(request: Request) {
-  // Quick sanity check on env
-  const apiKey = process.env.RESEND_API_KEY
-  if (!apiKey) {
-    console.error("[form-notification] RESEND_API_KEY not set")
-    return NextResponse.json({ error: "Email service not configured" }, { status: 200 })
+  // Corps brut : la signature porte sur les octets exacts reçus.
+  const brut = await request.text()
+  if (brut.length > 200_000) return NextResponse.json({ error: "Payload too large" }, { status: 413 })
+
+  // Signature JWS de Netlify (Forms > Notifications > Outgoing webhook >
+  // « JWS secret token »). Quand NETLIFY_WEBHOOK_SECRET est défini, toute
+  // requête non signée est refusée : sans cela, n'importe qui pourrait faire
+  // envoyer des courriels au studio ou inscrire de faux rendez-vous.
+  const secret = process.env.NETLIFY_WEBHOOK_SECRET
+  const signee = secret ? verifierSignatureNetlify(brut, request.headers.get("x-webhook-signature"), secret) : false
+  if (secret && !signee) {
+    console.warn("[form-notification] signature absente ou invalide — requête refusée")
+    return NextResponse.json({ error: "Invalid signature" }, { status: 401 })
   }
+  if (!secret) console.warn("[form-notification] NETLIFY_WEBHOOK_SECRET non défini : webhook non authentifié")
 
   let payload: NetlifyPayload
   try {
-    payload = (await request.json()) as NetlifyPayload
+    payload = JSON.parse(brut) as NetlifyPayload
   } catch (e) {
     console.error("[form-notification] Invalid JSON payload", e)
     return NextResponse.json({ error: "Invalid payload" }, { status: 400 })
@@ -56,6 +67,18 @@ export async function POST(request: Request) {
   // Sonde d'Ethos (vérification hebdomadaire du formulaire) : aucun courriel.
   if (payload.data && (payload.data as Record<string, unknown>).sonde) {
     return NextResponse.json({ ok: true, note: "sonde" }, { status: 200 })
+  }
+
+  // Demande de rendez-vous : inscrite dans Google Agenda, seulement si la
+  // requête est authentifiée (jamais sur la foi d'un appel anonyme).
+  if (payload.form_name === "rendez-vous" && signee) {
+    await inscrireDansAgenda(payload).catch((e) => console.error("[form-notification] agenda :", e))
+  }
+
+  const apiKey = process.env.RESEND_API_KEY
+  if (!apiKey) {
+    console.error("[form-notification] RESEND_API_KEY not set")
+    return NextResponse.json({ error: "Email service not configured" }, { status: 200 })
   }
 
   // Render the appropriate template (returns Promise — render() is async)
@@ -109,14 +132,17 @@ export async function POST(request: Request) {
   }
 }
 
-// Allow GET for health checks (helpful for debugging webhook URL)
+// Vérification d'état : dit seulement si chaque élément est configuré,
+// sans jamais révéler de valeur.
 export async function GET() {
   return NextResponse.json(
     {
       service: "Studio De Facto — Form Notification Handler",
       status: "ready",
       env_configured: Boolean(process.env.RESEND_API_KEY),
+      signature_configured: Boolean(process.env.NETLIFY_WEBHOOK_SECRET),
+      calendar_write_configured: Boolean(process.env.GOOGLE_DEMANDES_CALENDAR_ID && process.env.GOOGLE_SA_EMAIL),
     },
-    { status: 200 },
+    { status: 200, headers: { "X-Robots-Tag": "noindex" } },
   )
 }

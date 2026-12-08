@@ -1,48 +1,60 @@
 import { NextResponse } from "next/server"
-import { DUREES, FUSEAU, plagesLibres, type Plage } from "@/lib/disponibilites"
-import { lireCreds, periodesOccupees } from "@/lib/google-calendar"
+import {
+  DUREES,
+  FUSEAU,
+  dateMontreal,
+  fenetresDuTableau,
+  plagesLibres,
+  sansFeries,
+  type Intervalle,
+  type Plage,
+} from "@/lib/disponibilites"
+import { agendaPlages, fenetresAgenda, lireCreds, periodesOccupees } from "@/lib/google-calendar"
+import { HORIZON_JOURS } from "@/lib/plages-en-ligne"
 
 /* --------------------------------------------------------------------------
  * Plages proposables pour une demande de rendez-vous.
  *
- * Trois etats de reponse, et l interface doit savoir lequel elle a :
+ *   source: "agenda"   les plages tiennent compte de l'agenda réel ;
+ *   source: "horaires" l'agenda n'est pas configuré ou n'a pas répondu, on
+ *                      retombe sur les fenêtres du tableau seules.
  *
- *   source: "agenda"   les plages tiennent compte de l agenda reel ;
- *   source: "horaires" l agenda n est pas configure ou n a pas repondu, on
- *                      retombe sur les heures d ouverture seules.
+ * Aucun détail d'événement ne sort d'ici : voir lib/google-calendar.ts.
  *
- * Dans le second cas les plages restent utiles — une demande est de toute
- * facon confirmee par telephone — mais l interface doit le dire, sinon on
- * promet un creneau deja pris.
- *
- * Aucun detail d evenement ne sort d ici : voir lib/google-calendar.ts.
+ * Mise en cache 60 s au CDN de Netlify, par motif : protège le quota de
+ * l'API Google si la page est très visitée ou martelée. Un créneau pris
+ * entre-temps est de toute façon revérifié à la réception de la demande.
  * ----------------------------------------------------------------------- */
 
 export const dynamic = "force-dynamic"
 
-const JOURS = 21
-
 export async function GET(req: Request) {
   const url = new URL(req.url)
-  // En minuscules : la cle vient de l'interface et doit correspondre a
-  // DUREES, dont les cles sont toutes en minuscules avec trait d'union.
-  const motif = (url.searchParams.get("motif") || "autre").toLowerCase()
-  const duree = DUREES[motif] ?? DUREES.autre
+  // Liste blanche : toute valeur inconnue retombe sur « autre ».
+  const brut = (url.searchParams.get("motif") || "autre").toLowerCase().slice(0, 40)
+  const motif = Object.hasOwn(DUREES, brut) ? brut : "autre"
+  const duree = DUREES[motif]
 
   const debut = new Date()
-  const fin = new Date(Date.now() + (JOURS + 1) * 86400000)
+  const fin = new Date(Date.now() + (HORIZON_JOURS + 1) * 86400000)
 
-  let occupees: { start: string; end: string }[] = []
+  let fenetres: Intervalle[] = fenetresDuTableau()
+  let occupees: Intervalle[] = []
   let source: "agenda" | "horaires" = "horaires"
   let motifRepli: string | undefined
 
   if (lireCreds()) {
     try {
-      occupees = await periodesOccupees(debut, fin)
+      const [occ, fen] = await Promise.all([
+        periodesOccupees(debut, fin),
+        agendaPlages() ? fenetresAgenda(debut, fin).then(sansFeries) : Promise.resolve(null),
+      ])
+      occupees = occ
+      if (fen) fenetres = fen
       source = "agenda"
     } catch (e) {
-      // On n expose pas le detail de l erreur au visiteur, mais on la journalise :
-      // un agenda non partage avec le compte de service est silencieux autrement.
+      // On n'expose pas le détail au visiteur, mais on le journalise : un agenda
+      // non partagé avec le compte de service est silencieux autrement.
       console.error("[disponibilites] agenda illisible :", e)
       motifRepli = "agenda-illisible"
     }
@@ -50,18 +62,12 @@ export async function GET(req: Request) {
     motifRepli = "non-configure"
   }
 
-  const plages: Plage[] = plagesLibres(occupees, duree, JOURS)
+  const plages: Plage[] = plagesLibres(fenetres, occupees, duree)
 
-  // Regroupees par jour : c est ainsi que l interface les affiche, et cela
-  // evite au client de refaire la conversion de fuseau.
+  // Regroupées par jour : c'est ainsi que l'interface les affiche.
   const parJour = new Map<string, Plage[]>()
   for (const p of plages) {
-    const cle = new Intl.DateTimeFormat("en-CA", {
-      timeZone: FUSEAU,
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-    }).format(new Date(p.debut))
+    const cle = dateMontreal(new Date(p.debut))
     const liste = parJour.get(cle) ?? []
     liste.push(p)
     parJour.set(cle, liste)
@@ -76,6 +82,13 @@ export async function GET(req: Request) {
       fuseau: FUSEAU,
       jours: [...parJour.entries()].map(([date, creneaux]) => ({ date, creneaux })),
     },
-    { headers: { "Cache-Control": "private, max-age=60" } }
+    {
+      headers: {
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Netlify-CDN-Cache-Control": "public, s-maxage=60, stale-while-revalidate=60",
+        "Netlify-Vary": "query=motif",
+        "X-Robots-Tag": "noindex",
+      },
+    }
   )
 }

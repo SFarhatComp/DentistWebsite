@@ -1,107 +1,107 @@
-# Brancher l agenda Google sur les plages de rendez-vous
+# Brancher Google Agenda sur la prise de rendez-vous
 
-Le site peut proposer des plages de rendez-vous qui tiennent compte de
-l agenda reel, pour ne pas offrir un creneau deja pris.
+Le site fait trois choses avec Google Agenda, chacune facultative :
 
-Il fonctionne sans cette configuration : il propose alors les heures
-d ouverture seules, et l interface indique que la plage reste a confirmer.
-Ce qui suit est donc une amelioration, pas un prerequis.
+| Rôle | Variable Netlify | Droit à donner au compte de service |
+|---|---|---|
+| Retirer les créneaux déjà pris | `GOOGLE_CALENDAR_ID` | Voir uniquement les disponibilités (lecture) |
+| Définir les plages offertes en ligne | `GOOGLE_PLAGES_CALENDAR_ID` | Voir tous les détails des événements |
+| Inscrire chaque demande reçue « [À SAISIR] » | `GOOGLE_DEMANDES_CALENDAR_ID` | Apporter des modifications aux événements |
 
-## Ce que le site lit, et ce qu il ne lit pas
+Sans aucune configuration, le site propose les plages du fichier
+`src/lib/plages-en-ligne.ts` (par défaut : les heures d'ouverture, jours
+fériés exclus) et la demande est confirmée par téléphone.
 
-Le site interroge l API « FreeBusy » de Google. Cette API ne renvoie que des
-intervalles : **debut et fin, rien d autre**. Ni titre, ni invite, ni
-description, ni lieu.
+## Ce que le site lit, et ce qu'il ne lit pas
 
-C est volontaire. L agenda `direction@` contient des rendez-vous nominatifs,
-donc des renseignements personnels de sante. Meme si quelqu un appelait
-directement le point d entree du site, il ne pourrait en tirer que des
-intervalles occupes — jamais le contenu des rendez-vous.
+- Agenda de la clinique : API **FreeBusy** seulement — début et fin, jamais
+  de titre, de nom ni de description. Les rendez-vous nominatifs ne peuvent
+  pas fuir par le site, même si quelqu'un appelle l'API directement.
+- Agenda des plages : seulement le début et la fin de chaque événement.
+- Agenda des demandes : le site y écrit ; il n'en lit que les périodes
+  occupées.
 
-## Les quatre etapes
+## Étape 1 — Projet Google Cloud et API
 
-### 1. Creer un projet et activer l API
+1. <https://console.cloud.google.com/> avec le compte `direction@studiodefacto.ca`.
+2. Créer un projet `studio-defacto-site`.
+3. « API et services » > « Bibliothèque » > **Google Calendar API** > **Activer**.
 
-1. Ouvrir <https://console.cloud.google.com/>
-2. Creer un projet, par exemple `studio-defacto-site`.
-3. Dans « APIs & Services » > « Library », chercher **Google Calendar API** et
-   cliquer **Enable**.
+## Étape 2 — Compte de service et clé
 
-### 2. Creer un compte de service
+1. « API et services » > « Identifiants » > **Créer des identifiants** >
+   **Compte de service**, nom `site-web`, aucun rôle.
+2. Ouvrir le compte > onglet **Clés** > **Ajouter une clé** > **JSON**.
+   Le fichier téléchargé est un secret : il ne va jamais dans le dépôt.
 
-Un compte de service est une identite technique : le site s en sert pour lire
-l agenda, sans jamais utiliser le mot de passe du compte Google.
+> Si l'organisation Google Workspace bloque la création de clés
+> (« iam.disableServiceAccountKeyCreation »), un administrateur doit lever
+> cette contrainte pour ce projet dans « IAM et administration » > « Règles
+> d'administration ».
 
-1. « APIs & Services » > « Credentials » > **Create credentials** >
-   **Service account**.
-2. Lui donner un nom, par exemple `site-web`. Aucun role n est necessaire a
-   cette etape — l acces se donnera par le partage de l agenda.
-3. Ouvrir le compte de service cree, onglet **Keys** > **Add key** >
-   **Create new key** > **JSON**. Un fichier se telecharge.
+## Étape 3 — Créer et partager les agendas
 
-Ce fichier est un secret. Il ne va pas dans le depot : seulement dans les
-variables d environnement Netlify.
+Dans Google Agenda (`direction@`) :
 
-### 3. Partager l agenda avec ce compte de service
+1. **Agenda des plages** (recommandé) : « Autres agendas » > **+** >
+   **Créer un agenda**, nom « Plages web ». Y dessiner des événements
+   (récurrents au besoin) couvrant exactement les heures qu'on veut offrir en
+   ligne. Exemple : « Web » chaque mardi 13 h – 17 h. Le titre n'a pas
+   d'importance.
+2. **Agenda des demandes** : créer « Demandes web ». Chaque demande y
+   arrivera comme événement orange « [À SAISIR] Nom — Motif », que la
+   routine de concordance Dentitek reprend ensuite.
+3. Pour chacun de ces agendas et pour `direction@studiodefacto.ca` :
+   Paramètres > **Partager avec des personnes en particulier** > ajouter le
+   `client_email` du fichier JSON, avec le droit du tableau ci-dessus.
+4. Noter l'**ID de l'agenda** (Paramètres > « Intégrer l'agenda »), de la
+   forme `xxxx@group.calendar.google.com`.
 
-C est l etape qu on oublie, et sans elle le site recoit une erreur
-`notFound` meme si tout le reste est juste.
+Les agendas des plages et des demandes ne doivent pas être listés dans
+`GOOGLE_CALENDAR_ID` comme agendas occupés… sauf celui des demandes, qui est
+de toute façon ajouté automatiquement aux périodes occupées.
 
-1. Ouvrir Google Agenda avec le compte `direction@studiodefacto.ca`.
-2. Parametres de l agenda `direction@studiodefacto.ca` > **Partager avec des
-   personnes en particulier** > **Ajouter une personne**.
-3. Coller l adresse du compte de service (`...@...iam.gserviceaccount.com`,
-   champ `client_email` du fichier JSON).
-4. Autorisation : **Voir les details de tous les evenements**.
+## Étape 4 — Variables Netlify
 
-Lecture seule. Le site ne peut rien creer ni modifier dans l agenda.
-
-### 4. Renseigner les variables sur Netlify
-
-Site configuration > Environment variables > Add a variable :
+Netlify > le site > **Site configuration** > **Environment variables** :
 
 | Variable | Valeur |
 |---|---|
-| `GOOGLE_SA_EMAIL` | le `client_email` du fichier JSON |
-| `GOOGLE_SA_PRIVATE_KEY` | le `private_key` du fichier JSON, colle tel quel |
+| `GOOGLE_SA_EMAIL` | `client_email` du JSON |
+| `GOOGLE_SA_PRIVATE_KEY` | `private_key` du JSON, collé tel quel (cocher « Contains secret values ») |
 | `GOOGLE_CALENDAR_ID` | `direction@studiodefacto.ca` |
+| `GOOGLE_PLAGES_CALENDAR_ID` | ID de « Plages web » |
+| `GOOGLE_DEMANDES_CALENDAR_ID` | ID de « Demandes web » |
+| `NETLIFY_WEBHOOK_SECRET` | une longue chaîne aléatoire (voir étape 5) |
 
-Pour `GOOGLE_SA_PRIVATE_KEY`, copier toute la valeur depuis
-`-----BEGIN PRIVATE KEY-----` jusqu a `-----END PRIVATE KEY-----\n`, avec les
-`\n` tels qu ils apparaissent dans le fichier. Le site les retraduit en sauts
-de ligne.
+## Étape 5 — Webhook signé
 
-Puis redeployer.
+Netlify > **Forms** > **Form notifications** > **Add notification** >
+**Outgoing webhook** :
 
-## Verifier que ca marche
+- Événement : *New form submission*, tous les formulaires.
+- URL : `https://studiodefacto.ca/api/form-notification`
+- **JWS secret token** : la même valeur que `NETLIFY_WEBHOOK_SECRET`.
 
-Ouvrir <https://studiodefacto.ca/api/disponibilites?motif=examen>.
+Sans signature valide, le site n'écrit jamais dans l'agenda. Une fois la
+variable définie, il refuse aussi l'envoi de courriel aux requêtes non
+signées.
 
-- `"source": "agenda"` : l agenda est lu, les creneaux occupes sont retires.
-- `"source": "horaires"` avec `"motifRepli": "non-configure"` : une des trois
-  variables manque.
-- `"source": "horaires"` avec `"motifRepli": "agenda-illisible"` : les
-  variables sont la mais la lecture echoue — presque toujours l etape 3
-  oubliee. Le detail est dans les journaux de la fonction, sur Netlify.
+Penser aussi à activer **Forms > Enable form detection** sur le nouveau
+compte Netlify, puis redéployer.
 
-## Deux points a decider
+## Vérifier
 
-**Les heures d ouverture sont dans le code**, pas dans l agenda : lundi et
-mardi 10 h – 18 h, mercredi 15 h – 20 h, dans `src/lib/disponibilites.ts`.
-L agenda sert a retirer des creneaux, pas a en ajouter. Un jour ouvert en plus
-se change dans ce fichier.
+- <https://studiodefacto.ca/api/disponibilites?motif=examen> :
+  `"source": "agenda"` = tout est lu. `"motifRepli": "non-configure"` = une
+  variable manque. `"agenda-illisible"` = un agenda n'est pas partagé avec
+  le compte de service (détail dans les journaux de fonctions Netlify).
+- <https://studiodefacto.ca/api/form-notification> : `signature_configured`
+  et `calendar_write_configured` doivent valoir `true`.
 
-**Tout evenement de l agenda bloque un creneau**, quel qu il soit. Dans
-l agenda `direction@` tel qu il est aujourd hui, les entrees sont des ateliers
-et des rencontres d organismes, pas des rendez-vous patients : le site
-montrerait donc le studio presque entierement libre.
+## Changer les plages sans Google
 
-Deux facons de s en sortir, au choix :
-
-- tenir les rendez-vous patients dans ce meme agenda — le site devient juste ;
-- creer un second agenda, par exemple « Clinique », le partager de la meme
-  facon avec le compte de service et mettre son identifiant dans
-  `GOOGLE_CALENDAR_ID`. Les ateliers et l administratif restent alors separes
-  des disponibilites affichees.
-
-La seconde est plus propre si l agenda de direction sert aussi a autre chose.
+Modifier `PLAGES_PAR_JOUR`, `DELAI_MINIMAL_HEURES` (18 h par défaut),
+`HORIZON_JOURS` (21) ou `FERMETURES_PONCTUELLES` dans
+`src/lib/plages-en-ligne.ts`. Les jours fériés du Québec sont calculés
+automatiquement.
