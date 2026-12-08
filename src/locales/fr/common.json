@@ -1046,7 +1046,7 @@
           "Aligneurs transparents",
           "Esthétique"
         ],
-        "note": "Gratuite et sans engagement. Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus."
+        "note": "Gratuite et sans engagement. Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus. Offre valable jusqu'au 7 mars 2027."
       },
       {
         "num": "Environ 1 heure",
@@ -2116,7 +2116,7 @@
     "note": "Les traitements recommandés après la visite ne sont pas inclus : vous recevez une estimation écrite avant de commencer. L'examen d'urgence reste au tarif habituel.",
     "consultTitre": "Consultation gratuite de 30 minutes",
     "consultTexte": "Pour une prothèse, des aligneurs transparents ou une retouche esthétique : le Dr Bader Ramdani, dentiste généraliste, regarde, puis vous explique les options et les coûts.",
-    "consultInclus": "Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus.",
+    "consultInclus": "Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus. Offre valable jusqu'au 7 mars 2027.",
     "consultLien": "En savoir plus",
     "visiteLien": "Voir la première visite"
   },
@@ -2125,7 +2125,7 @@
     "metaDescription": "Consultation gratuite de 30 minutes au Studio Dentaire [de facto], à Ahuntsic : prothèse, aligneurs transparents ou esthétique. Une radiographie incluse si utile. RCSD accepté.",
     "surtitre": "[ Consultation gratuite ]",
     "titre": "Consultation gratuite : prothèse, aligneurs, esthétique",
-    "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Une radiographie est incluse si elle est utile à votre cas.",
+    "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Une radiographie est incluse si elle est utile à votre cas. Offre valable jusqu'au 7 mars 2027.",
     "alt": "Le bureau du studio, où l'on regarde les images ensemble",
     "cta": "Réserver ma consultation",
     "projetsTitre": "Pour quel projet ?",
@@ -2182,6 +2182,10 @@
     "offresTitre": "Nos deux façons de commencer",
     "savoirTitre": "Bon à savoir",
     "savoir": [
+      {
+        "titre": "Jusqu'au 7 mars 2027",
+        "texte": "La consultation est gratuite pour toute consultation réservée et faite d'ici le 7 mars 2027."
+      },
       {
         "titre": "Ce qui est inclus",
         "texte": "30 minutes avec le dentiste, un examen ciblé, des photos, et une radiographie si elle est utile à votre cas."
