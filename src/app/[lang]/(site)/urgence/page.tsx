@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { FormulaireUrgence } from "@/components/v2/formulaire-urgence"
+import { AppelUrgence } from "@/components/v2/appel-urgence"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import { getAllServices } from "@/lib/content"
 import * as Ic from "@/components/v2/icones"
@@ -195,6 +196,7 @@ export default async function UrgencePage(props: { params: Promise<{ lang: strin
           </div>
         </div>
       </section>
+      <AppelUrgence lang={lang} />
     </>
   )
 }
