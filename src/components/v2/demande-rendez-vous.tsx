@@ -5,6 +5,7 @@ import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { getTranslationList, getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
+import { envoyerFormulaire } from "@/lib/envoi-formulaire"
 
 /* --------------------------------------------------------------------------
  * Demande de rendez-vous, en deux temps.
@@ -98,12 +99,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
     setEnvoi(true)
     const form = e.currentTarget
     try {
-      const r = await fetch("/__forms.html", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
-      })
-      if (!r.ok) throw new Error(String(r.status))
+      await envoyerFormulaire("rendez-vous", new FormData(form))
       window.location.href = `/${lang}/merci`
     } catch {
       setErreur(t("rdv.erreur"))

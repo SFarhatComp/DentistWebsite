@@ -3,6 +3,7 @@ import Link from "next/link"
 import { useState } from "react"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
+import { envoyerFormulaire } from "@/lib/envoi-formulaire"
 
 interface TypeSituation {
   code: string
@@ -107,8 +108,7 @@ export function FormulaireUrgence({ lang }: { lang: Locale }) {
     if (coches.length) fd.append("declencheurs", coches.join(" · "))
     fd.append("consentement", consent ? "oui" : "non")
     try {
-      const res = await fetch("/__forms.html", { method: "POST", body: fd })
-      if (!res.ok && res.status !== 200 && res.status !== 404) throw new Error("echec")
+      await envoyerFormulaire("urgence", fd)
       setEnvoye(true)
     } catch {
       setErreur(true)

@@ -5,6 +5,7 @@ import { useState } from "react"
 import { Field, PhoneField, TextareaField, SelectField, CheckboxField, HoneypotField } from "./fields"
 import { getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
+import { envoyerFormulaire } from "@/lib/envoi-formulaire"
 
 const SUBJECT_KEYS = ["general", "rdv", "assurance", "urgence", "professionnel", "laboratoire", "autre"] as const
 
@@ -18,15 +19,8 @@ export function ContactForm({ lang }: { lang: Locale }) {
     setSubmitting(true)
     setError(false)
     const data = new FormData(e.currentTarget)
-    const body = new URLSearchParams()
-    data.forEach((v, k) => body.append(k, v.toString()))
     try {
-      const res = await fetch("/__forms.html", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: body.toString(),
-      })
-      if (!res.ok && res.status !== 200 && res.status !== 404) throw new Error("Submit failed")
+      await envoyerFormulaire("contact", data)
       window.location.assign(`/${lang}/merci`)
     } catch {
       setError(true)
