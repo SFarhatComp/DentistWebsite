@@ -2290,5 +2290,13 @@
     "refuser": "Refuser",
     "lien": "Politique de confidentialité",
     "gerer": "Témoins de mesure"
+  },
+  "reservation": {
+    "titre": "Réserver une consultation gratuite en ligne",
+    "texte": "Pour une consultation gratuite de 30 minutes (prothèse, aligneurs, esthétique), choisissez directement une plage libre : vous recevez la confirmation par courriel. Pour un examen, un nettoyage ou une urgence, utilisez plutôt la demande ci-dessous.",
+    "titreCadre": "Réservation d'une consultation gratuite au Studio Dentaire De Facto",
+    "noteAvant": "Le calendrier ne s'affiche pas ? ",
+    "lienNouvelleFenetre": "Ouvrez la page de réservation dans une nouvelle fenêtre",
+    "noteApres": ", ou appelez le 514 863-7805."
   }
 }

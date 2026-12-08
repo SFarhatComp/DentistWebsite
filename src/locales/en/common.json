@@ -2290,5 +2290,13 @@
     "refuser": "Decline",
     "lien": "Privacy policy",
     "gerer": "Measurement cookies"
+  },
+  "reservation": {
+    "titre": "Book a free consultation online",
+    "texte": "For a free 30-minute consultation (dentures, clear aligners, cosmetic), pick an open slot directly: you get the confirmation by email. For an exam, a cleaning or an emergency, use the request form below instead.",
+    "titreCadre": "Book a free consultation at Studio Dentaire De Facto",
+    "noteAvant": "Calendar not showing? ",
+    "lienNouvelleFenetre": "Open the booking page in a new window",
+    "noteApres": ", or call 514 863-7805."
   }
 }
