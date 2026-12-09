@@ -26,6 +26,7 @@ export function FormulaireRappel({ lang }: { lang: Locale }) {
   const couvertures = getTranslationList(lang, "rdv.couvertures")
   const jours = getTranslationList(lang, "rdv.jours")
   const moments = getTranslationList(lang, "rdv.moments")
+  const consultations = getTranslationList(lang, "rdv.consultations")
 
   const [prereglages, setPrereglages] = useState<Record<string, string>>({})
   // On lit la chaine de requete apres l'affichage plutot qu'avec
@@ -123,6 +124,20 @@ export function FormulaireRappel({ lang }: { lang: Locale }) {
           ))}
         </select>
       </label>
+
+      {motifs.indexOf(depuisUrl("motif", motifs)) === 3 && (
+        <label className="flex-[1_1_100%]">
+          <span className={etiquette}>{t("rdv.champConsultation")}</span>
+          <select name="consultation" required defaultValue="" className={champ}>
+            <option value="" disabled>
+              —
+            </option>
+            {consultations.map((c) => (
+              <option key={c}>{c}</option>
+            ))}
+          </select>
+        </label>
+      )}
 
       <label className="flex-[1_1_240px]">
         <span className={etiquette}>{t("rdv.champJour")}</span>

@@ -1968,6 +1968,13 @@
       "Repair a tooth",
       "Other"
     ],
+    "champConsultation": "Which consultation?",
+    "consultations": [
+      "Denture",
+      "Aesthetics",
+      "Wisdom teeth",
+      "Clear aligners"
+    ],
     "jours": [
       "No preference",
       "Monday",

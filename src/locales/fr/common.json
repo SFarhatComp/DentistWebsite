@@ -1968,6 +1968,13 @@
       "Réparer une dent",
       "Autre"
     ],
+    "champConsultation": "Pour quelle consultation ?",
+    "consultations": [
+      "Prothèse",
+      "Esthétique",
+      "Dents de sagesse",
+      "Aligneurs transparents"
+    ],
     "jours": [
       "Peu importe",
       "Lundi",
