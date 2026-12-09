@@ -1968,6 +1968,8 @@
       "Réparer une dent",
       "Autre"
     ],
+    "offreConsultation": "Service de consultation : prix exceptionnel 0 $, prix régulier 105 $, jusqu'au 7 mars 2027.",
+    "consultationRecap": "Consultation de 30 min",
     "champConsultation": "Pour quelle consultation ?",
     "consultations": [
       "Prothèse",
