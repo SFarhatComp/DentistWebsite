@@ -833,7 +833,7 @@
     "bandeTexte": "Douleur, dent cassée, enflure ? Un rendez-vous le jour même est possible selon les disponibilités, pendant nos heures. Appelez le",
     "bandeLien": "Que faire en cas d'urgence →",
     "metaTitre": "Urgence dentaire à Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Rendez-vous le jour même selon les disponibilités, pendant nos heures. Consultation d'urgence gratuite, soins en sus.",
+    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Rendez-vous le jour même selon les disponibilités, pendant nos heures. Consultation d'urgence gratuite jusqu'au 7 mars 2027, soins en sus.",
     "surtitre": "[ Urgence ]",
     "titre": "Urgence dentaire à Ahuntsic",
     "chapeau1": "Douleur, dent cassée, enflure ? Appelez le",
@@ -866,7 +866,7 @@
         "montant": "En sus"
       }
     ],
-    "fraisNote": "La consultation d'urgence est gratuite : l'examen et une radiographie de la dent (périapicale, un cliché) si elle est utile. Prix régulier selon le guide des tarifs de l'ACDQ : 61 $ pour l'examen d'urgence et 44 $ pour la radiographie. Les soins faits pendant la visite sont en sus : on vous les explique, avec leur coût, avant de commencer.",
+    "fraisNote": "La consultation d'urgence est gratuite jusqu'au 7 mars 2027 : l'examen et une radiographie de la dent (périapicale, un cliché) si elle est utile. Prix régulier selon le guide des tarifs de l'ACDQ : 61 $ pour l'examen d'urgence et 44 $ pour la radiographie. Les soins faits pendant la visite sont en sus : on vous les explique, avec leur coût, avant de commencer.",
     "appelerTitre": "Situations pour lesquelles appeler",
     "appelerListe": [
       "Douleur dentaire forte ou qui vous réveille",
@@ -1051,7 +1051,7 @@
           "Aligneurs transparents",
           "Urgence"
         ],
-        "note": "Gratuite et sans engagement. Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus."
+        "note": "Gratuite et sans engagement. Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus. Offre valable jusqu'au 7 mars 2027."
       },
       {
         "num": "Environ 1 heure",
@@ -2099,7 +2099,7 @@
     "comprendNote": "En une visite d'environ 1 h 30.",
     "comprendPlus": "Une consultation gratuite de 30 minutes est aussi offerte pour une prothèse, l'esthétique, des dents de sagesse, des aligneurs transparents ou une urgence.",
     "comprendPasTitre": "Ne comprend pas",
-    "comprendPas": "Les traitements recommandés après la visite : vous recevez une estimation écrite avant de commencer. La consultation d'urgence est gratuite ; les soins faits pendant la visite sont en sus.",
+    "comprendPas": "Les traitements recommandés après la visite : vous recevez une estimation écrite avant de commencer. La consultation d'urgence est gratuite jusqu'au 7 mars 2027 ; les soins faits pendant la visite sont en sus.",
     "pratiqueTitre": "Infos pratiques",
     "adresse": "728, rue Fleury Est, Montréal",
     "heures": [
@@ -2138,10 +2138,10 @@
       "Un rapport écrit et illustré, à garder"
     ],
     "panoramique": "395 $ si une radiographie panoramique est indiquée.",
-    "note": "Les traitements recommandés après la visite ne sont pas inclus : vous recevez une estimation écrite avant de commencer. La consultation d'urgence est gratuite ; les soins faits pendant la visite sont en sus.",
+    "note": "Les traitements recommandés après la visite ne sont pas inclus : vous recevez une estimation écrite avant de commencer. La consultation d'urgence est gratuite jusqu'au 7 mars 2027 ; les soins faits pendant la visite sont en sus.",
     "consultTitre": "Consultation gratuite de 30 minutes",
     "consultTexte": "Pour une prothèse, des aligneurs transparents ou une retouche esthétique : le Dr Bader Ramdani, dentiste généraliste, regarde, puis vous explique les options et les coûts.",
-    "consultInclus": "Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus.",
+    "consultInclus": "Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus. Offre valable jusqu'au 7 mars 2027.",
     "consultLien": "En savoir plus",
     "visiteLien": "Voir la première visite"
   },
@@ -2150,7 +2150,7 @@
     "metaDescription": "Consultation gratuite de 30 minutes au Studio Dentaire [de facto], à Ahuntsic : une prothèse, l'esthétique, des dents de sagesse, des aligneurs transparents ou une urgence. Une radiographie incluse si utile. RCSD accepté.",
     "surtitre": "[ Consultation gratuite ]",
     "titre": "Consultation gratuite : prothèse, esthétique, dents de sagesse, aligneurs, urgence",
-    "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Une radiographie est incluse si elle est utile à votre cas.",
+    "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Une radiographie est incluse si elle est utile à votre cas. Offre valable jusqu'au 7 mars 2027.",
     "alt": "Le bureau du studio, où l'on regarde les images ensemble",
     "cta": "Réserver ma consultation",
     "projetsTitre": "Pour quel projet ?",
@@ -2228,6 +2228,10 @@
     "savoirTitre": "Bon à savoir",
     "savoir": [
       {
+        "titre": "Jusqu'au 7 mars 2027",
+        "texte": "La consultation est gratuite pour toute consultation réservée et faite d'ici le 7 mars 2027."
+      },
+      {
         "titre": "Ce qui est inclus",
         "texte": "30 minutes avec le dentiste, un examen ciblé, des photos, et une radiographie si elle est utile à votre cas."
       },
@@ -2241,7 +2245,7 @@
       },
       {
         "titre": "Une douleur ou une urgence ?",
-        "texte": "La consultation d'urgence est aussi gratuite : examen et une radiographie si elle est utile. Les soins faits pendant la visite sont en sus. Appelez le 514 863-7805."
+        "texte": "La consultation d'urgence est aussi gratuite jusqu'au 7 mars 2027 : examen et une radiographie si elle est utile. Les soins faits pendant la visite sont en sus. Appelez le 514 863-7805."
       }
     ],
     "bandeTitre": "Réservez votre consultation gratuite."
