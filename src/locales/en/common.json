@@ -308,7 +308,7 @@
       },
       {
         "title": "Audience measurement cookies",
-        "body": "If you accept, the site uses Google Analytics to measure its traffic: pages viewed, clicks on the phone number and requests sent, in aggregate. No health information or form content is sent. Without your consent, no measurement cookie is set. You can change your choice at any time through the “Measurement cookies” link at the bottom of every page."
+        "body": "If you accept, the site uses Google Analytics to measure its traffic (pages viewed, clicks on the phone number and requests sent, in aggregate) and Google Ads to learn whether a visit from one of our ads led to a call or a request. No health information or form content is sent. Without your consent, no measurement cookie is set. You can change your choice at any time through the “Measurement cookies” link at the bottom of every page."
       },
       {
         "title": "Person responsible for the protection of personal information",
@@ -638,7 +638,7 @@
         "Complete examination (new patient)",
         "Complete examination and cleaning (new patient)",
         "Dental emergency",
-        "Free consultation (dentures, aligners, aesthetics)",
+        "Free consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
         "Cleaning (studio patient)",
         "Denture",
         "Repair a tooth",
@@ -831,7 +831,7 @@
     "bandeTexte": "Pain, a broken tooth, swelling? A same-day appointment is possible, depending on availability, during our hours. Call",
     "bandeLien": "What to do in an emergency →",
     "metaTitre": "Dental emergency in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. Same-day appointment depending on availability, during our hours. Emergency examination $61.",
+    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. Same-day appointment depending on availability, during our hours. Free emergency consultation, care extra.",
     "surtitre": "[ Emergency ]",
     "titre": "Dental emergency in Ahuntsic",
     "chapeau1": "Pain, a broken tooth, swelling? Call",
@@ -856,15 +856,15 @@
     "fraisTitre": "The fees, in plain sight",
     "frais": [
       {
-        "libelle": "Emergency examination",
-        "montant": "$61"
+        "libelle": "Emergency consultation: examination and one X-ray of the tooth if it is useful",
+        "montant": "Free"
       },
       {
-        "libelle": "Radiograph of the tooth (periapical, one image), if needed",
-        "montant": "$44"
+        "libelle": "Care given during the visit",
+        "montant": "Extra"
       }
     ],
-    "fraisNote": "Regular price of a basic emergency appointment: $61 for the emergency examination, plus $44 if a radiograph of the tooth (periapical, one image) is needed. Depending on what is found, additional fees may apply for care given during the visit. We explain them before starting.",
+    "fraisNote": "The emergency consultation is free: the examination and one X-ray of the tooth (periapical, one image) if it is useful. Regular price according to the ACDQ fee guide: $61 for the emergency examination and $44 for the X-ray. Care given during the visit is extra: we explain it, with its cost, before starting.",
     "appelerTitre": "Situations to call about",
     "appelerListe": [
       "Severe dental pain, or pain that wakes you",
@@ -1044,10 +1044,12 @@
         "intro": "For a specific project:",
         "points": [
           "Dentures",
+          "Aesthetics",
+          "Wisdom teeth",
           "Clear aligners",
-          "Aesthetics"
+          "Emergency"
         ],
-        "note": "Free, with no commitment. One X-ray is included if it is useful for your case. Treatments are not included. Offer valid until March 7, 2027."
+        "note": "Free, with no commitment. One X-ray is included if it is useful for your case. Treatments are not included."
       },
       {
         "num": "About 1 hour",
@@ -1957,7 +1959,7 @@
       "Complete examination (new patient)",
       "Complete examination and cleaning (new patient)",
       "Dental emergency",
-      "Free consultation (dentures, aligners, aesthetics)",
+      "Free consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
       "Cleaning (studio patient)",
       "Denture",
       "Repair a tooth",
@@ -2006,7 +2008,7 @@
         "enLigne": "Yes"
       },
       {
-        "motif": "Free consultation (dentures, aligners, aesthetics)",
+        "motif": "Free consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
         "duree": "30 min",
         "enLigne": "Yes"
       },
@@ -2073,9 +2075,9 @@
       "A written, illustrated report to keep"
     ],
     "comprendNote": "In one visit of about an hour and a half.",
-    "comprendPlus": "A free 30-minute consultation is also offered for dentures, clear aligners or aesthetics.",
+    "comprendPlus": "A free 30-minute consultation is also offered for dentures, aesthetics, wisdom teeth, clear aligners or an emergency.",
     "comprendPasTitre": "Does not include",
-    "comprendPas": "Treatments recommended after the visit: you receive a written estimate before starting. The emergency examination stays at the usual fee.",
+    "comprendPas": "Treatments recommended after the visit: you receive a written estimate before starting. The emergency consultation is free; care given during the visit is extra.",
     "pratiqueTitre": "Practical information",
     "adresse": "728 Fleury Street East, Montreal",
     "heures": [
@@ -2114,19 +2116,19 @@
       "A written, illustrated report to keep"
     ],
     "panoramique": "$395 if a panoramic X-ray is indicated.",
-    "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting. The emergency examination stays at the usual fee.",
+    "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting. The emergency consultation is free; care given during the visit is extra.",
     "consultTitre": "Free 30-minute consultation",
     "consultTexte": "For dentures, clear aligners or an aesthetic touch-up: Dr Bader Ramdani, general dentist, takes a look, then explains your options and the costs.",
-    "consultInclus": "One X-ray is included if it is useful for your case. Treatments are not included. Offer valid until March 7, 2027.",
+    "consultInclus": "One X-ray is included if it is useful for your case. Treatments are not included.",
     "consultLien": "Learn more",
     "visiteLien": "See the first visit"
   },
   "consultations": {
-    "metaTitre": "Free consultation in Ahuntsic: dentures, aligners, aesthetics | Studio Dentaire [de facto]",
-    "metaDescription": "Free 30-minute consultation at Studio Dentaire [de facto] in Ahuntsic: dentures, clear aligners or aesthetics. One X-ray included if useful. CDCP accepted.",
+    "metaTitre": "Free consultation in Ahuntsic: dentures, aesthetics, wisdom teeth, aligners, emergency | Studio Dentaire [de facto]",
+    "metaDescription": "Free 30-minute consultation at Studio Dentaire [de facto] in Ahuntsic: dentures, aesthetics, wisdom teeth, clear aligners or an emergency. One X-ray included if useful. CDCP accepted.",
     "surtitre": "[ Free consultation ]",
-    "titre": "Free consultation: dentures, aligners, aesthetics",
-    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. One X-ray is included if it is useful for your case. Offer valid until March 7, 2027.",
+    "titre": "Free consultation: dentures, aesthetics, wisdom teeth, aligners, emergency",
+    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. One X-ray is included if it is useful for your case.",
     "alt": "The studio office, where we look at the images together",
     "cta": "Book my consultation",
     "projetsTitre": "For which project?",
@@ -2160,6 +2162,26 @@
           "Veneers",
           "Shape touch-ups"
         ]
+      },
+      {
+        "num": "Wisdom teeth",
+        "titre": "Wisdom teeth that raise questions.",
+        "intro": "A wisdom tooth that hurts, is poorly positioned or worries you.",
+        "points": [
+          "Examination of the tooth and gum",
+          "One X-ray if it is useful",
+          "Extraction at the studio, or referral if your case calls for it"
+        ]
+      },
+      {
+        "num": "Emergency",
+        "titre": "Pain or a broken tooth.",
+        "intro": "Pain, swelling, a fractured tooth, a loose crown.",
+        "points": [
+          "Emergency examination",
+          "One X-ray of the tooth if it is useful",
+          "Care given during the visit is extra"
+        ]
       }
     ],
     "etapesTitre": "How it works",
@@ -2184,10 +2206,6 @@
     "savoirTitre": "Good to know",
     "savoir": [
       {
-        "titre": "Until March 7, 2027",
-        "texte": "The consultation is free when booked and held by March 7, 2027."
-      },
-      {
         "titre": "What is included",
         "texte": "30 minutes with the dentist, a focused examination, photos, and an X-ray if it is useful for your case."
       },
@@ -2201,7 +2219,7 @@
       },
       {
         "titre": "Pain or an emergency?",
-        "texte": "The free consultation is not meant for emergencies. The emergency examination is at the usual fee: call 514 863-7805."
+        "texte": "The emergency consultation is also free: an examination and one X-ray if it is useful. Care given during the visit is extra. Call 514 863-7805."
       }
     ],
     "bandeTitre": "Book your free consultation."
@@ -2290,7 +2308,7 @@
   },
   "mesure": {
     "titre": "Audience measurement",
-    "texte": "With your consent, we use Google Analytics to count visits and learn which pages help our patients. No health information is sent. Without your consent, nothing is measured.",
+    "texte": "With your consent, we use Google Analytics and Google Ads to count visits, learn which pages help our patients and which of our ads lead to an appointment. No health information is sent. Without your consent, nothing is measured.",
     "accepter": "Accept",
     "refuser": "Decline",
     "lien": "Privacy policy",
