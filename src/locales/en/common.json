@@ -1193,7 +1193,7 @@
   "liensExternes": {
     "rcsd": "https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html",
     "ramq": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie/soins-dentaires",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto%2C+728+rue+Fleury+Est%2C+Montr%C3%A9al+QC+H2C+1P1",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto&query_place_id=ChIJEfgA87kZyUwRwwGvP4RCgbg",
     "instagram": "https://www.instagram.com/de.facto.studio/"
   },
   "servicesPage": {
@@ -1760,6 +1760,7 @@
     ],
     "heuresNote": "Closed on public holidays.",
     "carteItineraire": "Directions in Google Maps",
+    "carteFiche": "Our Google profile",
     "carteTitreCadre": "Map of 728 Fleury Street East, Montreal",
     "carteNote": "The map is provided by Google, which places cookies on your device.",
     "venirTitre": "Coming to the studio",

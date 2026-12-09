@@ -109,6 +109,7 @@ export default async function ContactPage(props: { params: Promise<{ lang: strin
               note={t("contactPage.carteNote")}
               itineraire={t("contactPage.carteItineraire")}
               titreCadre={t("contactPage.carteTitreCadre")}
+              fiche={t("contactPage.carteFiche")}
             />
           </div>
         </div>
