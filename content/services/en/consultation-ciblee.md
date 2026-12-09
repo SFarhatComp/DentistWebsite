@@ -1,7 +1,7 @@
 ---
 slug: consultation-ciblee
 title: 'Targeted consultation service'
-shortDescription: 'Free consultation for new patients: dentures, aesthetics, wisdom teeth, aligners or an emergency. One X-ray included if useful.'
+shortDescription: 'Free consultation: dentures, aesthetics, wisdom teeth, aligners or an emergency. One X-ray included if useful.'
 surtitre: '[ Examinations and consultations ]'
 intro: >-
   A 30-minute appointment for one specific question: a denture, an aesthetic

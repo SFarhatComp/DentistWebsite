@@ -62,7 +62,7 @@ export function HeroAccueil({ lang }: { lang: Locale }) {
             </a>
           </div>
 
-          {/* Offre aux nouveaux patients : consultation et urgence gratuites.
+          {/* Offre d'ouverture : consultation et urgence gratuites.
               La mention du prix régulier et de la date de fin suit les règles
               de publicité de l'ODQ et doit rester visible avec l'offre. */}
           <div className="mt-10 max-w-[680px]">
