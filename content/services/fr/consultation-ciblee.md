@@ -1,7 +1,7 @@
 ---
 slug: consultation-ciblee
 title: 'Service de consultation ciblée'
-shortDescription: '30 minutes pour un aspect précis. Gratuite pour une prothèse, des aligneurs transparents ou l''esthétique ; une radiographie incluse si elle est utile.'
+shortDescription: 'Consultation gratuite pour les nouveaux patients : prothèse, esthétique, dents de sagesse, aligneurs ou urgence. Une radiographie incluse si elle est utile.'
 surtitre: '[ Examens et consultations ]'
 intro: >-
   Un rendez-vous de 30 minutes pour une question précise : une prothèse, un

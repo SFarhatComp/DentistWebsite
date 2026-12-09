@@ -630,7 +630,25 @@
           "num": "III",
           "nom": "The integrated dental laboratory"
         }
-      ]
+      ],
+      "offre": {
+        "surtitre": "New patients · until March 7, 2027",
+        "items": [
+          {
+            "titre": "Free consultation",
+            "texte": "Dentures, aesthetics, wisdom teeth or aligners: a 30-minute appointment where Dr Ramdani examines and explains your options and their costs.",
+            "lien": "Book my consultation",
+            "motif": "consultation"
+          },
+          {
+            "titre": "Emergency: free consultation",
+            "texte": "Pain, a broken tooth, swelling: same-day appointment depending on availability. The exam, and an X-ray of the tooth if it is useful, are free.",
+            "lien": "Book an emergency",
+            "motif": "urgence"
+          }
+        ],
+        "mention": "Consultation service for new patients: exceptional price $0, regular price $105, until March 7, 2027. Treatments are not included."
+      }
     },
     "reservation": {
       "motifLabel": "Reason",
@@ -641,8 +659,8 @@
       "motifs": [
         "Complete examination (new patient)",
         "Complete examination and cleaning (new patient)",
-        "Dental emergency",
-        "30-min consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
+        "Dental emergency (free consultation for new patients)",
+        "Free consultation for new patients (dentures, aesthetics, wisdom teeth, aligners, emergency)",
         "Cleaning (studio patient)",
         "Denture",
         "Repair a tooth",
@@ -802,7 +820,7 @@
       ]
     },
     "metaTitre": "Dentist in Ahuntsic, Montreal | Studio Dentaire [de facto]",
-    "metaDescription": "Independent dental studio in Ahuntsic. Dr Bader Ramdani, general dentist. 30-minute consultation, complete first visit, emergencies, laboratory on site. CDCP accepted.",
+    "metaDescription": "Dentist in Ahuntsic. Free consultation and emergency consultation for new patients (regular price $105) until March 7, 2027. Dr Bader Ramdani, general dentist. CDCP accepted.",
     "atouts": {
       "surtitre": "[ At the studio ]",
       "titre": "Understand before treating",
@@ -832,10 +850,10 @@
   },
   "urgence": {
     "bandeTitre": "Dental emergency",
-    "bandeTexte": "Pain, a broken tooth, swelling? A same-day appointment is possible, depending on availability, during our hours. Call",
+    "bandeTexte": "Pain, a broken tooth, swelling? Free emergency consultation for new patients. A same-day appointment is possible, depending on availability, during our hours. Call",
     "bandeLien": "What to do in an emergency →",
-    "metaTitre": "Dental emergency in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. Same-day appointment depending on availability, during our hours. Emergency consultation service: exceptional price $0, regular price $105, until March 7, 2027.",
+    "metaTitre": "Dental emergency in Ahuntsic: free consultation for new patients | Studio Dentaire [de facto]",
+    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. Free emergency consultation for new patients (regular price $105) until March 7, 2027. Same-day appointment depending on availability.",
     "surtitre": "[ Emergency ]",
     "titre": "Dental emergency in Ahuntsic",
     "chapeau1": "Pain, a broken tooth, swelling? Call",
@@ -861,14 +879,14 @@
     "frais": [
       {
         "libelle": "Emergency consultation service: examination, and an X-ray of the tooth if it is useful",
-        "montant": "Exceptional price $0, regular price $105, until March 7, 2027"
+        "montant": "Exceptional price $0 for new patients, regular price $105, until March 7, 2027"
       },
       {
         "libelle": "Care given during the visit",
         "montant": "Extra, explained beforehand"
       }
     ],
-    "fraisNote": "Consultation service: exceptional price $0, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. It includes the examination and one X-ray of the tooth (periapical, one image) if it is useful. Regular price according to the ACDQ fee guide: $61 for the examination and $44 for the X-ray. Care given during the visit is extra: we explain it, with its cost, before starting.",
+    "fraisNote": "Consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. It includes the examination and one X-ray of the tooth (periapical, one image) if it is useful. Regular price according to the ACDQ fee guide: $61 for the examination and $44 for the X-ray. Care given during the visit is extra: we explain it, with its cost, before starting.",
     "appelerTitre": "Situations to call about",
     "appelerListe": [
       "Severe dental pain, or pain that wakes you",
@@ -1001,7 +1019,7 @@
   },
   "visite": {
     "metaTitre": "First dental visit in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $301 for the complete examination, cleaning and an illustrated report, or a 30-minute consultation. What to bring, coverage and payment.",
+    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $301 for the complete examination, cleaning and an illustrated report, or a free consultation for new patients. What to bring, coverage and payment.",
     "surtitre": "[ First visit ]",
     "titre": "Your first visit to the dentist, in Ahuntsic",
     "intro": "A complete oral health assessment. We listen, we examine, we explain. You leave with a written summary and advice suited to you, with no obligation to proceed.",
@@ -1053,7 +1071,7 @@
           "Clear aligners",
           "Emergency"
         ],
-        "note": "Consultation service: exceptional price $0, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. No commitment. Treatments are not included."
+        "note": "Consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. No commitment. Treatments are not included."
       },
       {
         "num": "About 1 hour",
@@ -1963,14 +1981,14 @@
     "motifs": [
       "Complete examination (new patient)",
       "Complete examination and cleaning (new patient)",
-      "Dental emergency",
-      "30-min consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
+      "Dental emergency (free consultation for new patients)",
+      "Free consultation for new patients (dentures, aesthetics, wisdom teeth, aligners, emergency)",
       "Cleaning (studio patient)",
       "Denture",
       "Repair a tooth",
       "Other"
     ],
-    "offreConsultation": "Consultation service: exceptional price $0, regular price $105, until March 7, 2027.",
+    "offreConsultation": "Consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027.",
     "consultationRecap": "30-min consultation",
     "champConsultation": "Which consultation?",
     "consultations": [
@@ -2078,7 +2096,7 @@
   },
   "nouveauPatient": {
     "metaTitre": "Dentist in Ahuntsic accepting new patients",
-    "metaDescription": "Complete first visit for $301: examination, cleaning, 30 minutes at the office and an illustrated written report. Studio Dentaire [de facto], in Ahuntsic, accepts new patients.",
+    "metaDescription": "Complete first visit for $301: examination, cleaning and an illustrated written report. Free consultation and emergency consultation for new patients. Studio Dentaire [de facto], in Ahuntsic.",
     "titre": "Dentist in Ahuntsic accepting new patients",
     "intro": "A complete first visit of about an hour and a half: examination, cleaning, then 30 minutes at the office to look at everything together. You decide what comes next.",
     "atouts": [
@@ -2101,7 +2119,7 @@
       "A written, illustrated report to keep"
     ],
     "comprendNote": "In one visit of about an hour and a half.",
-    "comprendPlus": "A 30-minute consultation is also offered. Consultation service: exceptional price $0, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations.",
+    "comprendPlus": "A 30-minute consultation is also offered. Consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations.",
     "comprendPasTitre": "Does not include",
     "comprendPas": "Treatments recommended after the visit: you receive a written estimate before starting.",
     "pratiqueTitre": "Practical information",
@@ -2145,16 +2163,16 @@
     "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting.",
     "consultTitre": "30-minute consultation",
     "consultTexte": "For dentures, aesthetics, wisdom teeth, clear aligners or an emergency: Dr Bader Ramdani, general dentist, takes a look, then explains the options and their costs.",
-    "consultInclus": "Consultation service: exceptional price $0, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. Treatments are not included.",
+    "consultInclus": "Consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. Treatments are not included.",
     "consultLien": "Learn more",
     "visiteLien": "See the first visit"
   },
   "consultations": {
-    "metaTitre": "Consultation in Ahuntsic: dentures, aesthetics, wisdom teeth, aligners, emergency | Studio Dentaire [de facto]",
-    "metaDescription": "30-minute consultation in Ahuntsic: dentures, aesthetics, wisdom teeth, aligners or an emergency. Consultation service: exceptional price $0, regular price $105, until March 7, 2027.",
+    "metaTitre": "Free dental consultation in Ahuntsic for new patients | Studio Dentaire [de facto]",
+    "metaDescription": "Free consultation for new patients in Ahuntsic: dentures, aesthetics, wisdom teeth, aligners or an emergency. Regular price $105, offer valid until March 7, 2027.",
     "surtitre": "[ Consultation ]",
     "titre": "Consultation: dentures, aesthetics, wisdom teeth, aligners, emergency",
-    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. Consultation service: exceptional price $0, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations.",
+    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. Consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations.",
     "alt": "The studio office, where we look at the images together",
     "cta": "Book my consultation",
     "projetsTitre": "For which project?",
@@ -2233,7 +2251,7 @@
     "savoir": [
       {
         "titre": "Exceptional price until March 7, 2027",
-        "texte": "Consultation service: exceptional price $0, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. For any consultation booked and held by March 7, 2027."
+        "texte": "Consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027. Includes emergency, aesthetic, denture, wisdom teeth and aligner consultations. For any consultation booked and held by March 7, 2027."
       },
       {
         "titre": "What is included",
@@ -2249,14 +2267,14 @@
       },
       {
         "titre": "Pain or an emergency?",
-        "texte": "Emergency consultation service: exceptional price $0, regular price $105, until March 7, 2027 (examination, and an X-ray if it is useful). Care given during the visit is extra. Call 514 863-7805."
+        "texte": "Emergency consultation service: exceptional price $0 for new patients, regular price $105, until March 7, 2027 (examination, and an X-ray if it is useful). Care given during the visit is extra. Call 514 863-7805."
       }
     ],
     "bandeTitre": "Book your consultation."
   },
   "couronnes": {
     "metaTitre": "Crowns, bridges and dentures in Ahuntsic, laboratory on site | Studio Dentaire [de facto]",
-    "metaDescription": "Crowns, bridges and dentures designed and made in the laboratory of Studio Dentaire [de facto], in Ahuntsic. 30-minute consultation. CDCP accepted.",
+    "metaDescription": "Crowns, bridges and dentures designed and made in the laboratory of Studio Dentaire [de facto], in Ahuntsic. Free consultation for new patients. CDCP accepted.",
     "surtitre": "[ Crowns, bridges and dentures ]",
     "titre": "Crown, bridge and denture service in Ahuntsic",
     "intro": "The pieces are designed and made in the studio's laboratory. Dr Bader Ramdani, general dentist, follows every step, from the examination to the fitting.",
@@ -2300,7 +2318,7 @@
       {
         "num": "1",
         "titre": "The consultation.",
-        "intro": "30 minutes: we take a look and explain the options. Exceptional price $0, regular price $105, until March 7, 2027."
+        "intro": "30 minutes: we take a look and explain the options. Exceptional price $0 for new patients, regular price $105, until March 7, 2027."
       },
       {
         "num": "2",
@@ -2346,7 +2364,7 @@
   },
   "reservation": {
     "titre": "Book a consultation",
-    "texte": "30-minute consultation (dentures, aesthetics, wisdom teeth, aligners, emergency), exceptional price $0, regular price $105, until March 7, 2027: choose a free date and time, leave your details, and our receptionist calls you back to confirm.",
+    "texte": "30-minute consultation (dentures, aesthetics, wisdom teeth, aligners, emergency), exceptional price $0 for new patients, regular price $105, until March 7, 2027: choose a free date and time, leave your details, and our receptionist calls you back to confirm.",
     "titreCadre": "Book a consultation at Studio Dentaire De Facto",
     "noteAvant": "Calendar not showing? ",
     "lienNouvelleFenetre": "Open the booking page in a new window",
