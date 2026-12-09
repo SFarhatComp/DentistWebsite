@@ -605,7 +605,9 @@
     "raisonSociale": "Studio Dentaire [de facto] · Dr Bader Ramdani, general dentist",
     "responsableLoi25": "Privacy officer: Dr Bader Ramdani, general dentist · info@studiodefacto.ca · 514 863-7805",
     "avisClinique": "The information on this site is general and does not replace a dental examination.",
-    "instagram": "Instagram: @de.facto.studio"
+    "instagram": "Instagram: @de.facto.studio",
+    "lienFamille": "Family dentist",
+    "lienSoir": "Open evenings"
   },
   "accueil": {
     "hero": {
@@ -1424,8 +1426,8 @@
     "encadreTexte": "Every treatment begins with an examination and a clear explanation. You decide what comes next."
   },
   "apropos": {
-    "metaTitre": "About — Studio Dentaire [de facto]",
-    "metaDescription": "An independent dental studio on Fleury Street East, in Ahuntsic. Dr Bader Ramdani, general dentist, with an integrated dental laboratory.",
+    "metaTitre": "Dr Bader Ramdani, dentist in Ahuntsic, Montreal | Studio Dentaire [de facto]",
+    "metaDescription": "Dr Bader Ramdani, general dentist in Ahuntsic, Montreal. Université Laval graduate, member of the Ordre des dentistes du Québec. Independent dental studio with an integrated dental laboratory on Fleury Street East.",
     "surtitre": "[ About ]",
     "titre": "About Studio Dentaire [de facto]",
     "intro": "Studio Dentaire [de facto] is an independent studio on Fleury Street East, in Ahuntsic. We designed the place to take the time: an office to talk, bright rooms to treat, an integrated dental laboratory to build.",
@@ -1485,8 +1487,8 @@
     },
     "blocs": [
       {
-        "titre": "The dentist",
-        "texte": "Dr Bader Ramdani, general dentist, born in Montreal. A 2021 doctor of dental medicine from Université Laval in Quebec City, he is a member of the Ordre des dentistes du Québec. He founded Studio [de facto] in Ahuntsic, with an integrated dental laboratory, to give himself the time to examine, to explain and to treat. He sees patients in French, English and Arabic."
+        "titre": "The dentist, Dr Bader Ramdani",
+        "texte": "Dr Bader Ramdani, general dentist, born in Montreal and raised in the Saint-Michel neighbourhood. A 2021 doctor of dental medicine from Université Laval in Quebec City, he is a member of the Ordre des dentistes du Québec. He founded Studio [de facto] in Ahuntsic, with an integrated dental laboratory, to give himself the time to examine, to explain and to treat. He also visits community organizations across Montreal to give free dental education workshops. He sees patients in French, English and Arabic."
       },
       {
         "titre": "The studio team",

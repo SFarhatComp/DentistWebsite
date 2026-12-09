@@ -103,7 +103,8 @@ const jsonLd = {
     { "@type": "AdministrativeArea", name: "Ahuntsic-Cartierville" },
   ],
   medicalSpecialty: "Dentistry",
-  founder: { "@type": "Person", name: "Dr Bader Ramdani", jobTitle: "Dentiste généraliste" },
+  founder: { "@id": `${SITE}/#dr-bader-ramdani` },
+  employee: { "@id": `${SITE}/#dr-bader-ramdani` },
   // Du lundi au jeudi 12 h – 20 h, samedi 10 h – 14 h (horaire du 6 décembre 2026).
   openingHoursSpecification: [
     { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "12:00", closes: "20:00" },
@@ -118,6 +119,34 @@ const jsonLd = {
   ],
 }
 
+/* --------------------------------------------------------------------------
+ * Le dentiste, en donnees structurees.
+ *
+ * Une fiche Person distincte, reliee au studio par son @id, permet a Google
+ * d'associer la recherche « Dr Bader Ramdani » au site. Son adresse est
+ * l'ancre du bloc « Le dentiste » de la page a propos.
+ * ----------------------------------------------------------------------- */
+const dentisteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${SITE}/#dr-bader-ramdani`,
+  name: "Dr Bader Ramdani",
+  givenName: "Bader",
+  familyName: "Ramdani",
+  honorificPrefix: "Dr",
+  jobTitle: "Dentiste généraliste",
+  description:
+    "Dentiste generaliste a Ahuntsic, Montreal. Ne a Montreal, a grandi dans le quartier Saint-Michel. Diplome en medecine dentaire de l'Universite Laval (2021), membre de l'Ordre des dentistes du Quebec. Fondateur du Studio Dentaire De Facto. Donne gratuitement des ateliers d'education dentaire dans les organismes communautaires de Montreal.",
+  url: `${SITE}/fr/a-propos#dr-bader-ramdani`,
+  worksFor: { "@id": `${SITE}/#studio` },
+  workLocation: { "@id": `${SITE}/#studio` },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Université Laval" },
+  memberOf: { "@type": "Organization", name: "Ordre des dentistes du Québec", url: "https://www.odq.qc.ca" },
+  knowsLanguage: ["fr", "en", "ar"],
+  homeLocation: { "@type": "Place", name: "Saint-Michel, Montréal" },
+  telephone: "+1-514-863-7805",
+}
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr" className={`${cormorant.variable} ${inter.variable} ${leagueSpartan.variable}`}>
@@ -129,6 +158,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, String.fromCharCode(92) + "u003c") }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(dentisteJsonLd).replace(/</g, String.fromCharCode(92) + "u003c") }}
         />
       </head>
       <body>

@@ -44,8 +44,12 @@ export default async function AProposPage(props: { params: Promise<{ lang: strin
 
       <section className="bg-background">
         <div className="mx-auto flex max-w-page flex-wrap gap-x-16 gap-y-12 px-[clamp(16px,5vw,56px)] py-24">
-          {/* Titre à gauche, texte à droite : la ligne entière est occupée. */}
-          <div className="grid flex-[1_1_100%] gap-x-16 gap-y-4 border-t border-foreground pt-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
+          {/* Titre à gauche, texte à droite : la ligne entière est occupée. L'ancre
+              sert d'adresse au dentiste dans les données structurées. */}
+          <div
+            id="dr-bader-ramdani"
+            className="grid flex-[1_1_100%] scroll-mt-28 gap-x-16 gap-y-4 border-t border-foreground pt-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]"
+          >
             <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
               {dentiste.titre}
             </h2>
