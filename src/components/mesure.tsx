@@ -14,14 +14,29 @@ import type { Locale } from "@/types"
  * refuser est aussi simple qu'accepter, et le choix se change en tout temps
  * par le lien « Témoins de mesure » du pied de page.
  *
- * Rien ne s'affiche si NEXT_PUBLIC_GA_ID n'est pas défini.
+ * Rien ne s'affiche si ni NEXT_PUBLIC_GA_ID ni NEXT_PUBLIC_GADS_ID ne sont
+ * définis.
  *
  * Deux événements, sans aucun contenu de formulaire :
  *  - clic_telephone : un clic sur un lien tel:
  *  - demande_envoyee : l'arrivée sur la page /merci
+ *
+ * Google Ads (facultatif) : avec NEXT_PUBLIC_GADS_ID (« AW-… ») et les
+ * libellés de conversion, les mêmes deux gestes sont aussi transmis comme
+ * conversions Google Ads, sous le même consentement.
  * ----------------------------------------------------------------------- */
 
-const ID = process.env.NEXT_PUBLIC_GA_ID
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID
+const ADS_ID = process.env.NEXT_PUBLIC_GADS_ID
+const ADS_TEL = process.env.NEXT_PUBLIC_GADS_LABEL_TEL
+const ADS_DEMANDE = process.env.NEXT_PUBLIC_GADS_LABEL_DEMANDE
+/** Le premier identifiant défini charge le script ; l'autre s'y ajoute par « config ». */
+const ID = GA_ID || ADS_ID
+
+function conversionAds(libelle: string | undefined) {
+  if (!ADS_ID || !libelle) return
+  window.gtag?.("event", "conversion", { send_to: `${ADS_ID}/${libelle}` })
+}
 const CLE = "defacto-mesure"
 const EVENEMENT_GERER = "defacto:gerer-mesure"
 
@@ -60,7 +75,8 @@ function chargerGa(id: string) {
     window.dataLayer!.push(arguments)
   }
   window.gtag("js", new Date())
-  window.gtag("config", id)
+  if (GA_ID) window.gtag("config", GA_ID)
+  if (ADS_ID) window.gtag("config", ADS_ID)
   const s = document.createElement("script")
   s.async = true
   s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`
@@ -103,7 +119,9 @@ export function Mesure({ lang }: { lang: Locale }) {
     chargerGa(ID)
     const clic = (e: MouseEvent) => {
       const lien = (e.target as Element | null)?.closest?.('a[href^="tel:"]')
-      if (lien) window.gtag?.("event", "clic_telephone", { page_path: window.location.pathname })
+      if (!lien) return
+      if (GA_ID) window.gtag?.("event", "clic_telephone", { page_path: window.location.pathname })
+      conversionAds(ADS_TEL)
     }
     document.addEventListener("click", clic)
     return () => document.removeEventListener("click", clic)
@@ -112,7 +130,9 @@ export function Mesure({ lang }: { lang: Locale }) {
   // Une demande envoyée mène toujours à /merci.
   useEffect(() => {
     if (!ID || choix !== "oui" || !chemin) return
-    if (/\/merci\/?$/.test(chemin)) window.gtag?.("event", "demande_envoyee", { langue: lang })
+    if (!/\/merci\/?$/.test(chemin)) return
+    if (GA_ID) window.gtag?.("event", "demande_envoyee", { langue: lang })
+    conversionAds(ADS_DEMANDE)
   }, [chemin, choix, lang])
 
   if (!ID || !pret || !ouvert) return null

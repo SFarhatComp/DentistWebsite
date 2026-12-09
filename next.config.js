@@ -10,7 +10,7 @@
  * CSP sans nonce, pour garder les pages pré-rendues (rapides et mises en
  * cache) : 'unsafe-inline' reste donc permis pour les scripts, mais toutes
  * les autres portes sont fermées — aucune origine externe hors Google
- * Analytics (après consentement) et la carte Google, aucun <object>, aucune
+ * Analytics et Google Ads (après consentement) et la carte Google, aucun <object>, aucune
  * soumission de formulaire ailleurs que sur le site, aucun encadrement du
  * site par un tiers.
  * ----------------------------------------------------------------------- */
@@ -19,12 +19,12 @@ const isDev = process.env.NODE_ENV === "development"
 
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com https://*.googleusercontent.com https://maps.gstatic.com https://maps.googleapis.com",
+  "img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com https://*.googleusercontent.com https://maps.gstatic.com https://maps.googleapis.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://www.google.ca",
   "font-src 'self' data:",
   // centre.studiodefacto.ca : Ethos (copie directe des demandes, questionnaire de santé).
-  "connect-src 'self' https://centre.studiodefacto.ca https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
+  "connect-src 'self' https://centre.studiodefacto.ca https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com",
   // calendar.google.com : page de réservation de la consultation gratuite.
   "frame-src https://www.google.com https://maps.google.com https://calendar.google.com",
   "media-src 'self'",
