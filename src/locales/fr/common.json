@@ -640,7 +640,7 @@
         "Examen complet (nouveau patient)",
         "Examen complet et nettoyage (nouveau patient)",
         "Urgence dentaire",
-        "Consultation gratuite (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
+        "Consultation de 30 min (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
         "Nettoyage (patient du studio)",
         "Prothèse",
         "Réparer une dent",
@@ -800,7 +800,7 @@
       ]
     },
     "metaTitre": "Dentiste à Ahuntsic, Montréal | Studio Dentaire [de facto]",
-    "metaDescription": "Studio dentaire indépendant à Ahuntsic. Dr Bader Ramdani, dentiste généraliste. Consultation gratuite de 30 minutes, première visite complète, urgences, laboratoire sur place. RCSD accepté.",
+    "metaDescription": "Studio dentaire indépendant à Ahuntsic. Dr Bader Ramdani, dentiste généraliste. Consultation de 30 minutes, première visite complète, urgences, laboratoire sur place. RCSD accepté.",
     "atouts": {
       "surtitre": "[ Au studio ]",
       "titre": "Comprendre avant de traiter",
@@ -833,7 +833,7 @@
     "bandeTexte": "Douleur, dent cassée, enflure ? Un rendez-vous le jour même est possible selon les disponibilités, pendant nos heures. Appelez le",
     "bandeLien": "Que faire en cas d'urgence →",
     "metaTitre": "Urgence dentaire à Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Rendez-vous le jour même selon les disponibilités, pendant nos heures. Consultation d'urgence gratuite jusqu'au 7 mars 2027, soins en sus.",
+    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Rendez-vous le jour même selon les disponibilités, pendant nos heures. Examen d'urgence : 0 $ jusqu'au 7 mars 2027 (prix régulier 61 $).",
     "surtitre": "[ Urgence ]",
     "titre": "Urgence dentaire à Ahuntsic",
     "chapeau1": "Douleur, dent cassée, enflure ? Appelez le",
@@ -858,12 +858,16 @@
     "fraisTitre": "Les frais, en toute transparence",
     "frais": [
       {
-        "libelle": "Consultation d'urgence : examen et une radiographie de la dent si elle est utile",
-        "montant": "Gratuite"
+        "libelle": "Examen d'urgence",
+        "montant": "0 $ jusqu'au 7 mars 2027 (prix régulier : 61 $)"
+      },
+      {
+        "libelle": "Radiographie de la dent (périapicale, un cliché), si elle est utile",
+        "montant": "0 $ jusqu'au 7 mars 2027 (prix régulier : 44 $)"
       },
       {
         "libelle": "Soins faits pendant la visite",
-        "montant": "En sus"
+        "montant": "En sus, expliqués avant"
       }
     ],
     "fraisNote": "La consultation d'urgence est gratuite jusqu'au 7 mars 2027 : l'examen et une radiographie de la dent (périapicale, un cliché) si elle est utile. Prix régulier selon le guide des tarifs de l'ACDQ : 61 $ pour l'examen d'urgence et 44 $ pour la radiographie. Les soins faits pendant la visite sont en sus : on vous les explique, avec leur coût, avant de commencer.",
@@ -999,7 +1003,7 @@
   },
   "visite": {
     "metaTitre": "Première visite chez le dentiste à Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Votre première visite au Studio Dentaire [de facto] : 301 $ pour l'examen complet, le nettoyage et un rapport illustré, ou une consultation gratuite de 30 minutes. Quoi apporter, couverture et paiement.",
+    "metaDescription": "Votre première visite au Studio Dentaire [de facto] : 301 $ pour l'examen complet, le nettoyage et un rapport illustré, ou une consultation de 30 minutes. Quoi apporter, couverture et paiement.",
     "surtitre": "[ Première visite ]",
     "titre": "Votre première visite chez le dentiste, à Ahuntsic",
     "intro": "Un bilan bucco-dentaire complet. On vous écoute, on examine, on explique. Vous repartez avec un résumé écrit et des conseils adaptés, sans obligation de traitement.",
@@ -1041,8 +1045,8 @@
     "commencerIntro": "Choisissez le rendez-vous qui correspond à votre besoin.",
     "commencer": [
       {
-        "num": "30 minutes · gratuite",
-        "titre": "Consultation gratuite.",
+        "num": "30 minutes",
+        "titre": "Consultation.",
         "intro": "Pour un projet précis :",
         "points": [
           "Prothèse",
@@ -1051,7 +1055,7 @@
           "Aligneurs transparents",
           "Urgence"
         ],
-        "note": "Gratuite et sans engagement. Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus. Offre valable jusqu'au 7 mars 2027."
+        "note": "Gratuite jusqu'au 7 mars 2027, sans engagement. Prix régulier : 61 $ pour l'examen, plus 44 $ si une radiographie est utile. Les traitements ne sont pas inclus."
       },
       {
         "num": "Environ 1 heure",
@@ -1188,7 +1192,7 @@
         "texte": "Plan de traitement et de prévention"
       }
     ],
-    "offresTitre": "La consultation gratuite et la première visite"
+    "offresTitre": "La consultation et la première visite"
   },
   "liensExternes": {
     "rcsd": "https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html",
@@ -1962,7 +1966,7 @@
       "Examen complet (nouveau patient)",
       "Examen complet et nettoyage (nouveau patient)",
       "Urgence dentaire",
-      "Consultation gratuite (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
+      "Consultation de 30 min (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
       "Nettoyage (patient du studio)",
       "Prothèse",
       "Réparer une dent",
@@ -2018,7 +2022,7 @@
         "enLigne": "Oui"
       },
       {
-        "motif": "Consultation gratuite (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
+        "motif": "Consultation de 30 min (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
         "duree": "30 min",
         "enLigne": "Oui"
       },
@@ -2097,9 +2101,9 @@
       "Un rapport écrit et illustré, à garder"
     ],
     "comprendNote": "En une visite d'environ 1 h 30.",
-    "comprendPlus": "Une consultation gratuite de 30 minutes est aussi offerte pour une prothèse, l'esthétique, des dents de sagesse, des aligneurs transparents ou une urgence.",
+    "comprendPlus": "Une consultation de 30 minutes est aussi offerte pour une prothèse, l'esthétique, des dents de sagesse, des aligneurs transparents ou une urgence : gratuite jusqu'au 7 mars 2027. Prix régulier : 61 $ pour l'examen, plus 44 $ si une radiographie est utile.",
     "comprendPasTitre": "Ne comprend pas",
-    "comprendPas": "Les traitements recommandés après la visite : vous recevez une estimation écrite avant de commencer. La consultation d'urgence est gratuite jusqu'au 7 mars 2027 ; les soins faits pendant la visite sont en sus.",
+    "comprendPas": "Les traitements recommandés après la visite : vous recevez une estimation écrite avant de commencer.",
     "pratiqueTitre": "Infos pratiques",
     "adresse": "728, rue Fleury Est, Montréal",
     "heures": [
@@ -2138,19 +2142,19 @@
       "Un rapport écrit et illustré, à garder"
     ],
     "panoramique": "395 $ si une radiographie panoramique est indiquée.",
-    "note": "Les traitements recommandés après la visite ne sont pas inclus : vous recevez une estimation écrite avant de commencer. La consultation d'urgence est gratuite jusqu'au 7 mars 2027 ; les soins faits pendant la visite sont en sus.",
-    "consultTitre": "Consultation gratuite de 30 minutes",
-    "consultTexte": "Pour une prothèse, des aligneurs transparents ou une retouche esthétique : le Dr Bader Ramdani, dentiste généraliste, regarde, puis vous explique les options et les coûts.",
-    "consultInclus": "Une radiographie est incluse si elle est utile à votre cas. Les traitements ne sont pas inclus. Offre valable jusqu'au 7 mars 2027.",
+    "note": "Les traitements recommandés après la visite ne sont pas inclus : vous recevez une estimation écrite avant de commencer.",
+    "consultTitre": "Consultation de 30 minutes",
+    "consultTexte": "Pour une prothèse, l'esthétique, des dents de sagesse, des aligneurs transparents ou une urgence : le Dr Bader Ramdani, dentiste généraliste, regarde, puis vous explique les options et les coûts.",
+    "consultInclus": "Gratuite jusqu'au 7 mars 2027. Prix régulier : 61 $ pour l'examen, plus 44 $ si une radiographie est utile. Les traitements ne sont pas inclus.",
     "consultLien": "En savoir plus",
     "visiteLien": "Voir la première visite"
   },
   "consultations": {
-    "metaTitre": "Consultation gratuite à Ahuntsic : prothèse, esthétique, dents de sagesse, aligneurs, urgence | Studio Dentaire [de facto]",
-    "metaDescription": "Consultation gratuite de 30 minutes au Studio Dentaire [de facto], à Ahuntsic : une prothèse, l'esthétique, des dents de sagesse, des aligneurs transparents ou une urgence. Une radiographie incluse si utile. RCSD accepté.",
-    "surtitre": "[ Consultation gratuite ]",
-    "titre": "Consultation gratuite : prothèse, esthétique, dents de sagesse, aligneurs, urgence",
-    "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Une radiographie est incluse si elle est utile à votre cas. Offre valable jusqu'au 7 mars 2027.",
+    "metaTitre": "Consultation à Ahuntsic : prothèse, esthétique, dents de sagesse, aligneurs, urgence | Studio Dentaire [de facto]",
+    "metaDescription": "Consultation de 30 minutes à Ahuntsic : prothèse, esthétique, dents de sagesse, aligneurs ou urgence. 0 $ jusqu'au 7 mars 2027 (prix régulier 61 $, plus 44 $ si radiographie).",
+    "surtitre": "[ Consultation ]",
+    "titre": "Consultation : prothèse, esthétique, dents de sagesse, aligneurs, urgence",
+    "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Gratuite jusqu'au 7 mars 2027. Prix régulier : 61 $ pour l'examen, plus 44 $ si une radiographie est utile.",
     "alt": "Le bureau du studio, où l'on regarde les images ensemble",
     "cta": "Réserver ma consultation",
     "projetsTitre": "Pour quel projet ?",
@@ -2228,8 +2232,8 @@
     "savoirTitre": "Bon à savoir",
     "savoir": [
       {
-        "titre": "Jusqu'au 7 mars 2027",
-        "texte": "La consultation est gratuite pour toute consultation réservée et faite d'ici le 7 mars 2027."
+        "titre": "Gratuite jusqu'au 7 mars 2027",
+        "texte": "Pour toute consultation réservée et faite d'ici le 7 mars 2027. Prix régulier : 61 $ pour l'examen, plus 44 $ si une radiographie est utile."
       },
       {
         "titre": "Ce qui est inclus",
@@ -2245,19 +2249,19 @@
       },
       {
         "titre": "Une douleur ou une urgence ?",
-        "texte": "La consultation d'urgence est aussi gratuite jusqu'au 7 mars 2027 : examen et une radiographie si elle est utile. Les soins faits pendant la visite sont en sus. Appelez le 514 863-7805."
+        "texte": "La consultation d'urgence est aussi gratuite jusqu'au 7 mars 2027 : examen et une radiographie si elle est utile (prix régulier : 61 $ et 44 $). Les soins faits pendant la visite sont en sus. Appelez le 514 863-7805."
       }
     ],
-    "bandeTitre": "Réservez votre consultation gratuite."
+    "bandeTitre": "Réservez votre consultation."
   },
   "couronnes": {
     "metaTitre": "Couronnes, ponts et prothèses à Ahuntsic, laboratoire sur place | Studio Dentaire [de facto]",
-    "metaDescription": "Couronnes, ponts et prothèses conçus et fabriqués dans le laboratoire du Studio Dentaire [de facto], à Ahuntsic. Consultation gratuite de 30 minutes. RCSD accepté.",
+    "metaDescription": "Couronnes, ponts et prothèses conçus et fabriqués dans le laboratoire du Studio Dentaire [de facto], à Ahuntsic. Consultation de 30 minutes. RCSD accepté.",
     "surtitre": "[ Couronnes, ponts et prothèses ]",
     "titre": "Service de couronnes, de ponts et de prothèses à Ahuntsic",
     "intro": "Les pièces sont conçues et fabriquées dans le laboratoire du studio. Le Dr Bader Ramdani, dentiste généraliste, suit chaque étape, de l'examen à la pose.",
     "alt": "Le poste de travail du laboratoire du studio",
-    "cta": "Réserver une consultation gratuite",
+    "cta": "Réserver une consultation",
     "soinsTitre": "Ce que nous faisons",
     "soins": [
       {
@@ -2296,7 +2300,7 @@
       {
         "num": "1",
         "titre": "La consultation.",
-        "intro": "30 minutes, gratuite : on regarde et on vous explique les options."
+        "intro": "30 minutes : on regarde et on vous explique les options. Gratuite jusqu'au 7 mars 2027 (prix régulier : 61 $, plus 44 $ si une radiographie est utile)."
       },
       {
         "num": "2",
@@ -2341,9 +2345,9 @@
     "gerer": "Témoins de mesure"
   },
   "reservation": {
-    "titre": "Réserver une consultation gratuite",
-    "texte": "Consultation gratuite de 30 minutes (prothèse, esthétique, dents de sagesse, aligneurs, urgence) : choisissez une date et une heure libres, laissez vos coordonnées, et notre secrétaire vous rappelle pour confirmer.",
-    "titreCadre": "Réservation d'une consultation gratuite au Studio Dentaire De Facto",
+    "titre": "Réserver une consultation",
+    "texte": "Consultation de 30 minutes (prothèse, esthétique, dents de sagesse, aligneurs, urgence), gratuite jusqu'au 7 mars 2027 (prix régulier : 61 $ pour l'examen, plus 44 $ si une radiographie est utile) : choisissez une date et une heure libres, laissez vos coordonnées, et notre secrétaire vous rappelle pour confirmer.",
+    "titreCadre": "Réservation d'une consultation au Studio Dentaire De Facto",
     "noteAvant": "Le calendrier ne s'affiche pas ? ",
     "lienNouvelleFenetre": "Ouvrez la page de réservation dans une nouvelle fenêtre",
     "noteApres": ", ou appelez le 514 863-7805.",
