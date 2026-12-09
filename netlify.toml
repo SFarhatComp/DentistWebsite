@@ -9,6 +9,11 @@
   NODE_VERSION = "20"
   # Defense-in-depth: skip optional packages, keep installs predictable
   NPM_FLAGS = "--no-audit --prefer-offline"
+  # Conversions Google Ads (compte 657-960-8543). Identifiants publics : ils
+  # finissent de toute facon dans le code envoye au navigateur.
+  NEXT_PUBLIC_GADS_ID = "AW-18623687171"
+  NEXT_PUBLIC_GADS_LABEL_TEL = "3F0gCLOCosgdEIPUu7BF"
+  NEXT_PUBLIC_GADS_LABEL_DEMANDE = "F3m_CLCCosgdEIPUu7BF"
 
 
 # Netlify auto-detects Next.js and applies @netlify/plugin-nextjs.
