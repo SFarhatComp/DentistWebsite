@@ -68,12 +68,19 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
 
   const refDate = useRef<HTMLDivElement>(null)
   const refCoord = useRef<HTMLDivElement>(null)
+  const refFormulaire = useRef<HTMLFormElement>(null)
 
   // Motif prérempli depuis l'adresse (?motif=…), lu après l'affichage pour
   // garder le formulaire dans le HTML servi.
   useEffect(() => {
     const v = new URLSearchParams(window.location.search).get("motif")
-    if (v && motifs.includes(v)) setMotif(v)
+    if (!v) return
+    const i = CLES_MOTIF.indexOf(v)
+    const choisi = i >= 0 ? motifs[i] : motifs.includes(v) ? v : ""
+    if (!choisi) return
+    setMotif(choisi)
+    // Arrivée depuis une annonce ou un lien direct : on amène le patient au formulaire.
+    requestAnimationFrame(() => refFormulaire.current?.scrollIntoView({ behavior: "smooth", block: "start" }))
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Le motif gouverne la durée : un nouveau motif recharge les plages.
@@ -147,7 +154,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
   const urgence = motifs.indexOf(motif) === INDEX_URGENCE
 
   return (
-    <form name="rendez-vous" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={envoyer}>
+    <form id="formulaire" ref={refFormulaire} className="scroll-mt-24" name="rendez-vous" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={envoyer}>
       <input type="hidden" name="form-name" value="rendez-vous" />
       <input type="hidden" name="lang" value={lang} />
       <input type="hidden" name="motif" value={motif} />
@@ -192,6 +199,9 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
             ))}
           </div>
         </div>
+      )}
+      {(estConsultation || urgence) && (
+        <p className="mt-5 text-[15px] font-medium leading-relaxed text-foreground">{t("rdv.offreConsultation")}</p>
       )}
       {urgence && (
         <p className="mt-5 rounded-sm border border-primary/40 bg-primary/5 p-4 text-[15px] leading-relaxed" role="note">
@@ -273,7 +283,9 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
 
           <div className="mt-6 rounded-sm bg-surface p-5">
             <p className="m-0 font-display text-[24px] font-semibold leading-[1.2]">{creneau.libelle}</p>
-            <p className="mt-1 text-foreground/85">{motif}</p>
+            <p className="mt-1 text-foreground/85">
+              {estConsultation && consultation ? `${t("rdv.consultationRecap")} : ${consultation}` : motif}
+            </p>
           </div>
 
           <div className="mt-6 flex flex-wrap gap-5">
