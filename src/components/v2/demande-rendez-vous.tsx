@@ -45,6 +45,8 @@ const CLES_MOTIF = [
   "autre",
 ]
 const INDEX_URGENCE = 2
+/** Motif « Consultation gratuite » : on demande laquelle, pour qu'Ethos classe la demande. */
+const INDEX_CONSULTATION = 3
 
 export function DemandeRendezVous({ lang }: { lang: Locale }) {
   const t = getTranslations(lang)
@@ -52,6 +54,9 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
   const couvertures = getTranslationList(lang, "rdv.couvertures")
 
   const [motif, setMotif] = useState("")
+  const consultations = getTranslationList(lang, "rdv.consultations")
+  const [consultation, setConsultation] = useState("")
+  const estConsultation = motifs.indexOf(motif) === INDEX_CONSULTATION
   const [jours, setJours] = useState<Jour[]>([])
   const [jour, setJour] = useState<string | null>(null)
   const [creneau, setCreneau] = useState<Plage | null>(null)
@@ -107,7 +112,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
 
   async function envoyer(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    if (!motif || !creneau || !consentement) return
+    if (!motif || !creneau || !consentement || (estConsultation && !consultation)) return
     setErreur(null)
     setEnvoi(true)
     try {
@@ -146,6 +151,7 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
       <input type="hidden" name="form-name" value="rendez-vous" />
       <input type="hidden" name="lang" value={lang} />
       <input type="hidden" name="motif" value={motif} />
+      <input type="hidden" name="consultation" value={estConsultation ? consultation : ""} />
       <p className="hidden">
         <label>
           <input name="bot-field" tabIndex={-1} autoComplete="off" />
@@ -168,6 +174,25 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
           </button>
         ))}
       </div>
+      {estConsultation && (
+        <div className="mt-6">
+          <p className="m-0 text-foreground">{t("rdv.champConsultation")}</p>
+          <div className="mt-3 flex flex-wrap gap-2.5" role="radiogroup" aria-label={t("rdv.champConsultation")}>
+            {consultations.map((c) => (
+              <button
+                key={c}
+                type="button"
+                role="radio"
+                aria-checked={consultation === c}
+                onClick={() => setConsultation(c)}
+                className={`${pastille(consultation === c)} min-h-12 px-4 py-2.5 text-[16px] leading-snug`}
+              >
+                {c}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
       {urgence && (
         <p className="mt-5 rounded-sm border border-primary/40 bg-primary/5 p-4 text-[15px] leading-relaxed" role="note">
           {t("rdv.urgenceAvis")}{" "}

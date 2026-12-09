@@ -88,7 +88,7 @@ const jsonLd = {
     addressCountry: "CA",
   },
   geo: { "@type": "GeoCoordinates", latitude: 45.5560771, longitude: -73.6600516 },
-  hasMap: "https://www.google.com/maps?q=728+rue+Fleury+Est,+Montréal,+QC+H2C+1P1",
+  hasMap: "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto&query_place_id=ChIJEfgA87kZyUwRwwGvP4RCgbg",
   telephone: "+1-514-863-7805",
   email: "info@studiodefacto.ca",
   url: SITE,

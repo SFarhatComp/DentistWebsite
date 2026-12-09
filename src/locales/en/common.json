@@ -640,7 +640,7 @@
         "Complete examination (new patient)",
         "Complete examination and cleaning (new patient)",
         "Dental emergency",
-        "Free consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
+        "30-min consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
         "Cleaning (studio patient)",
         "Denture",
         "Repair a tooth",
@@ -800,7 +800,7 @@
       ]
     },
     "metaTitre": "Dentist in Ahuntsic, Montreal | Studio Dentaire [de facto]",
-    "metaDescription": "Independent dental studio in Ahuntsic. Dr Bader Ramdani, general dentist. Free 30-minute consultation, complete first visit, emergencies, laboratory on site. CDCP accepted.",
+    "metaDescription": "Independent dental studio in Ahuntsic. Dr Bader Ramdani, general dentist. 30-minute consultation, complete first visit, emergencies, laboratory on site. CDCP accepted.",
     "atouts": {
       "surtitre": "[ At the studio ]",
       "titre": "Understand before treating",
@@ -833,7 +833,7 @@
     "bandeTexte": "Pain, a broken tooth, swelling? A same-day appointment is possible, depending on availability, during our hours. Call",
     "bandeLien": "What to do in an emergency →",
     "metaTitre": "Dental emergency in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. Same-day appointment depending on availability, during our hours. Free emergency consultation, care extra.",
+    "metaDescription": "Dental emergency in Ahuntsic: pain, a broken tooth, swelling. Same-day appointment depending on availability, during our hours. Emergency examination: $0 until March 7, 2027 (regular price $61).",
     "surtitre": "[ Emergency ]",
     "titre": "Dental emergency in Ahuntsic",
     "chapeau1": "Pain, a broken tooth, swelling? Call",
@@ -858,15 +858,19 @@
     "fraisTitre": "The fees, in plain sight",
     "frais": [
       {
-        "libelle": "Emergency consultation: examination and one X-ray of the tooth if it is useful",
-        "montant": "Free"
+        "libelle": "Emergency examination",
+        "montant": "$0 until March 7, 2027 (regular price: $61)"
+      },
+      {
+        "libelle": "Radiograph of the tooth (periapical, one image), if useful",
+        "montant": "$0 until March 7, 2027 (regular price: $44)"
       },
       {
         "libelle": "Care given during the visit",
-        "montant": "Extra"
+        "montant": "Extra, explained beforehand"
       }
     ],
-    "fraisNote": "The emergency consultation is free: the examination and one X-ray of the tooth (periapical, one image) if it is useful. Regular price according to the ACDQ fee guide: $61 for the emergency examination and $44 for the X-ray. Care given during the visit is extra: we explain it, with its cost, before starting.",
+    "fraisNote": "The emergency consultation is free until March 7, 2027: the examination and one X-ray of the tooth (periapical, one image) if it is useful. Regular price according to the ACDQ fee guide: $61 for the emergency examination and $44 for the X-ray. Care given during the visit is extra: we explain it, with its cost, before starting.",
     "appelerTitre": "Situations to call about",
     "appelerListe": [
       "Severe dental pain, or pain that wakes you",
@@ -999,7 +1003,7 @@
   },
   "visite": {
     "metaTitre": "First dental visit in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $301 for the complete examination, cleaning and an illustrated report, or a free 30-minute consultation. What to bring, coverage and payment.",
+    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $301 for the complete examination, cleaning and an illustrated report, or a 30-minute consultation. What to bring, coverage and payment.",
     "surtitre": "[ First visit ]",
     "titre": "Your first visit to the dentist, in Ahuntsic",
     "intro": "A complete oral health assessment. We listen, we examine, we explain. You leave with a written summary and advice suited to you, with no obligation to proceed.",
@@ -1041,8 +1045,8 @@
     "commencerIntro": "Choose the appointment that matches what you need.",
     "commencer": [
       {
-        "num": "30 minutes · free",
-        "titre": "Free consultation.",
+        "num": "30 minutes",
+        "titre": "Consultation.",
         "intro": "For a specific project:",
         "points": [
           "Dentures",
@@ -1051,7 +1055,7 @@
           "Clear aligners",
           "Emergency"
         ],
-        "note": "Free, with no commitment. One X-ray is included if it is useful for your case. Treatments are not included."
+        "note": "Free until March 7, 2027, with no commitment. Regular price: $61 for the examination, plus $44 if an X-ray is useful. Treatments are not included."
       },
       {
         "num": "About 1 hour",
@@ -1188,12 +1192,12 @@
         "texte": "Treatment and prevention plan"
       }
     ],
-    "offresTitre": "The free consultation and the first visit"
+    "offresTitre": "The consultation and the first visit"
   },
   "liensExternes": {
     "rcsd": "https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html",
     "ramq": "https://www.ramq.gouv.qc.ca/fr/citoyens/assurance-maladie/soins-dentaires",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto%2C+728+rue+Fleury+Est%2C+Montr%C3%A9al+QC+H2C+1P1",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Studio+Dentaire+De+Facto&query_place_id=ChIJEfgA87kZyUwRwwGvP4RCgbg",
     "instagram": "https://www.instagram.com/de.facto.studio/"
   },
   "servicesPage": {
@@ -1760,6 +1764,7 @@
     ],
     "heuresNote": "Closed on public holidays.",
     "carteItineraire": "Directions in Google Maps",
+    "carteFiche": "Our Google profile",
     "carteTitreCadre": "Map of 728 Fleury Street East, Montreal",
     "carteNote": "The map is provided by Google, which places cookies on your device.",
     "venirTitre": "Coming to the studio",
@@ -1961,11 +1966,18 @@
       "Complete examination (new patient)",
       "Complete examination and cleaning (new patient)",
       "Dental emergency",
-      "Free consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
+      "30-min consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
       "Cleaning (studio patient)",
       "Denture",
       "Repair a tooth",
       "Other"
+    ],
+    "champConsultation": "Which consultation?",
+    "consultations": [
+      "Denture",
+      "Aesthetics",
+      "Wisdom teeth",
+      "Clear aligners"
     ],
     "jours": [
       "No preference",
@@ -2010,7 +2022,7 @@
         "enLigne": "Yes"
       },
       {
-        "motif": "Free consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
+        "motif": "30-min consultation (dentures, aesthetics, wisdom teeth, aligners, emergency)",
         "duree": "30 min",
         "enLigne": "Yes"
       },
@@ -2089,9 +2101,9 @@
       "A written, illustrated report to keep"
     ],
     "comprendNote": "In one visit of about an hour and a half.",
-    "comprendPlus": "A free 30-minute consultation is also offered for dentures, aesthetics, wisdom teeth, clear aligners or an emergency.",
+    "comprendPlus": "A 30-minute consultation is also offered for dentures, aesthetics, wisdom teeth, clear aligners or an emergency: free until March 7, 2027. Regular price: $61 for the examination, plus $44 if an X-ray is useful.",
     "comprendPasTitre": "Does not include",
-    "comprendPas": "Treatments recommended after the visit: you receive a written estimate before starting. The emergency consultation is free; care given during the visit is extra.",
+    "comprendPas": "Treatments recommended after the visit: you receive a written estimate before starting.",
     "pratiqueTitre": "Practical information",
     "adresse": "728 Fleury Street East, Montreal",
     "heures": [
@@ -2130,19 +2142,19 @@
       "A written, illustrated report to keep"
     ],
     "panoramique": "$395 if a panoramic X-ray is indicated.",
-    "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting. The emergency consultation is free; care given during the visit is extra.",
-    "consultTitre": "Free 30-minute consultation",
-    "consultTexte": "For dentures, clear aligners or an aesthetic touch-up: Dr Bader Ramdani, general dentist, takes a look, then explains your options and the costs.",
-    "consultInclus": "One X-ray is included if it is useful for your case. Treatments are not included.",
+    "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting.",
+    "consultTitre": "30-minute consultation",
+    "consultTexte": "For dentures, aesthetics, wisdom teeth, clear aligners or an emergency: Dr Bader Ramdani, general dentist, takes a look, then explains the options and their costs.",
+    "consultInclus": "Free until March 7, 2027. Regular price: $61 for the examination, plus $44 if an X-ray is useful. Treatments are not included.",
     "consultLien": "Learn more",
     "visiteLien": "See the first visit"
   },
   "consultations": {
-    "metaTitre": "Free consultation in Ahuntsic: dentures, aesthetics, wisdom teeth, aligners, emergency | Studio Dentaire [de facto]",
-    "metaDescription": "Free 30-minute consultation at Studio Dentaire [de facto] in Ahuntsic: dentures, aesthetics, wisdom teeth, clear aligners or an emergency. One X-ray included if useful. CDCP accepted.",
-    "surtitre": "[ Free consultation ]",
-    "titre": "Free consultation: dentures, aesthetics, wisdom teeth, aligners, emergency",
-    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. One X-ray is included if it is useful for your case.",
+    "metaTitre": "Consultation in Ahuntsic: dentures, aesthetics, wisdom teeth, aligners, emergency | Studio Dentaire [de facto]",
+    "metaDescription": "30-minute consultation in Ahuntsic: dentures, aesthetics, wisdom teeth, aligners or an emergency. $0 until March 7, 2027 (regular price $61, plus $44 if an X-ray is taken).",
+    "surtitre": "[ Consultation ]",
+    "titre": "Consultation: dentures, aesthetics, wisdom teeth, aligners, emergency",
+    "intro": "30 minutes to look at your project with Dr Bader Ramdani, general dentist, and understand your options and their costs. Free until March 7, 2027. Regular price: $61 for the examination, plus $44 if an X-ray is useful.",
     "alt": "The studio office, where we look at the images together",
     "cta": "Book my consultation",
     "projetsTitre": "For which project?",
@@ -2220,6 +2232,10 @@
     "savoirTitre": "Good to know",
     "savoir": [
       {
+        "titre": "Free until March 7, 2027",
+        "texte": "For any consultation booked and held by March 7, 2027. Regular price: $61 for the examination, plus $44 if an X-ray is useful."
+      },
+      {
         "titre": "What is included",
         "texte": "30 minutes with the dentist, a focused examination, photos, and an X-ray if it is useful for your case."
       },
@@ -2233,19 +2249,19 @@
       },
       {
         "titre": "Pain or an emergency?",
-        "texte": "The emergency consultation is also free: an examination and one X-ray if it is useful. Care given during the visit is extra. Call 514 863-7805."
+        "texte": "The emergency consultation is also free until March 7, 2027: an examination and one X-ray if it is useful (regular price: $61 and $44). Care given during the visit is extra. Call 514 863-7805."
       }
     ],
-    "bandeTitre": "Book your free consultation."
+    "bandeTitre": "Book your consultation."
   },
   "couronnes": {
     "metaTitre": "Crowns, bridges and dentures in Ahuntsic, laboratory on site | Studio Dentaire [de facto]",
-    "metaDescription": "Crowns, bridges and dentures designed and made in the laboratory of Studio Dentaire [de facto], in Ahuntsic. Free 30-minute consultation. CDCP accepted.",
+    "metaDescription": "Crowns, bridges and dentures designed and made in the laboratory of Studio Dentaire [de facto], in Ahuntsic. 30-minute consultation. CDCP accepted.",
     "surtitre": "[ Crowns, bridges and dentures ]",
     "titre": "Crown, bridge and denture service in Ahuntsic",
     "intro": "The pieces are designed and made in the studio's laboratory. Dr Bader Ramdani, general dentist, follows every step, from the examination to the fitting.",
     "alt": "The workstation of the studio's laboratory",
-    "cta": "Book a free consultation",
+    "cta": "Book a consultation",
     "soinsTitre": "What we do",
     "soins": [
       {
@@ -2284,7 +2300,7 @@
       {
         "num": "1",
         "titre": "The consultation.",
-        "intro": "30 minutes, free: we take a look and explain the options."
+        "intro": "30 minutes: we take a look and explain the options. Free until March 7, 2027 (regular price: $61, plus $44 if an X-ray is useful)."
       },
       {
         "num": "2",
@@ -2329,9 +2345,9 @@
     "gerer": "Measurement cookies"
   },
   "reservation": {
-    "titre": "Book a free consultation",
-    "texte": "Free 30-minute consultation (dentures, aesthetics, wisdom teeth, aligners, emergency): choose a free date and time, leave your details, and our receptionist calls you back to confirm.",
-    "titreCadre": "Book a free consultation at Studio Dentaire De Facto",
+    "titre": "Book a consultation",
+    "texte": "30-minute consultation (dentures, aesthetics, wisdom teeth, aligners, emergency), free until March 7, 2027 (regular price: $61 for the examination, plus $44 if an X-ray is useful): choose a free date and time, leave your details, and our receptionist calls you back to confirm.",
+    "titreCadre": "Book a consultation at Studio Dentaire De Facto",
     "noteAvant": "Calendar not showing? ",
     "lienNouvelleFenetre": "Open the booking page in a new window",
     "noteApres": ", or call 514 863-7805.",
