@@ -1424,8 +1424,8 @@
     "encadreTexte": "Chaque traitement commence par un examen et une explication claire. Vous décidez ensuite."
   },
   "apropos": {
-    "metaTitre": "À propos — Studio Dentaire [de facto]",
-    "metaDescription": "Studio dentaire indépendant sur la rue Fleury Est, dans Ahuntsic. Dr Bader Ramdani, dentiste généraliste, et un laboratoire dentaire intégré.",
+    "metaTitre": "Dr Bader Ramdani, dentiste à Ahuntsic, Montréal | Studio Dentaire [de facto]",
+    "metaDescription": "Dr Bader Ramdani, dentiste généraliste à Ahuntsic, Montréal. Diplômé de l'Université Laval, membre de l'Ordre des dentistes du Québec. Studio dentaire indépendant avec laboratoire dentaire intégré, rue Fleury Est.",
     "surtitre": "[ À propos ]",
     "titre": "À propos du Studio Dentaire [de facto]",
     "intro": "Le Studio Dentaire [de facto] est un studio indépendant, sur la rue Fleury Est, dans Ahuntsic. Nous avons conçu le lieu pour prendre le temps : un bureau pour parler, des salles lumineuses pour soigner, un laboratoire dentaire intégré pour fabriquer.",
@@ -1485,7 +1485,7 @@
     },
     "blocs": [
       {
-        "titre": "Le dentiste",
+        "titre": "Le dentiste, Dr Bader Ramdani",
         "texte": "Dr Bader Ramdani, dentiste généraliste, né à Montréal. Diplômé en médecine dentaire de l'Université Laval, à Québec, en 2021, il est membre de l'Ordre des dentistes du Québec. Il fonde le Studio [de facto] à Ahuntsic, avec un laboratoire dentaire intégré, pour se donner le temps d'examiner, d'expliquer et de soigner. Il reçoit ses patients en français, en anglais et en arabe."
       },
       {
