@@ -21,6 +21,8 @@ export function Footer({ lang }: { lang: Locale }) {
   const liens = [
     { href: `/${lang}/services`, label: t("nav.services") },
     { href: `/${lang}/urgence`, label: t("nav.urgence") },
+    { href: `/${lang}/services/dentisterie-familiale`, label: t("footer.lienFamille") },
+    { href: `/${lang}/services/dentiste-ouvert-le-soir`, label: t("footer.lienSoir") },
     { href: `/${lang}/rendez-vous`, label: t("nav.cta") },
     { href: `/${lang}/faq`, label: t("nav.faq") },
     { href: `/${lang}/confidentialite`, label: t("footer.confidentialite") },

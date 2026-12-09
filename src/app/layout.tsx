@@ -136,13 +136,14 @@ const dentisteJsonLd = {
   honorificPrefix: "Dr",
   jobTitle: "Dentiste généraliste",
   description:
-    "Dentiste generaliste a Ahuntsic, Montreal. Diplome en medecine dentaire de l'Universite Laval (2021), membre de l'Ordre des dentistes du Quebec. Fondateur du Studio Dentaire De Facto.",
+    "Dentiste generaliste a Ahuntsic, Montreal. Ne a Montreal, a grandi dans le quartier Saint-Michel. Diplome en medecine dentaire de l'Universite Laval (2021), membre de l'Ordre des dentistes du Quebec. Fondateur du Studio Dentaire De Facto. Donne gratuitement des ateliers d'education dentaire dans les organismes communautaires de Montreal.",
   url: `${SITE}/fr/a-propos#dr-bader-ramdani`,
   worksFor: { "@id": `${SITE}/#studio` },
   workLocation: { "@id": `${SITE}/#studio` },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Université Laval" },
   memberOf: { "@type": "Organization", name: "Ordre des dentistes du Québec", url: "https://www.odq.qc.ca" },
   knowsLanguage: ["fr", "en", "ar"],
+  homeLocation: { "@type": "Place", name: "Saint-Michel, Montréal" },
   telephone: "+1-514-863-7805",
 }
 
