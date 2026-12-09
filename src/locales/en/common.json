@@ -1968,6 +1968,8 @@
       "Repair a tooth",
       "Other"
     ],
+    "offreConsultation": "Consultation service: exceptional price $0, regular price $105, until March 7, 2027.",
+    "consultationRecap": "30-min consultation",
     "champConsultation": "Which consultation?",
     "consultations": [
       "Denture",
