@@ -3,9 +3,9 @@ import { HeroPage } from "@/components/v2/hero-page"
 import { Section, TitreSection } from "@/components/v2/section"
 import { CartesNumerotees, type CarteNumerotee } from "@/components/v2/cartes-numerotees"
 import { BandeCta } from "@/components/v2/bande-cta"
-import { ReservationGoogle } from "@/components/v2/reservation-google"
+import Link from "next/link"
 import { BlocOffres } from "@/components/v2/offres"
-import { getTranslationObjectList, getTranslations } from "@/lib/i18n"
+import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import { metaPage } from "@/lib/metadonnees"
 import type { Locale } from "@/types"
 
@@ -36,6 +36,9 @@ export default async function ConsultationsPage(props: { params: Promise<{ lang:
   const projets = getTranslationObjectList<CarteNumerotee>(lang, "consultations.projets")
   const etapes = getTranslationObjectList<CarteNumerotee>(lang, "consultations.etapes")
   const savoir = getTranslationObjectList<Bloc>(lang, "consultations.savoir")
+  // La consultation se réserve comme tout rendez-vous : motif prérempli.
+  const motifConsultation = getTranslationList(lang, "rdv.motifs")[3] ?? ""
+  const lienRdv = `/${lang}/rendez-vous?motif=${encodeURIComponent(motifConsultation)}`
 
   return (
     <>
@@ -47,7 +50,7 @@ export default async function ConsultationsPage(props: { params: Promise<{ lang:
         image="/v2/bureau.webp"
         alt={t("consultations.alt")}
         cta={t("consultations.cta")}
-        ctaHref="#reserver"
+        ctaHref={lienRdv}
         hauteur={680}
       />
 
@@ -62,7 +65,18 @@ export default async function ConsultationsPage(props: { params: Promise<{ lang:
       </Section>
 
       <Section fond="ivoire">
-        <ReservationGoogle lang={lang} />
+        <div id="reserver" className="scroll-mt-28">
+          <h2 className="m-0 font-display text-[clamp(30px,3.8vw,46px)] font-semibold leading-[1.08]">
+            {t("reservation.titre")}
+          </h2>
+          <p className="mt-4 max-w-[68ch] text-foreground/85">{t("reservation.texte")}</p>
+          <Link
+            href={lienRdv}
+            className="mt-8 inline-flex min-h-12 items-center justify-center rounded-sm bg-primary px-[26px] text-base font-medium text-primary-foreground no-underline transition-colors hover:bg-primary-hover"
+          >
+            {t("reservation.bouton")}
+          </Link>
+        </div>
       </Section>
 
       <Section>
