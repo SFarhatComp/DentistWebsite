@@ -267,7 +267,9 @@
     "title": "Thank you — your request has been received.",
     "body": "Our team will contact you to confirm the next steps. In case of a medical emergency, go immediately to the emergency department of the nearest hospital.",
     "backHome": "Back to home",
-    "questionnaire": "Fill in the health questionnaire"
+    "questionnaire": "Fill in the health questionnaire",
+    "rdvTitle": "Thank you, your appointment request has been received.",
+    "rdvBody": "A confirmation has just been sent by email. Our receptionist will give you a courtesy call within 30 minutes to confirm the appointment, during opening hours (otherwise, as soon as we reopen)."
   },
   "confidentialite": {
     "label": "Compliance",
@@ -1929,7 +1931,7 @@
   },
   "rdv": {
     "metaTitre": "Book an appointment — Studio Dentaire [de facto]",
-    "metaDescription": "Book a slot online, or leave your details: the studio calls you back within the hour, during opening hours.",
+    "metaDescription": "Choose the reason, then a free date and time, and leave your details. The studio gives you a courtesy call to confirm.",
     "surtitre": "[ Appointment ]",
     "titre": "Book an appointment at Studio [de facto]",
     "introAvant": "Choose a free slot and leave your details: your request reaches the studio, which calls you back within the hour to confirm, during opening hours. Would you rather speak to someone right away? Call ",
@@ -2048,7 +2050,19 @@
     "recapNote": "The studio calls you back within the hour, during opening hours, to confirm. The slot is not reserved until that call has taken place.",
     "plusDeDates": "See more dates",
     "urgenceAvis": "For an emergency, the fastest way is to call 514 863-7805. An emergency request sent online is called back in less than an hour, during opening hours.",
-    "consentement": "I authorize Studio Dentaire [de facto] to contact me about my request, and I have read the privacy policy."
+    "consentement": "I authorize Studio Dentaire [de facto] to contact me about my request, and I have read the privacy policy.",
+    "intro": "Three steps: the reason, the date and time, then your details. You immediately receive a confirmation by email, and our receptionist gives you a courtesy call to confirm the appointment.",
+    "etapeMotif": "Reason for the visit",
+    "etapeDate": "Date and time",
+    "etapeCoordonnees": "Your details",
+    "choisirJour": "Choose a day",
+    "choisirHeure": "Free times",
+    "champTelephoneTexto": "Cell phone",
+    "champCourrielRequis": "Email",
+    "apresEnvoi": "Once sent, you receive a confirmation by email. Our receptionist gives you a courtesy call within 30 minutes to confirm the appointment (during opening hours; otherwise, as soon as we reopen).",
+    "reserver": "Book this appointment",
+    "telephoneTitre": "Would you rather call?",
+    "telephoneTexte": "For an emergency or any question, call us directly."
   },
   "nouveauPatient": {
     "metaTitre": "Dentist in Ahuntsic accepting new patients",
@@ -2315,11 +2329,12 @@
     "gerer": "Measurement cookies"
   },
   "reservation": {
-    "titre": "Book a free consultation online",
-    "texte": "For a free 30-minute consultation (dentures, clear aligners, cosmetic), pick an open slot directly: you get the confirmation by email. For an exam, a cleaning or an emergency, use the request form below instead.",
+    "titre": "Book a free consultation",
+    "texte": "Free 30-minute consultation (dentures, aesthetics, wisdom teeth, aligners, emergency): choose a free date and time, leave your details, and our receptionist calls you back to confirm.",
     "titreCadre": "Book a free consultation at Studio Dentaire De Facto",
     "noteAvant": "Calendar not showing? ",
     "lienNouvelleFenetre": "Open the booking page in a new window",
-    "noteApres": ", or call 514 863-7805."
+    "noteApres": ", or call 514 863-7805.",
+    "bouton": "Choose a date"
   }
 }

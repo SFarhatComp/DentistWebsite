@@ -267,7 +267,9 @@
     "title": "Merci, votre demande a été reçue.",
     "body": "Notre équipe prendra contact avec vous afin de confirmer les prochaines étapes. En cas d'urgence médicale, rendez-vous immédiatement à l'urgence de l'hôpital le plus proche.",
     "backHome": "Retour à l'accueil",
-    "questionnaire": "Remplir le questionnaire de santé"
+    "questionnaire": "Remplir le questionnaire de santé",
+    "rdvTitle": "Merci, votre demande de rendez-vous est reçue.",
+    "rdvBody": "Une confirmation vient de partir par courriel. Notre secrétaire vous fait un appel de courtoisie dans les 30 minutes pour confirmer le rendez-vous, pendant nos heures d'ouverture (sinon, dès la réouverture)."
   },
   "confidentialite": {
     "label": "Conformité",
@@ -1929,7 +1931,7 @@
   },
   "rdv": {
     "metaTitre": "Prendre rendez-vous — Studio Dentaire [de facto]",
-    "metaDescription": "Réservez une plage en ligne, ou laissez vos coordonnées : le studio vous rappelle dans l'heure, pendant ses heures d'ouverture.",
+    "metaDescription": "Choisissez le motif, puis une date et une heure libres, et laissez vos coordonnées. Le studio vous fait un appel de courtoisie pour confirmer.",
     "surtitre": "[ Rendez-vous ]",
     "titre": "Prendre rendez-vous au Studio [de facto]",
     "introAvant": "Choisissez une plage libre et laissez vos coordonnées : votre demande arrive au studio, qui vous rappelle dans l'heure pour confirmer, pendant ses heures d'ouverture. Vous préférez parler à quelqu'un tout de suite ? Appelez le ",
@@ -2048,7 +2050,19 @@
     "recapNote": "Le studio vous rappelle dans l'heure, pendant ses heures d'ouverture, pour confirmer. La plage n'est pas réservée tant que cet appel n'a pas eu lieu.",
     "plusDeDates": "Voir d’autres dates",
     "urgenceAvis": "Pour une urgence, le plus rapide est d'appeler le 514 863-7805. Une demande d'urgence envoyée en ligne est rappelée en moins d'une heure, pendant nos heures d'ouverture.",
-    "consentement": "J'autorise le Studio Dentaire [de facto] à me joindre au sujet de ma demande, et j'ai pris connaissance de la politique de confidentialité."
+    "consentement": "J'autorise le Studio Dentaire [de facto] à me joindre au sujet de ma demande, et j'ai pris connaissance de la politique de confidentialité.",
+    "intro": "Trois étapes : le motif, la date et l'heure, puis vos coordonnées. Vous recevez aussitôt une confirmation par courriel, et notre secrétaire vous fait un appel de courtoisie pour confirmer le rendez-vous.",
+    "etapeMotif": "Motif du rendez-vous",
+    "etapeDate": "Date et heure",
+    "etapeCoordonnees": "Vos coordonnées",
+    "choisirJour": "Choisir un jour",
+    "choisirHeure": "Heures libres",
+    "champTelephoneTexto": "Téléphone cellulaire",
+    "champCourrielRequis": "Courriel",
+    "apresEnvoi": "Après l'envoi, vous recevez une confirmation par courriel. Notre secrétaire vous fait un appel de courtoisie dans les 30 minutes pour confirmer le rendez-vous (pendant nos heures d'ouverture ; sinon, dès la réouverture).",
+    "reserver": "Réserver ce rendez-vous",
+    "telephoneTitre": "Vous préférez appeler ?",
+    "telephoneTexte": "Pour une urgence ou toute question, appelez-nous directement."
   },
   "nouveauPatient": {
     "metaTitre": "Dentiste à Ahuntsic qui accepte les nouveaux patients",
@@ -2315,11 +2329,12 @@
     "gerer": "Témoins de mesure"
   },
   "reservation": {
-    "titre": "Réserver une consultation gratuite en ligne",
-    "texte": "Pour une consultation gratuite de 30 minutes (prothèse, esthétique, dents de sagesse, aligneurs, urgence), choisissez directement une plage libre : vous recevez la confirmation par courriel. Pour un examen, un nettoyage ou une urgence, utilisez plutôt la demande ci-dessous.",
+    "titre": "Réserver une consultation gratuite",
+    "texte": "Consultation gratuite de 30 minutes (prothèse, esthétique, dents de sagesse, aligneurs, urgence) : choisissez une date et une heure libres, laissez vos coordonnées, et notre secrétaire vous rappelle pour confirmer.",
     "titreCadre": "Réservation d'une consultation gratuite au Studio Dentaire De Facto",
     "noteAvant": "Le calendrier ne s'affiche pas ? ",
     "lienNouvelleFenetre": "Ouvrez la page de réservation dans une nouvelle fenêtre",
-    "noteApres": ", ou appelez le 514 863-7805."
+    "noteApres": ", ou appelez le 514 863-7805.",
+    "bouton": "Choisir une date"
   }
 }

@@ -2,6 +2,10 @@ import { getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
 
 /* --------------------------------------------------------------------------
+ * EN PAUSE (8 déc. 2026) : plus affichée sur le site. Toute prise de rendez-vous
+ * passe par le formulaire en trois temps (demande-rendez-vous.tsx). Gardée pour
+ * pouvoir la remettre au besoin.
+ *
  * Réservation en ligne de la consultation gratuite (30 min).
  *
  * La page de réservation vit dans Google Agenda (compte direction@) : les

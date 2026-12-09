@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
 import { getTranslationList, getTranslations } from "@/lib/i18n"
@@ -8,21 +8,19 @@ import type { Locale } from "@/types"
 import { envoyerFormulaire } from "@/lib/envoi-formulaire"
 
 /* --------------------------------------------------------------------------
- * Demande de rendez-vous, en deux temps.
+ * Prise de rendez-vous, en trois temps, sur une seule page :
  *
- * D'abord les questions qui permettent à l'équipe de cibler la demande — le
- * motif, la couverture, s'il y a douleur — puis seulement le choix du créneau.
- * Dans cet ordre, parce que le motif détermine la durée : proposer des plages
- * de 30 minutes à quelqu'un qui vient pour un examen complet reviendrait à
- * promettre une heure qui n'existe pas.
+ *   1. le motif (il fixe la durée) ;
+ *   2. la date et l'heure, parmi les plages libres de l'agenda du studio ;
+ *   3. les coordonnées. Sans elles, rien n'est envoyé : le rendez-vous
+ *      n'existe pas.
+ *
+ * Chaque étape n'apparaît qu'une fois la précédente faite. La demande part
+ * vers Netlify (courriel au studio, accusé au patient) et vers Ethos, où la
+ * secrétaire fait l'appel de courtoisie qui confirme le rendez-vous.
  *
  * Les créneaux viennent de /api/disponibilites, qui lit l'agenda du studio.
- * Quand l'agenda n'est pas branché, ce point d'entrée répond avec les heures
- * d'ouverture seules et le dit : l'interface affiche alors un avertissement
- * plutôt que de laisser croire à une plage réellement libre.
- *
- * Aucune question sur l'état de santé : ces réponses transiteraient par
- * Netlify et par un service de courriel. Elles se posent au téléphone.
+ * Aucune question sur l'état de santé : elles se posent au téléphone.
  * ----------------------------------------------------------------------- */
 
 interface Plage {
@@ -35,306 +33,7 @@ interface Jour {
   creneaux: Plage[]
 }
 
-export function DemandeRendezVous({ lang }: { lang: Locale }) {
-  const t = getTranslations(lang)
-
-  const motifs = getTranslationList(lang, "rdv.motifs")
-  const couvertures = getTranslationList(lang, "rdv.couvertures")
-
-  const [etape, setEtape] = useState<1 | 2>(1)
-  const [motif, setMotif] = useState(motifs[0] ?? "")
-  const [creneau, setCreneau] = useState<Plage | null>(null)
-  const [jours, setJours] = useState<Jour[]>([])
-  const [chargement, setChargement] = useState(false)
-  // On ne montre que les premieres dates : la liste complete couvre trois
-  // semaines, et une page de boutons decourage plus qu'elle n'aide.
-  const [datesVisibles, setDatesVisibles] = useState(4)
-  const [envoi, setEnvoi] = useState(false)
-  const [consentement, setConsentement] = useState(false)
-  const [erreur, setErreur] = useState<string | null>(null)
-
-  // Le motif gouverne la durée : changer de motif invalide le créneau choisi.
-  useEffect(() => {
-    setCreneau(null)
-  }, [motif])
-
-  // On lit la chaine de requete apres l'affichage plutot qu'avec
-  // useSearchParams : ce dernier force le rendu cote client, et le formulaire
-  // — qui est tout l'objet de la page — disparaissait du HTML servi, donc de
-  // ce que voit un moteur de recherche. Le prereglage arrive une fraction de
-  // seconde plus tard, ce qui ne se voit pas.
-  useEffect(() => {
-    const v = new URLSearchParams(window.location.search).get("motif")
-    if (v && motifs.includes(v)) setMotif(v)
-  }, []) // eslint-disable-line react-hooks/exhaustive-deps
-
-  useEffect(() => {
-    if (etape !== 2) return
-    let vivant = true
-    setChargement(true)
-    setErreur(null)
-    setDatesVisibles(4)
-    const cle = motifs.indexOf(motif)
-    fetch(`/api/disponibilites?motif=${encodeURIComponent(CLES_MOTIF[cle] ?? "autre")}`)
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((d) => {
-        if (!vivant) return
-        setJours(d.jours ?? [])
-      })
-      .catch(() => vivant && setErreur(t("rdv.erreurPlages")))
-      .finally(() => vivant && setChargement(false))
-    return () => {
-      vivant = false
-    }
-  }, [etape, motif]) // eslint-disable-line react-hooks/exhaustive-deps
-
-  const champ =
-    "mt-1.5 h-12 w-full rounded-sm border border-foreground/25 bg-white px-3.5 text-[17px] transition-colors focus:border-primary focus:outline-none"
-  const etiquette = "block text-foreground"
-
-  async function envoyer(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault()
-    if (!creneau || !consentement) return
-    setErreur(null)
-    setEnvoi(true)
-    const form = e.currentTarget
-    try {
-      await envoyerFormulaire("rendez-vous", new FormData(form))
-      window.location.href = `/${lang}/merci`
-    } catch {
-      setErreur(t("rdv.erreur"))
-      setEnvoi(false)
-    }
-  }
-
-  const dateLisible = (iso: string) =>
-    new Intl.DateTimeFormat(lang === "fr" ? "fr-CA" : "en-CA", {
-      timeZone: "America/Toronto",
-      weekday: "long",
-      day: "numeric",
-      month: "long",
-    }).format(new Date(iso + "T12:00:00Z"))
-
-  const heureLisible = (iso: string) =>
-    new Intl.DateTimeFormat(lang === "fr" ? "fr-CA" : "en-CA", {
-      timeZone: "America/Toronto",
-      hour: "2-digit",
-      minute: "2-digit",
-      hour12: lang !== "fr",
-    }).format(new Date(iso))
-
-  return (
-    <form
-      name="rendez-vous"
-      method="POST"
-      data-netlify="true"
-      data-netlify-honeypot="bot-field"
-      onSubmit={envoyer}
-    >
-      <input type="hidden" name="form-name" value="rendez-vous" />
-      <input type="hidden" name="lang" value={lang} />
-      <p className="hidden">
-        <label>
-          <input name="bot-field" tabIndex={-1} autoComplete="off" />
-        </label>
-      </p>
-
-      {/* Les réponses de l'étape 1 restent dans le document à l'étape 2 : sans
-          cela, le formulaire n'enverrait que le créneau. */}
-      <div className={etape === 1 ? "" : "hidden"}>
-        <Etape numero="1" titre={t("rdv.etape1")} />
-        <div className="mt-6 flex flex-wrap gap-5">
-          <label className="flex-[1_1_100%]">
-            <span className={etiquette}>{t("rdv.champMotif")}</span>
-            <select name="motif" required value={motif} onChange={(e) => setMotif(e.target.value)} className={champ}>
-              {motifs.map((m) => (
-                <option key={m}>{m}</option>
-              ))}
-            </select>
-          </label>
-
-          <label className="flex-[1_1_240px]">
-            <span className={etiquette}>{t("rdv.champNom")}</span>
-            <input type="text" name="nom" required autoComplete="name" className={champ} />
-          </label>
-
-          <label className="flex-[1_1_240px]">
-            <span className={etiquette}>{t("rdv.champTelephone")}</span>
-            <input type="tel" name="telephone" required autoComplete="tel" className={champ} />
-          </label>
-
-          <label className="flex-[1_1_240px]">
-            <span className={etiquette}>{t("rdv.champCourriel")}</span>
-            <input type="email" name="courriel" autoComplete="email" className={champ} />
-          </label>
-
-          <label className="flex-[1_1_240px]">
-            <span className={etiquette}>{t("rdv.champPremiereVisite")}</span>
-            <select name="premiereVisite" required defaultValue={t("rdv.oui")} className={champ}>
-              <option>{t("rdv.oui")}</option>
-              <option>{t("rdv.non")}</option>
-            </select>
-          </label>
-
-          <label className="flex-[1_1_240px]">
-            <span className={etiquette}>{t("rdv.champCouverture")}</span>
-            <select name="couverture" required defaultValue={couvertures[0]} className={champ}>
-              {couvertures.map((c) => (
-                <option key={c}>{c}</option>
-              ))}
-            </select>
-          </label>
-
-          <label className="flex-[1_1_240px]">
-            <span className={etiquette}>{t("rdv.champDouleur")}</span>
-            <select name="douleur" required defaultValue={t("rdv.non")} className={champ}>
-              <option>{t("rdv.non")}</option>
-              <option>{t("rdv.douleurLegere")}</option>
-              <option>{t("rdv.douleurForte")}</option>
-            </select>
-          </label>
-
-          <label className="flex-[1_1_100%]">
-            <span className={etiquette}>{t("rdv.champPrecisions")}</span>
-            <textarea name="precisions" rows={3} maxLength={400} className={`${champ} h-auto py-3`} />
-          </label>
-
-          {motif === motifs[2] && (
-            <p className="m-0 flex-[1_1_100%] rounded-sm border border-primary/40 bg-primary/5 p-4 text-[15px] leading-relaxed" role="note">
-              {t("rdv.urgenceAvis")}{" "}
-              <a href={`tel:${t("contact.phoneTel")}`} className="font-medium text-primary underline-offset-4 hover:underline">
-                {t("contact.phoneDisplay")}
-              </a>
-            </p>
-          )}
-
-          <p className="m-0 flex-[1_1_100%] text-[15px] text-foreground/75">
-            {t("rdv.noteFormulaire")}{" "}
-            <Link href={`/${lang}/confidentialite`} className="text-primary underline-offset-4 hover:underline">
-              {t("rdv.noteFormulaireLien")}
-            </Link>
-            .
-          </p>
-
-          <button
-            type="button"
-            onClick={() => setEtape(2)}
-            className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-sm border-0 bg-primary px-[26px] text-base font-medium text-primary-foreground transition-colors hover:bg-primary-hover"
-          >
-            {t("rdv.versCreneaux")}
-          </button>
-        </div>
-      </div>
-
-      <div className={etape === 2 ? "" : "hidden"}>
-        <Etape numero="2" titre={t("rdv.etape2")} />
-
-        <button
-          type="button"
-          onClick={() => setEtape(1)}
-          className="mt-4 cursor-pointer border-0 bg-transparent p-0 text-[15px] text-primary underline-offset-4 hover:underline"
-        >
-          ← {t("rdv.retourQuestions")}
-        </button>
-
-        {chargement && <p className="mt-6 text-foreground/70">{t("rdv.chargementPlages")}</p>}
-        {erreur && !chargement && (
-          <p className="mt-6 text-[15px] text-red-700" role="alert">
-            {erreur}
-          </p>
-        )}
-        {!chargement && !erreur && jours.length === 0 && (
-          <p className="mt-6 text-foreground/70">{t("rdv.aucunePlage")}</p>
-        )}
-
-        <div className="mt-6 flex flex-col gap-7">
-          {jours.slice(0, datesVisibles).map((j) => (
-            <div key={j.date}>
-              <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
-                {dateLisible(j.date)}
-              </p>
-              <div className="mt-2.5 flex flex-wrap gap-2">
-                {j.creneaux.map((c) => {
-                  const choisi = creneau?.debut === c.debut
-                  return (
-                    <button
-                      key={c.debut}
-                      type="button"
-                      onClick={() => setCreneau(c)}
-                      aria-pressed={choisi}
-                      className={`min-h-11 cursor-pointer rounded-sm px-4 text-[15px] transition-colors ${
-                        choisi
-                          ? "border-0 bg-primary font-medium text-primary-foreground"
-                          : "border border-foreground/25 bg-white text-foreground hover:border-primary hover:text-primary"
-                      }`}
-                    >
-                      {heureLisible(c.debut)}
-                    </button>
-                  )
-                })}
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {jours.length > datesVisibles && (
-          <button
-            type="button"
-            onClick={() => setDatesVisibles((n) => n + 4)}
-            className="mt-6 inline-flex min-h-11 cursor-pointer items-center rounded-sm border border-foreground/25 bg-white px-5 text-[15px] font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
-          >
-            {t("rdv.plusDeDates")}
-          </button>
-        )}
-
-        {creneau && (
-          <>
-            <input type="hidden" name="creneau" value={creneau.debut} />
-            <input type="hidden" name="creneauFin" value={creneau.fin} />
-            <input type="hidden" name="creneauLibelle" value={creneau.libelle} />
-            <div className="mt-8 rounded-sm bg-surface p-6">
-              <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
-                {t("rdv.recapTitre")}
-              </p>
-              <p className="mt-2 font-display text-[27px] font-semibold leading-[1.2]">{creneau.libelle}</p>
-              <p className="mt-2 text-foreground/85">{motif}</p>
-              <p className="mt-4 text-[15px] text-foreground/75">{t("rdv.recapNote")}</p>
-            </div>
-          </>
-        )}
-
-        {/* La case est à l'étape 2, à côté du bouton d'envoi : une case
-            obligatoire cachée à l'étape 1 bloquerait l'envoi sans rien dire. */}
-        <label className="mt-8 flex cursor-pointer items-start gap-3 text-base leading-[1.4]">
-          <input
-            type="checkbox"
-            name="consentement"
-            value="oui"
-            checked={consentement}
-            onChange={(e) => setConsentement(e.target.checked)}
-            className="mt-1 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
-          />
-          <span>{avecLogo(t("rdv.consentement"))}</span>
-        </label>
-
-        <button
-          type="submit"
-          disabled={!creneau || !consentement || envoi}
-          className="mt-8 inline-flex min-h-12 cursor-pointer items-center justify-center rounded-sm border-0 bg-primary px-[26px] text-base font-medium text-primary-foreground transition-colors hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-primary"
-        >
-          {envoi ? t("rdv.envoiEnCours") : t("rdv.envoyer")}
-        </button>
-      </div>
-    </form>
-  )
-}
-
-/**
- * Les clés que comprend /api/disponibilites, dans l'ordre de rdv.motifs.
- *
- * L'examen seul et l'examen avec nettoyage sont deux durées différentes — 60
- * et 90 minutes — et doivent donc avoir deux clés distinctes.
- */
+/** Clés comprises par /api/disponibilites, dans l'ordre de rdv.motifs. */
 const CLES_MOTIF = [
   "examen",
   "examen-nettoyage",
@@ -345,6 +44,297 @@ const CLES_MOTIF = [
   "reparation",
   "autre",
 ]
+const INDEX_URGENCE = 2
+
+export function DemandeRendezVous({ lang }: { lang: Locale }) {
+  const t = getTranslations(lang)
+  const motifs = getTranslationList(lang, "rdv.motifs")
+  const couvertures = getTranslationList(lang, "rdv.couvertures")
+
+  const [motif, setMotif] = useState("")
+  const [jours, setJours] = useState<Jour[]>([])
+  const [jour, setJour] = useState<string | null>(null)
+  const [creneau, setCreneau] = useState<Plage | null>(null)
+  const [chargement, setChargement] = useState(false)
+  const [erreurPlages, setErreurPlages] = useState<string | null>(null)
+  const [envoi, setEnvoi] = useState(false)
+  const [consentement, setConsentement] = useState(false)
+  const [erreur, setErreur] = useState<string | null>(null)
+
+  const refDate = useRef<HTMLDivElement>(null)
+  const refCoord = useRef<HTMLDivElement>(null)
+
+  // Motif prérempli depuis l'adresse (?motif=…), lu après l'affichage pour
+  // garder le formulaire dans le HTML servi.
+  useEffect(() => {
+    const v = new URLSearchParams(window.location.search).get("motif")
+    if (v && motifs.includes(v)) setMotif(v)
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Le motif gouverne la durée : un nouveau motif recharge les plages.
+  useEffect(() => {
+    setJour(null)
+    setCreneau(null)
+    setJours([])
+    if (!motif) return
+    let vivant = true
+    setChargement(true)
+    setErreurPlages(null)
+    const cle = CLES_MOTIF[motifs.indexOf(motif)] ?? "autre"
+    fetch(`/api/disponibilites?motif=${encodeURIComponent(cle)}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((d) => {
+        if (!vivant) return
+        const liste: Jour[] = (d.jours ?? []).filter((j: Jour) => j.creneaux?.length)
+        setJours(liste)
+        setJour(liste[0]?.date ?? null)
+      })
+      .catch(() => vivant && setErreurPlages(t("rdv.erreurPlages")))
+      .finally(() => vivant && setChargement(false))
+    return () => {
+      vivant = false
+    }
+  }, [motif]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  function choisirMotif(m: string) {
+    setMotif(m)
+    requestAnimationFrame(() => refDate.current?.scrollIntoView({ behavior: "smooth", block: "start" }))
+  }
+  function choisirCreneau(c: Plage) {
+    setCreneau(c)
+    requestAnimationFrame(() => refCoord.current?.scrollIntoView({ behavior: "smooth", block: "start" }))
+  }
+
+  async function envoyer(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault()
+    if (!motif || !creneau || !consentement) return
+    setErreur(null)
+    setEnvoi(true)
+    try {
+      await envoyerFormulaire("rendez-vous", new FormData(e.currentTarget))
+      window.location.href = `/${lang}/merci?rdv=1`
+    } catch {
+      setErreur(t("rdv.erreur"))
+      setEnvoi(false)
+    }
+  }
+
+  const loc = lang === "fr" ? "fr-CA" : "en-CA"
+  const jourCourt = (iso: string) => {
+    const d = new Date(iso + "T12:00:00Z")
+    const f = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(loc, { timeZone: "America/Toronto", ...o }).format(d)
+    return { semaine: f({ weekday: "short" }).replace(".", ""), num: f({ day: "numeric" }), mois: f({ month: "short" }).replace(".", "") }
+  }
+  const heureLisible = (iso: string) =>
+    new Intl.DateTimeFormat(loc, { timeZone: "America/Toronto", hour: "2-digit", minute: "2-digit", hour12: lang !== "fr" }).format(new Date(iso))
+
+  const champ =
+    "mt-1.5 h-12 w-full rounded-sm border border-foreground/25 bg-white px-3.5 text-[17px] transition-colors focus:border-primary focus:outline-none"
+  const etiquette = "block text-foreground"
+  const pastille = (actif: boolean) =>
+    `cursor-pointer rounded-sm text-left transition-colors ${
+      actif
+        ? "border-0 bg-primary text-primary-foreground"
+        : "border border-foreground/25 bg-white text-foreground hover:border-primary hover:text-primary"
+    }`
+
+  const creneauxDuJour = jours.find((j) => j.date === jour)?.creneaux ?? []
+  const urgence = motifs.indexOf(motif) === INDEX_URGENCE
+
+  return (
+    <form name="rendez-vous" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={envoyer}>
+      <input type="hidden" name="form-name" value="rendez-vous" />
+      <input type="hidden" name="lang" value={lang} />
+      <input type="hidden" name="motif" value={motif} />
+      <p className="hidden">
+        <label>
+          <input name="bot-field" tabIndex={-1} autoComplete="off" />
+        </label>
+      </p>
+
+      {/* 1. Motif */}
+      <Etape numero="1" titre={t("rdv.etapeMotif")} />
+      <div className="mt-6 grid gap-2.5 sm:grid-cols-2" role="radiogroup" aria-label={t("rdv.etapeMotif")}>
+        {motifs.map((m) => (
+          <button
+            key={m}
+            type="button"
+            role="radio"
+            aria-checked={motif === m}
+            onClick={() => choisirMotif(m)}
+            className={`${pastille(motif === m)} min-h-14 px-4 py-3 text-[16px] leading-snug`}
+          >
+            {m}
+          </button>
+        ))}
+      </div>
+      {urgence && (
+        <p className="mt-5 rounded-sm border border-primary/40 bg-primary/5 p-4 text-[15px] leading-relaxed" role="note">
+          {t("rdv.urgenceAvis")}{" "}
+          <a href={`tel:${t("contact.phoneTel")}`} className="font-medium text-primary underline-offset-4 hover:underline">
+            {t("contact.phoneDisplay")}
+          </a>
+        </p>
+      )}
+
+      {/* 2. Date et heure */}
+      {motif && (
+        <div ref={refDate} className="mt-14 scroll-mt-28">
+          <Etape numero="2" titre={t("rdv.etapeDate")} />
+          {chargement && <p className="mt-6 text-foreground/70">{t("rdv.chargementPlages")}</p>}
+          {erreurPlages && !chargement && (
+            <p className="mt-6 text-[15px] text-red-700" role="alert">
+              {erreurPlages}
+            </p>
+          )}
+          {!chargement && !erreurPlages && jours.length === 0 && <p className="mt-6 text-foreground/70">{t("rdv.aucunePlage")}</p>}
+
+          {jours.length > 0 && (
+            <>
+              <div className="mt-6 flex gap-2 overflow-x-auto pb-2" role="radiogroup" aria-label={t("rdv.choisirJour")}>
+                {jours.map((j) => {
+                  const d = jourCourt(j.date)
+                  const actif = j.date === jour
+                  return (
+                    <button
+                      key={j.date}
+                      type="button"
+                      role="radio"
+                      aria-checked={actif}
+                      onClick={() => {
+                        setJour(j.date)
+                        setCreneau(null)
+                      }}
+                      className={`${pastille(actif)} flex min-w-[74px] shrink-0 flex-col items-center px-3 py-2.5 text-center`}
+                    >
+                      <span className="text-[12px] uppercase tracking-[0.12em] opacity-80">{d.semaine}</span>
+                      <span className="font-display text-[26px] font-semibold leading-none">{d.num}</span>
+                      <span className="text-[12px] opacity-80">{d.mois}</span>
+                    </button>
+                  )
+                })}
+              </div>
+
+              <p className="mt-6 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
+                {t("rdv.choisirHeure")}
+              </p>
+              <div className="mt-2.5 flex flex-wrap gap-2" role="radiogroup" aria-label={t("rdv.choisirHeure")}>
+                {creneauxDuJour.map((c) => (
+                  <button
+                    key={c.debut}
+                    type="button"
+                    role="radio"
+                    aria-checked={creneau?.debut === c.debut}
+                    onClick={() => choisirCreneau(c)}
+                    className={`${pastille(creneau?.debut === c.debut)} min-h-11 px-4 text-[15px]`}
+                  >
+                    {heureLisible(c.debut)}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+      )}
+
+      {/* 3. Coordonnées : sans elles, le rendez-vous n'est pas pris. */}
+      {creneau && (
+        <div ref={refCoord} className="mt-14 scroll-mt-28">
+          <input type="hidden" name="creneau" value={creneau.debut} />
+          <input type="hidden" name="creneauFin" value={creneau.fin} />
+          <input type="hidden" name="creneauLibelle" value={creneau.libelle} />
+
+          <Etape numero="3" titre={t("rdv.etapeCoordonnees")} />
+
+          <div className="mt-6 rounded-sm bg-surface p-5">
+            <p className="m-0 font-display text-[24px] font-semibold leading-[1.2]">{creneau.libelle}</p>
+            <p className="mt-1 text-foreground/85">{motif}</p>
+          </div>
+
+          <div className="mt-6 flex flex-wrap gap-5">
+            <label className="flex-[1_1_100%]">
+              <span className={etiquette}>{t("rdv.champNom")}</span>
+              <input type="text" name="nom" required autoComplete="name" className={champ} />
+            </label>
+            <label className="flex-[1_1_240px]">
+              <span className={etiquette}>{t("rdv.champTelephoneTexto")}</span>
+              <input type="tel" name="telephone" required autoComplete="tel" inputMode="tel" className={champ} />
+            </label>
+            <label className="flex-[1_1_240px]">
+              <span className={etiquette}>{t("rdv.champCourrielRequis")}</span>
+              <input type="email" name="courriel" required autoComplete="email" className={champ} />
+            </label>
+            <label className="flex-[1_1_240px]">
+              <span className={etiquette}>{t("rdv.champPremiereVisite")}</span>
+              <select name="premiereVisite" required defaultValue={t("rdv.oui")} className={champ}>
+                <option>{t("rdv.oui")}</option>
+                <option>{t("rdv.non")}</option>
+              </select>
+            </label>
+            <label className="flex-[1_1_240px]">
+              <span className={etiquette}>{t("rdv.champCouverture")}</span>
+              <select name="couverture" required defaultValue={couvertures[0]} className={champ}>
+                {couvertures.map((c) => (
+                  <option key={c}>{c}</option>
+                ))}
+              </select>
+            </label>
+            {urgence && (
+              <label className="flex-[1_1_100%]">
+                <span className={etiquette}>{t("rdv.champDouleur")}</span>
+                <select name="douleur" required defaultValue={t("rdv.non")} className={champ}>
+                  <option>{t("rdv.non")}</option>
+                  <option>{t("rdv.douleurLegere")}</option>
+                  <option>{t("rdv.douleurForte")}</option>
+                </select>
+              </label>
+            )}
+            <label className="flex-[1_1_100%]">
+              <span className={etiquette}>{t("rdv.champPrecisions")}</span>
+              <textarea name="precisions" rows={2} maxLength={400} className={`${champ} h-auto py-3`} />
+            </label>
+            <p className="m-0 flex-[1_1_100%] text-[15px] text-foreground/75">
+              {t("rdv.noteFormulaire")}{" "}
+              <Link href={`/${lang}/confidentialite`} className="text-primary underline-offset-4 hover:underline">
+                {t("rdv.noteFormulaireLien")}
+              </Link>
+              .
+            </p>
+          </div>
+
+          <label className="mt-6 flex cursor-pointer items-start gap-3 text-base leading-[1.4]">
+            <input
+              type="checkbox"
+              name="consentement"
+              value="oui"
+              required
+              checked={consentement}
+              onChange={(e) => setConsentement(e.target.checked)}
+              className="mt-1 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
+            />
+            <span>{avecLogo(t("rdv.consentement"))}</span>
+          </label>
+
+          <p className="mt-6 text-[15px] text-foreground/80">{t("rdv.apresEnvoi")}</p>
+
+          {erreur && (
+            <p className="mt-4 text-[15px] text-red-700" role="alert">
+              {erreur}
+            </p>
+          )}
+
+          <button
+            type="submit"
+            disabled={!consentement || envoi}
+            className="mt-6 inline-flex min-h-12 cursor-pointer items-center justify-center rounded-sm border-0 bg-primary px-[26px] text-base font-medium text-primary-foreground transition-colors hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-primary"
+          >
+            {envoi ? t("rdv.envoiEnCours") : t("rdv.reserver")}
+          </button>
+        </div>
+      )}
+    </form>
+  )
+}
 
 function Etape({ numero, titre }: { numero: string; titre: string }) {
   return (

@@ -17,10 +17,15 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
  * une page de fin, pas une page qu'on parcourt. Elle n'est pas indexée — elle
  * n'a de sens qu'au sortir d'un envoi.
  */
-export default async function MerciPage(props: { params: Promise<{ lang: string }> }) {
+export default async function MerciPage(props: {
+  params: Promise<{ lang: string }>
+  searchParams: Promise<Record<string, string | string[] | undefined>>
+}) {
   const params = await props.params
   const lang = params.lang as Locale
   const t = getTranslations(lang)
+  // ?rdv=1 : arrivée depuis la prise de rendez-vous.
+  const rdv = (await props.searchParams).rdv === "1"
 
   return (
     <section className="relative flex min-h-[680px] flex-col overflow-hidden bg-hero text-white">
@@ -29,10 +34,10 @@ export default async function MerciPage(props: { params: Promise<{ lang: string 
           [ {t("merci.label")} ]
         </p>
         <h1 className="mt-4 max-w-[20ch] font-display text-[clamp(38px,5.6vw,68px)] font-semibold leading-[1.02]">
-          {t("merci.title")}
+          {t(rdv ? "merci.rdvTitle" : "merci.title")}
         </h1>
         <p className="mt-6 max-w-[58ch] text-[clamp(17px,1.5vw,20px)] leading-[1.55] text-white/[0.88]">
-          {t("merci.body")}
+          {t(rdv ? "merci.rdvBody" : "merci.body")}
         </p>
 
         <div className="mt-9 flex flex-wrap gap-3">
