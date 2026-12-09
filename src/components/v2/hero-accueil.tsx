@@ -8,6 +8,13 @@ interface Espace {
   nom: string
 }
 
+interface OffreItem {
+  titre: string
+  texte: string
+  lien: string
+  motif: string
+}
+
 /**
  * Plan d'ouverture de l'accueil.
  *
@@ -21,6 +28,7 @@ interface Espace {
 export function HeroAccueil({ lang }: { lang: Locale }) {
   const t = getTranslations(lang)
   const espaces = getTranslationObjectList<Espace>(lang, "accueil.hero.espaces")
+  const offres = getTranslationObjectList<OffreItem>(lang, "accueil.hero.offre.items")
 
   return (
     <section className="relative flex min-h-[clamp(640px,100svh,900px)] flex-col overflow-hidden bg-hero text-white">
@@ -52,6 +60,29 @@ export function HeroAccueil({ lang }: { lang: Locale }) {
             >
               {t("accueil.hero.appeler")}
             </a>
+          </div>
+
+          {/* Offre d'ouverture : consultation et urgence gratuites.
+              La mention du prix régulier et de la date de fin suit les règles
+              de publicité de l'ODQ et doit rester visible avec l'offre. */}
+          <div className="mt-10 max-w-[680px]">
+            <p className="m-0 text-[13px] font-medium uppercase tracking-[0.16em] text-surface-alt">
+              {t("accueil.hero.offre.surtitre")}
+            </p>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              {offres.map((o) => (
+                <Link
+                  key={o.motif}
+                  href={`/${lang}/rendez-vous?motif=${o.motif}`}
+                  className="group flex flex-col rounded-sm border border-white/25 bg-white/[0.07] p-5 text-white no-underline transition-colors hover:border-primary hover:bg-white/[0.11]"
+                >
+                  <span className="font-display text-[26px] font-semibold leading-[1.1]">{o.titre}</span>
+                  <span className="mt-2 text-[15px] leading-[1.5] text-white/85">{o.texte}</span>
+                  <span className="mt-4 text-[15px] font-medium text-primary-pale group-hover:text-white">{o.lien} →</span>
+                </Link>
+              ))}
+            </div>
+            <p className="mt-3 text-[13px] leading-[1.5] text-white/70">{t("accueil.hero.offre.mention")}</p>
           </div>
         </div>
 

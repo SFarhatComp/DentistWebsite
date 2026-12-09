@@ -630,7 +630,25 @@
           "num": "III",
           "nom": "Le laboratoire dentaire intégré"
         }
-      ]
+      ],
+      "offre": {
+        "surtitre": "Offre d'ouverture · jusqu'au 7 mars 2027",
+        "items": [
+          {
+            "titre": "Consultation gratuite",
+            "texte": "Prothèse, esthétique, dents de sagesse ou aligneurs : un rendez-vous de 30 minutes où le Dr Ramdani examine et vous explique vos options et leurs coûts.",
+            "lien": "Réserver ma consultation",
+            "motif": "consultation"
+          },
+          {
+            "titre": "Urgence : consultation gratuite",
+            "texte": "Douleur, dent cassée, enflure : rendez-vous le jour même selon les disponibilités. L'examen, et une radiographie de la dent si elle est utile, sont gratuits.",
+            "lien": "Réserver une urgence",
+            "motif": "urgence"
+          }
+        ],
+        "mention": "Service de consultation : prix exceptionnel 0 $, prix régulier 105 $, jusqu'au 7 mars 2027. Les traitements ne sont pas inclus."
+      }
     },
     "reservation": {
       "motifLabel": "Motif",
@@ -641,8 +659,8 @@
       "motifs": [
         "Examen complet (nouveau patient)",
         "Examen complet et nettoyage (nouveau patient)",
-        "Urgence dentaire",
-        "Consultation de 30 min (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
+        "Urgence dentaire (consultation gratuite)",
+        "Consultation gratuite (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
         "Nettoyage (patient du studio)",
         "Prothèse",
         "Réparer une dent",
@@ -802,7 +820,7 @@
       ]
     },
     "metaTitre": "Dentiste à Ahuntsic, Montréal | Studio Dentaire [de facto]",
-    "metaDescription": "Studio dentaire indépendant à Ahuntsic. Dr Bader Ramdani, dentiste généraliste. Consultation de 30 minutes, première visite complète, urgences, laboratoire sur place. RCSD accepté.",
+    "metaDescription": "Dentiste à Ahuntsic. Consultation et urgence gratuites (prix régulier 105 $) jusqu'au 7 mars 2027. Dr Bader Ramdani, dentiste généraliste. RCSD accepté.",
     "atouts": {
       "surtitre": "[ Au studio ]",
       "titre": "Comprendre avant de traiter",
@@ -832,10 +850,10 @@
   },
   "urgence": {
     "bandeTitre": "Urgence dentaire",
-    "bandeTexte": "Douleur, dent cassée, enflure ? Un rendez-vous le jour même est possible selon les disponibilités, pendant nos heures. Appelez le",
+    "bandeTexte": "Douleur, dent cassée, enflure ? Consultation d'urgence gratuite. Un rendez-vous le jour même est possible selon les disponibilités, pendant nos heures. Appelez le",
     "bandeLien": "Que faire en cas d'urgence →",
-    "metaTitre": "Urgence dentaire à Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Rendez-vous le jour même selon les disponibilités, pendant nos heures. Service de consultation d'urgence : prix exceptionnel 0 $, prix régulier 105 $, jusqu'au 7 mars 2027.",
+    "metaTitre": "Urgence dentaire à Ahuntsic : consultation gratuite | Studio Dentaire [de facto]",
+    "metaDescription": "Urgence dentaire à Ahuntsic : douleur, dent cassée, enflure. Consultation d'urgence gratuite (prix régulier 105 $) jusqu'au 7 mars 2027. Rendez-vous le jour même selon les disponibilités.",
     "surtitre": "[ Urgence ]",
     "titre": "Urgence dentaire à Ahuntsic",
     "chapeau1": "Douleur, dent cassée, enflure ? Appelez le",
@@ -1001,7 +1019,7 @@
   },
   "visite": {
     "metaTitre": "Première visite chez le dentiste à Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Votre première visite au Studio Dentaire [de facto] : 301 $ pour l'examen complet, le nettoyage et un rapport illustré, ou une consultation de 30 minutes. Quoi apporter, couverture et paiement.",
+    "metaDescription": "Votre première visite au Studio Dentaire [de facto] : 301 $ pour l'examen complet, le nettoyage et un rapport illustré, ou une consultation gratuite. Quoi apporter, couverture et paiement.",
     "surtitre": "[ Première visite ]",
     "titre": "Votre première visite chez le dentiste, à Ahuntsic",
     "intro": "Un bilan bucco-dentaire complet. On vous écoute, on examine, on explique. Vous repartez avec un résumé écrit et des conseils adaptés, sans obligation de traitement.",
@@ -1963,8 +1981,8 @@
     "motifs": [
       "Examen complet (nouveau patient)",
       "Examen complet et nettoyage (nouveau patient)",
-      "Urgence dentaire",
-      "Consultation de 30 min (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
+      "Urgence dentaire (consultation gratuite)",
+      "Consultation gratuite (prothèse, esthétique, dents de sagesse, aligneurs, urgence)",
       "Nettoyage (patient du studio)",
       "Prothèse",
       "Réparer une dent",
@@ -2078,7 +2096,7 @@
   },
   "nouveauPatient": {
     "metaTitre": "Dentiste à Ahuntsic qui accepte les nouveaux patients",
-    "metaDescription": "Première visite complète à 301 $ : examen, nettoyage, 30 minutes au bureau et rapport écrit illustré. Le Studio Dentaire [de facto], à Ahuntsic, accepte les nouveaux patients.",
+    "metaDescription": "Première visite complète à 301 $ : examen, nettoyage et rapport écrit illustré. Consultation et urgence gratuites. Studio Dentaire [de facto], à Ahuntsic.",
     "titre": "Dentiste à Ahuntsic qui accepte les nouveaux patients",
     "intro": "Une première visite complète d'environ 1 h 30 : examen, nettoyage, puis 30 minutes au bureau pour tout regarder ensemble. Vous décidez de la suite.",
     "atouts": [
@@ -2133,7 +2151,7 @@
   "offres": {
     "surtitre": "[ Prix de la maison ]",
     "titre": "La première visite complète : 301 $",
-    "intro": "Environ 1 h 30, pour les nouveaux patients. On examine, on nettoie, puis on s'assoit au bureau pour tout regarder ensemble.",
+    "intro": "Environ 1 h 30,. On examine, on nettoie, puis on s'assoit au bureau pour tout regarder ensemble.",
     "comprendTitre": "Comprend",
     "comprend": [
       "Examen complet, radiographies et photos",
@@ -2150,8 +2168,8 @@
     "visiteLien": "Voir la première visite"
   },
   "consultations": {
-    "metaTitre": "Consultation à Ahuntsic : prothèse, esthétique, dents de sagesse, aligneurs, urgence | Studio Dentaire [de facto]",
-    "metaDescription": "Consultation de 30 minutes à Ahuntsic : prothèse, esthétique, dents de sagesse, aligneurs ou urgence. Service de consultation : prix exceptionnel 0 $, prix régulier 105 $, jusqu'au 7 mars 2027.",
+    "metaTitre": "Consultation dentaire gratuite à Ahuntsic | Studio Dentaire [de facto]",
+    "metaDescription": "Consultation gratuite à Ahuntsic : prothèse, esthétique, dents de sagesse, aligneurs ou urgence. Prix régulier 105 $, offre valide jusqu'au 7 mars 2027.",
     "surtitre": "[ Consultation ]",
     "titre": "Consultation : prothèse, esthétique, dents de sagesse, aligneurs, urgence",
     "intro": "30 minutes pour regarder votre projet avec le Dr Bader Ramdani, dentiste généraliste, et comprendre vos options et leurs coûts. Service de consultation : prix exceptionnel 0 $, prix régulier 105 $, jusqu'au 7 mars 2027. Inclut la consultation d'urgence, d'esthétique, de prothèse, de dents de sagesse et d'aligneurs.",
@@ -2256,7 +2274,7 @@
   },
   "couronnes": {
     "metaTitre": "Couronnes, ponts et prothèses à Ahuntsic, laboratoire sur place | Studio Dentaire [de facto]",
-    "metaDescription": "Couronnes, ponts et prothèses conçus et fabriqués dans le laboratoire du Studio Dentaire [de facto], à Ahuntsic. Consultation de 30 minutes. RCSD accepté.",
+    "metaDescription": "Couronnes, ponts et prothèses conçus et fabriqués dans le laboratoire du Studio Dentaire [de facto], à Ahuntsic. Consultation gratuite. RCSD accepté.",
     "surtitre": "[ Couronnes, ponts et prothèses ]",
     "titre": "Service de couronnes, de ponts et de prothèses à Ahuntsic",
     "intro": "Les pièces sont conçues et fabriquées dans le laboratoire du studio. Le Dr Bader Ramdani, dentiste généraliste, suit chaque étape, de l'examen à la pose.",
