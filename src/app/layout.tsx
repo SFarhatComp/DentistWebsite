@@ -96,18 +96,32 @@ const jsonLd = {
   logo: `${SITE}/v2/logo.svg`,
   priceRange: "$$",
   currenciesAccepted: "CAD",
-  paymentAccepted: "Comptant, débit, carte de crédit",
+  paymentAccepted: "Comptant, débit, carte de crédit, Régime canadien de soins dentaires (RCSD)",
   inLanguage: ["fr-CA", "en-CA"],
+  // Quartiers que le studio vise (decision du 6 octobre 2026) : c'est ce que
+  // lisent Google et les assistants pour repondre a « dentiste a Villeray ».
   areaServed: [
     { "@type": "City", name: "Montréal" },
     { "@type": "AdministrativeArea", name: "Ahuntsic-Cartierville" },
+    { "@type": "Place", name: "Ahuntsic, Montréal" },
+    { "@type": "Place", name: "Cartierville, Montréal" },
+    { "@type": "AdministrativeArea", name: "Montréal-Nord" },
+    { "@type": "Place", name: "Villeray, Montréal" },
+    { "@type": "Place", name: "Saint-Michel, Montréal" },
+    { "@type": "Place", name: "Sud de Laval" },
   ],
+  isAcceptingNewPatients: true,
+  knowsLanguage: ["fr", "en", "ar"],
+  sameAs: ["https://www.instagram.com/de.facto.studio/"],
   medicalSpecialty: "Dentistry",
   founder: { "@id": `${SITE}/#dr-bader-ramdani` },
   employee: { "@id": `${SITE}/#dr-bader-ramdani` },
   // Du lundi au jeudi 12 h – 20 h, samedi 10 h – 14 h (horaire du 6 décembre 2026).
+  // Le vendredi 12 h – 20 h s'ajoute apres le 18 decembre 2026, dernier vendredi
+  // du Dr Ramdani a l'exterieur : validFrom le fait entrer en vigueur seul.
   openingHoursSpecification: [
     { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "12:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Friday"], opens: "12:00", closes: "20:00", validFrom: "2026-12-19" },
     { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday"], opens: "10:00", closes: "14:00" },
   ],
   availableService: [
@@ -116,6 +130,11 @@ const jsonLd = {
     { "@type": "MedicalProcedure", name: "Urgence dentaire" },
     { "@type": "MedicalProcedure", name: "Couronnes, ponts et prothèses" },
     { "@type": "MedicalProcedure", name: "Traitement de canal" },
+    { "@type": "MedicalProcedure", name: "Obturations" },
+    { "@type": "MedicalProcedure", name: "Extraction et dents de sagesse" },
+    { "@type": "MedicalProcedure", name: "Aligneurs transparents" },
+    { "@type": "MedicalProcedure", name: "Facettes et blanchiment" },
+    { "@type": "MedicalProcedure", name: "Dentisterie familiale et pour enfants" },
   ],
 }
 

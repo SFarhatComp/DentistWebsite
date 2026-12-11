@@ -8,6 +8,7 @@ import { getTranslations } from "@/lib/i18n"
 import { i18n } from "@/lib/i18n-config"
 import * as Ic from "@/components/v2/icones"
 import { metaPage } from "@/lib/metadonnees"
+import { DonneesStructurees, faqJsonLd } from "@/components/donnees-structurees"
 import type { Locale } from "@/types"
 
 export function generateStaticParams() {
@@ -57,8 +58,27 @@ export default async function FicheServicePage(props: {
     .map((r) => tous.find((x) => x.slug === r))
     .filter((x): x is NonNullable<typeof x> => Boolean(x))
 
+  // Le soin, rattache au studio : un assistant qui lit cette page sait ou il
+  // est offert, sans avoir a deviner le lien avec la fiche de l'etablissement.
+  const SITE = "https://studiodefacto.ca"
+  const soinJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    url: `${SITE}/${lang}/services/${slug}`,
+    name: s.title,
+    description: s.shortDescription,
+    inLanguage: lang === "fr" ? "fr-CA" : "en-CA",
+    about: { "@type": "MedicalProcedure", name: s.title, description: s.shortDescription },
+    publisher: { "@id": `${SITE}/#studio` },
+    provider: { "@id": `${SITE}/#studio` },
+  }
+
   return (
     <>
+      <DonneesStructurees donnees={soinJsonLd} />
+      {s.faq && s.faq.length > 0 && (
+        <DonneesStructurees donnees={faqJsonLd(s.faq.map((x) => ({ question: x.question, reponse: x.answer })))} />
+      )}
       {/* En-tête sombre : l'en-tête du site flotte par-dessus. */}
       <section className="relative flex min-h-[680px] flex-col overflow-hidden bg-hero text-white">
         <div
