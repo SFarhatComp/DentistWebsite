@@ -4,6 +4,7 @@ import Link from "next/link"
 import { HeroPage } from "@/components/v2/hero-page"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import { metaPage } from "@/lib/metadonnees"
+import { DonneesStructurees, faqJsonLd } from "@/components/donnees-structurees"
 import type { Locale } from "@/types"
 
 interface Question {
@@ -49,8 +50,17 @@ export default async function FaqPage(props: { params: Promise<{ lang: string }>
     )
   }
 
+  // Texte brut des reponses pour les donnees structurees : le repere {lien}
+  // est remplace par le texte du lien, sans balise.
+  const faqDonnees = faqJsonLd(
+    groupes.flatMap((g) =>
+      g.questions.map((x) => ({ question: x.q, reponse: x.lien ? x.r.replace("{lien}", x.lien.texte) : x.r }))
+    )
+  )
+
   return (
     <>
+      <DonneesStructurees donnees={faqDonnees} />
       <HeroPage lang={lang} surtitre={t("faqPage.surtitre")} titre={t("faqPage.titre")} intro={`${t("faqPage.introAvant")}514 863-7805${t("faqPage.introApres")}`} image="/v2/salle-attente.webp" alt="" hauteur={560} />
 
       <section className="bg-background">
