@@ -3,7 +3,7 @@ import { getTranslationList, getTranslations } from "@/lib/i18n"
 import type { Locale } from "@/types"
 
 /**
- * Les deux offres du studio, côte à côte : la consultation gratuite de
+ * Les deux offres du studio, côte à côte : la consultation de
  * 30 minutes et la première visite complète.
  *
  * Chaque carte dit ce qui est compris et ce qui ne l'est pas : un prix annoncé
