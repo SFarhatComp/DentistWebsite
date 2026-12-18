@@ -4,7 +4,7 @@ import type { Locale } from "@/types"
 
 /**
  * Les deux offres du studio, côte à côte : la consultation gratuite de
- * 30 minutes et la première visite complète au prix de la maison.
+ * 30 minutes et la première visite complète.
  *
  * Chaque carte dit ce qui est compris et ce qui ne l'est pas : un prix annoncé
  * sans son contenu laisserait le patient deviner.
@@ -69,7 +69,6 @@ export function BlocOffres({
             </ul>
           </>
         )}
-        <p className="mt-4 font-medium">{t("offres.panoramique")}</p>
         <p className="mt-3 text-[15px] leading-relaxed text-foreground/75">{t("offres.note")}</p>
         {sansLien !== "premiere-visite" && (
           <Link href={`/${lang}/premiere-visite`} className={`${lien} mt-auto pt-6 text-primary`}>

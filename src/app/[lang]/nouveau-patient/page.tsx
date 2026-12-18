@@ -1,7 +1,6 @@
 import type { Metadata } from "next"
 import { avecLogo } from "@/components/v2/logo"
 import Link from "next/link"
-import { GrilleFilets, CaseFilets } from "@/components/v2/grille-filets"
 import { getTranslationList, getTranslationObjectList, getTranslations } from "@/lib/i18n"
 import { i18n } from "@/lib/i18n-config"
 import { metaPage } from "@/lib/metadonnees"
@@ -28,11 +27,6 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
  * Hors du groupe (site) : pas de menu, pas de pied de page complet. Une page
  * d'annonce n'offre qu'une porte — réserver ou appeler — et chaque lien de
  * sortie supplémentaire coûte des visiteurs qui ont été payés pour venir.
- *
- * Les deux prix sont volontairement de la même taille (44 px), comme l'exige
- * l'article 3.09.07 du Code de déontologie des dentistes : un prix barré en
- * petit à côté d'un prix d'appel en gros serait une annonce trompeuse. Qui
- * modifiera cette page doit garder cette égalité.
  * ----------------------------------------------------------------------- */
 
 export default async function NouveauPatientPage(props: { params: Promise<{ lang: string }> }) {
@@ -45,7 +39,6 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
   const heures = getTranslationList(lang, "nouveauPatient.heures")
   const faq = getTranslationObjectList<Question>(lang, "nouveauPatient.faq")
 
-  const prix = "m-0 mt-2 font-display text-[44px] leading-none"
 
   return (
     <div className="relative bg-background">
@@ -118,23 +111,6 @@ export default async function NouveauPatientPage(props: { params: Promise<{ lang
             {t("nouveauPatient.offreTitre")}
           </h2>
 
-          {/* Les deux prix de la maison, de taille égale : sans et avec panoramique. */}
-          <GrilleFilets className="mt-8 max-w-[560px]">
-            <CaseFilets base={200} fond="bg-background" className="p-5">
-              <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
-                {t("nouveauPatient.prixRegulierEtiquette")}
-              </p>
-              <p className={prix}>{t("nouveauPatient.prixRegulier")}</p>
-            </CaseFilets>
-            <CaseFilets base={200} fond="bg-background" className="p-5">
-              <p className="m-0 text-[13px] font-medium uppercase leading-[1.6] tracking-[0.16em] text-muted-foreground">
-                {t("nouveauPatient.prixOuvertureEtiquette")}
-              </p>
-              <p className={prix}>{t("nouveauPatient.prixOuverture")}</p>
-            </CaseFilets>
-          </GrilleFilets>
-
-          <p className="mt-5 text-base text-foreground/80">{t("nouveauPatient.offreCondition")}</p>
 
           <div className="mt-10 flex flex-wrap gap-12">
             <div className="flex-[1_1_320px]">
