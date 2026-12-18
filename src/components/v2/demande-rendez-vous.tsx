@@ -200,8 +200,6 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
           </div>
         </div>
       )}
-      {(estConsultation || urgence) && (
-      )}
       {urgence && (
         <p className="mt-5 rounded-sm border border-primary/40 bg-primary/5 p-4 text-[15px] leading-relaxed" role="note">
           {t("rdv.urgenceAvis")}{" "}
