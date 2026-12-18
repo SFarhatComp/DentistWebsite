@@ -1001,7 +1001,7 @@
   },
   "visite": {
     "metaTitre": "First dental visit in Ahuntsic | Studio Dentaire [de facto]",
-    "metaDescription": "Your first visit at Studio Dentaire [de facto]: $301 for the complete examination, cleaning and an illustrated report, or a 30-minute consultation. What to bring, coverage and payment.",
+    "metaDescription": "Your first visit at Studio Dentaire [de facto]: the complete examination, cleaning and an illustrated report, or a 30-minute consultation. What to bring, coverage and payment.",
     "surtitre": "[ First visit ]",
     "titre": "Your first visit to the dentist, in Ahuntsic",
     "intro": "A complete oral health assessment. We listen, we examine, we explain. You leave with a written summary and advice suited to you, with no obligation to proceed.",
@@ -1066,7 +1066,7 @@
         ]
       },
       {
-        "num": "About 1 h 30 · $301",
+        "num": "About 1 h 30",
         "titre": "Complete examination and cleaning.",
         "intro": "The complete examination, followed by the cleaning.",
         "points": [
@@ -2078,7 +2078,7 @@
   },
   "nouveauPatient": {
     "metaTitre": "Dentist in Ahuntsic accepting new patients",
-    "metaDescription": "Complete first visit for $301: examination, cleaning, 30 minutes at the office and an illustrated written report. Studio Dentaire [de facto], in Ahuntsic, accepts new patients.",
+    "metaDescription": "Complete first visit: examination, cleaning, 30 minutes at the office and an illustrated written report. Studio Dentaire [de facto], in Ahuntsic, accepts new patients.",
     "titre": "Dentist in Ahuntsic accepting new patients",
     "intro": "A complete first visit of about an hour and a half: examination, cleaning, then 30 minutes at the office to look at everything together. You decide what comes next.",
     "atouts": [
@@ -2087,12 +2087,7 @@
       "Integrated dental laboratory"
     ],
     "ctaPrincipal": "See the free slots",
-    "offreTitre": "The complete first visit, at the house price",
-    "prixRegulierEtiquette": "Complete first visit",
-    "prixRegulier": "$301",
-    "prixOuvertureEtiquette": "With panoramic X-ray",
-    "prixOuverture": "$395",
-    "offreCondition": "For new patients. The panoramic X-ray is added only if it is indicated.",
+    "offreTitre": "The complete first visit",
     "comprendTitre": "Includes",
     "comprend": [
       "Complete examination, X-rays and photos",
@@ -2131,8 +2126,8 @@
     "piedAccessibilite": "Accessibility"
   },
   "offres": {
-    "surtitre": "[ House price ]",
-    "titre": "The complete first visit: $301",
+    "surtitre": "[ Getting started ]",
+    "titre": "The complete first visit",
     "intro": "About 1 h 30, for new patients. We examine, we clean, then we sit down at the office to look at everything together.",
     "comprendTitre": "Includes",
     "comprend": [
@@ -2141,7 +2136,6 @@
       "30 minutes at the office, with your images on screen",
       "A written, illustrated report to keep"
     ],
-    "panoramique": "$395 if a panoramic X-ray is indicated.",
     "note": "Treatments recommended after the visit are not included: you receive a written estimate before starting.",
     "consultTitre": "30-minute consultation",
     "consultTexte": "For dentures, aesthetics, wisdom teeth, clear aligners or an emergency: Dr Bader Ramdani, general dentist, takes a look, then explains the options and their costs.",
