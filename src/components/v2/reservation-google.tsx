@@ -6,7 +6,7 @@ import type { Locale } from "@/types"
  * passe par le formulaire en trois temps (demande-rendez-vous.tsx). Gardée pour
  * pouvoir la remettre au besoin.
  *
- * Réservation en ligne de la consultation gratuite (30 min).
+ * Réservation en ligne de la consultation (30 min).
  *
  * La page de réservation vit dans Google Agenda (compte direction@) : les
  * plages libres viennent directement de l'agenda du studio, et la réservation

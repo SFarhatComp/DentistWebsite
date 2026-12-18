@@ -24,7 +24,7 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
 }
 
 /**
- * Page d'atterrissage de la consultation gratuite (publicités, fiche Google).
+ * Page d'atterrissage de la consultation (publicités, fiche Google).
  * Elle dit d'abord ce qui est compris et ce qui ne l'est pas : une offre
  * gratuite qui cache ses limites attire des demandes qu'on devra décevoir.
  */

@@ -45,7 +45,7 @@ const CLES_MOTIF = [
   "autre",
 ]
 const INDEX_URGENCE = 2
-/** Motif « Consultation gratuite » : on demande laquelle, pour qu'Ethos classe la demande. */
+/** Motif « Consultation » : on demande laquelle, pour qu'Ethos classe la demande. */
 const INDEX_CONSULTATION = 3
 
 export function DemandeRendezVous({ lang }: { lang: Locale }) {
@@ -201,7 +201,6 @@ export function DemandeRendezVous({ lang }: { lang: Locale }) {
         </div>
       )}
       {(estConsultation || urgence) && (
-        <p className="mt-5 text-[15px] font-medium leading-relaxed text-foreground">{t("rdv.offreConsultation")}</p>
       )}
       {urgence && (
         <p className="mt-5 rounded-sm border border-primary/40 bg-primary/5 p-4 text-[15px] leading-relaxed" role="note">
