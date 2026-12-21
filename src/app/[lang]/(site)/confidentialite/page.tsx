@@ -6,6 +6,7 @@ import { metaPage } from "@/lib/metadonnees"
 import type { Locale } from "@/types"
 
 interface Section {
+  id?: string
   title: string
   body: string
 }
@@ -41,7 +42,7 @@ export default async function ConfidentialitePage(props: { params: Promise<{ lan
 
             <div className="mt-12 grid gap-x-16 gap-y-10 md:grid-cols-2">
               {sections.map((s, i) => (
-                <div key={s.title} className="border-t border-foreground/15 pt-8">
+                <div key={s.title} id={s.id} className="scroll-mt-28 border-t border-foreground/15 pt-8">
                   <div className="flex items-baseline gap-3">
                     <span className="font-display text-[22px] leading-none text-muted-foreground tabular-nums">
                       {String(i + 1).padStart(2, "0")}
