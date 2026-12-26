@@ -7,18 +7,18 @@ import type { Locale } from "@/types"
 
 const TXT = {
   fr: {
-    titreMeta: "Questionnaire de santé — Studio Dentaire [de facto]",
+    titreMeta: "Questionnaire médicodentaire — Studio Dentaire [de facto]",
     surtitre: "[ Avant votre visite ]",
-    titre: "Questionnaire de santé",
+    titre: "Questionnaire médicodentaire",
     intro:
-      "Cinq minutes avant votre rendez-vous, pour que le dentiste connaisse votre santé avant de vous voir. Vos réponses vont directement au Studio, sur notre serveur à la clinique, et sont revues avec vous sur place.",
+      "Le questionnaire du Studio, en ligne : une dizaine de minutes avant votre rendez-vous, pour que le dentiste connaisse votre santé avant de vous voir. Vos réponses vont directement au Studio et sont revues avec vous sur place.",
   },
   en: {
-    titreMeta: "Health questionnaire — Studio Dentaire [de facto]",
+    titreMeta: "Medical and dental questionnaire — Studio Dentaire [de facto]",
     surtitre: "[ Before your visit ]",
-    titre: "Health questionnaire",
+    titre: "Medical and dental questionnaire",
     intro:
-      "Five minutes before your appointment, so the dentist knows your health before seeing you. Your answers go directly to the Studio, on our server at the clinic, and are reviewed with you at the visit.",
+      "The Studio's questionnaire, online: about ten minutes before your appointment, so the dentist knows your health before seeing you. Your answers go directly to the Studio and are reviewed with you at the visit.",
   },
 } as const
 
