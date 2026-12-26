@@ -2056,6 +2056,7 @@
     "champPrecisions": "Autre chose à nous signaler ? (facultatif)",
     "chargementPlages": "Recherche des plages libres…",
     "aucunePlage": "Aucune plage libre pour ce motif dans les prochaines semaines. Appelez le 514 863-7805 : on trouvera une solution.",
+    "plagePrise": "Cette plage vient d'être prise par une autre personne. Choisissez une autre heure : vos coordonnées sont gardées.",
     "erreurPlages": "Impossible d'afficher les plages pour l'instant. Appelez le 514 863-7805.",
     "recapTitre": "Votre demande",
     "recapNote": "Le studio vous rappelle dans l'heure, pendant ses heures d'ouverture, pour confirmer. La plage n'est pas réservée tant que cet appel n'a pas eu lieu.",

@@ -2056,6 +2056,7 @@
     "champPrecisions": "Anything else we should know? (optional)",
     "chargementPlages": "Looking for free slots…",
     "aucunePlage": "No free slot for this reason in the coming weeks. Call 514 863-7805 and we will find a solution.",
+    "plagePrise": "Someone has just taken this slot. Please choose another time: your details have been kept.",
     "erreurPlages": "The slots cannot be shown right now. Please call 514 863-7805.",
     "recapTitre": "Your request",
     "recapNote": "The studio calls you back within the hour, during opening hours, to confirm. The slot is not reserved until that call has taken place.",

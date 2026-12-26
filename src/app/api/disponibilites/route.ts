@@ -9,6 +9,7 @@ import {
   type Intervalle,
   type Plage,
 } from "@/lib/disponibilites"
+import { occupationsEthos } from "@/lib/agenda-ethos"
 import { agendaPlages, fenetresAgenda, lireCreds, periodesOccupees } from "@/lib/google-calendar"
 import { HORIZON_JOURS } from "@/lib/plages-en-ligne"
 
@@ -16,14 +17,16 @@ import { HORIZON_JOURS } from "@/lib/plages-en-ligne"
  * Plages proposables pour une demande de rendez-vous.
  *
  *   source: "agenda"   les plages tiennent compte de l'agenda réel ;
- *   source: "horaires" l'agenda n'est pas configuré ou n'a pas répondu, on
- *                      retombe sur les fenêtres du tableau seules.
+ *   source: "horaires" Ethos n'a pas répondu, on retombe sur les fenêtres du
+ *                      tableau seules.
  *
- * Aucun détail d'événement ne sort d'ici : voir lib/google-calendar.ts.
+ * Les plages prises viennent de l'agenda d'Ethos (lib/agenda-ethos.ts) et,
+ * s'il est configuré, de Google Agenda (lib/google-calendar.ts). Aucun détail
+ * de rendez-vous ne sort d'ici.
  *
- * Mise en cache 60 s au CDN de Netlify, par motif : protège le quota de
- * l'API Google si la page est très visitée ou martelée. Un créneau pris
- * entre-temps est de toute façon revérifié à la réception de la demande.
+ * Mise en cache 10 s au CDN de Netlify, par motif : protège Ethos si la page
+ * est martelée. Avec ?verif=…, rien n'est mis en cache : le formulaire s'en
+ * sert pour revérifier la plage juste avant l'envoi.
  * ----------------------------------------------------------------------- */
 
 export const dynamic = "force-dynamic"
@@ -43,23 +46,28 @@ export async function GET(req: Request) {
   let source: "agenda" | "horaires" = "horaires"
   let motifRepli: string | undefined
 
+  try {
+    occupees = await occupationsEthos()
+    source = "agenda"
+  } catch (e) {
+    console.error("[disponibilites] agenda d'Ethos illisible :", e)
+    motifRepli = "ethos-illisible"
+  }
+
   if (lireCreds()) {
     try {
       const [occ, fen] = await Promise.all([
         periodesOccupees(debut, fin),
         agendaPlages() ? fenetresAgenda(debut, fin).then(sansFeries) : Promise.resolve(null),
       ])
-      occupees = occ
+      occupees = [...occupees, ...occ]
       if (fen) fenetres = fen
-      source = "agenda"
     } catch (e) {
       // On n'expose pas le détail au visiteur, mais on le journalise : un agenda
       // non partagé avec le compte de service est silencieux autrement.
       console.error("[disponibilites] agenda illisible :", e)
-      motifRepli = "agenda-illisible"
+      motifRepli = motifRepli ?? "agenda-illisible"
     }
-  } else {
-    motifRepli = "non-configure"
   }
 
   const plages: Plage[] = plagesLibres(fenetres, occupees, duree)
@@ -85,8 +93,8 @@ export async function GET(req: Request) {
     {
       headers: {
         "Cache-Control": "public, max-age=0, must-revalidate",
-        "Netlify-CDN-Cache-Control": "public, s-maxage=60, stale-while-revalidate=60",
-        "Netlify-Vary": "query=motif",
+        "Netlify-CDN-Cache-Control": url.searchParams.has("verif") ? "no-store" : "public, s-maxage=10",
+        "Netlify-Vary": "query=motif|verif",
         "X-Robots-Tag": "noindex",
       },
     }

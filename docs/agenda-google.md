@@ -1,5 +1,10 @@
 # Brancher Google Agenda sur la prise de rendez-vous
 
+> Depuis décembre 2026, les plages prises viennent de **l'agenda d'Ethos**
+> (`src/lib/agenda-ethos.ts`, adresse `/hooks/occupations`), sans aucune
+> variable à configurer. Une demande du site y devient aussitôt un rendez-vous
+> « À confirmer ». Google Agenda, décrit ici, reste un ajout facultatif.
+
 Le site fait trois choses avec Google Agenda, chacune facultative :
 
 | Rôle | Variable Netlify | Droit à donner au compte de service |
